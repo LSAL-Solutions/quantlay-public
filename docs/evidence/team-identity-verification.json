@@ -1,0 +1,78 @@
+{
+  "verifiedAt": "2026-09-24T08:45:12.901Z",
+  "passed": true,
+  "sourceStable": true,
+  "scope": "Team identity policy, consumers and rendered specimens; not the whole repository suite.",
+  "checks": [
+    {
+      "name": "analyzer",
+      "command": [
+        "/home/leoc619/.local/share/flutter/bin/flutter",
+        "analyze",
+        "lib/theme/quantlay_team_color_theme.dart",
+        "lib/theme/quantlay_team_identity.dart",
+        "lib/theme/quantlay_visual_layers.dart",
+        "lib/theme/quantlay_theme.dart",
+        "lib/theme/quantlay_tactile.dart",
+        "lib/theme/quantlay_colors.dart",
+        "lib/theme.dart",
+        "lib/design_system.dart",
+        "lib/widgets/player_portrait.dart",
+        "lib/widgets/team_identity_mark.dart",
+        "lib/widgets/win_chance_track.dart",
+        "lib/features/homepage/featured_game_hero.dart",
+        "lib/features/workspace/players_panel.dart",
+        "lib/features/workspace/game_brief.dart",
+        "lib/features/players/player_directory_list.dart",
+        "test/team_identity_theme_test.dart",
+        "test/team_identity_specimen_test.dart",
+        "test/player_directory_test.dart",
+        "test/matchup_hero_players_test.dart"
+      ],
+      "exitCode": 0,
+      "log": "docs/evidence/team-identity-analyzer.log"
+    },
+    {
+      "name": "contracts",
+      "command": [
+        "/home/leoc619/.local/share/flutter/bin/flutter",
+        "test",
+        "test/team_identity_theme_test.dart",
+        "test/team_identity_specimen_test.dart",
+        "test/player_directory_test.dart",
+        "test/matchup_hero_players_test.dart",
+        "--reporter",
+        "expanded"
+      ],
+      "exitCode": 0,
+      "log": "docs/evidence/team-identity-contracts.log"
+    }
+  ],
+  "sourceSha256": {
+    "lib/theme/quantlay_team_color_theme.dart": "356d5c462dab142cf9faf7cf2c503e84de952277e6832ed18e7f7c8f43ffbc8e",
+    "lib/theme/quantlay_team_identity.dart": "14ae6a97a00e28708b3fe4189c42e5ed91365378e26039c947b2add3d9922992",
+    "lib/theme/quantlay_visual_layers.dart": "9ddb2f25d8e48a3ac87d866cb11b952df2d51415226013b7766d747bced40300",
+    "lib/theme/quantlay_theme.dart": "dfabc2a59f58af66f7c7bdcfb08f922019d3ad357a1217119d98b548bc21271f",
+    "lib/theme/quantlay_tactile.dart": "aad837f2849b7ab8363c533add6bf9c00946fb332cbd4cae37302d0d785674c7",
+    "lib/theme/quantlay_colors.dart": "d114e71bce71e98583cc058686c083adf3c672f39d0c0a08d456edee4bbf301b",
+    "lib/theme.dart": "22b853210a00fe4ff39efcb7c8d49c2e7a0bea6b101c4031253b55df9ed367aa",
+    "lib/design_system.dart": "3d9e87e197a170af12b31e42513bc91510f99cfb9d63ef19b572733dc2601bd0",
+    "lib/widgets/player_portrait.dart": "10b76711be4d682c2d0d81554812966040bf551545b0792977dcec28104ff5ce",
+    "lib/widgets/team_identity_mark.dart": "e36a66e1a5d4e47ef83baea621ae58404b3864dbc2fc1a6bbd37e6e10e2966fe",
+    "lib/widgets/win_chance_track.dart": "f1e96f96a620891ec9c4a384385d33ef711b8a465b7ffb89182fad66e5e9b16b",
+    "lib/features/homepage/featured_game_hero.dart": "71a287bb711700429fb1505037f4530f40ce82c3d46b4ae1123f6e55b13345fb",
+    "lib/features/workspace/players_panel.dart": "3bed0eae9fd23408722ab02466064fa0ac46dc397a92ff05614954d8696c4a54",
+    "lib/features/workspace/game_brief.dart": "56889290fb7cdfd5f9ef9bdf146c705e71b22c2c3765c0d05e97fdf0c4412e1e",
+    "lib/features/players/player_directory_list.dart": "ab42cbca9961e052586f7804ac9af59cb300777f308fe95a04359ae5317266dc",
+    "test/team_identity_theme_test.dart": "8dc5952ebc892c47acec745ace6820ffc313849c60ce7fd19434bfa4741f3174",
+    "test/team_identity_specimen_test.dart": "08ca11e46551b5d79457aac58cf55206a5745172c6bf12283a4d51b62f5439c7",
+    "test/player_directory_test.dart": "655451b6f6dbaf700ff1098adb941283ad5b41c0d2c943895900f34c7c0674e9",
+    "test/matchup_hero_players_test.dart": "bbda7ab500595b615823f5327c34d7d79296462388e066492f74f4adfd104831"
+  },
+  "colorChecks": {
+    "combinations": 256,
+    "minimumContrast": 3.95558797082603,
+    "maximumHueDriftDegrees": 0.00002284249103468028,
+    "maximumChroma": 0.14000002761080313
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "object": "QuantlayDeviceAdaptationAuditV2",
+  "recordedAt": "2026-09-19T02:45:51.650908+00:00",
+  "repository": "/home/leoc619/quantlay",
+  "gitHead": null,
+  "sourceStatus": "Shared uncommitted worktree; source digests record the reviewed files. No commit, push or deployment performed.",
+  "sdk": {
+    "flutter": "3.47.4",
+    "dart": "3.13.3",
+    "frameworkRevision": "9584c6713b324636289d067944a46fd6b49df14b"
+  },
+  "validation": {
+    "widgetRegression": {
+      "passed": 113,
+      "log": "logs/regression.txt"
+    },
+    "finalLayoutRegression": {
+      "passed": 22,
+      "covers": [
+        "1182x1026",
+        "1440x1100",
+        "2560x1440",
+        "report selection, filtering and arrivals",
+        "32px analysis flow gaps",
+        "all three support card tops aligned, widths ascending 2:3:5"
+      ],
+      "log": "logs/final-layout.txt",
+      "distinctTestsAcrossBothRuns": 115
+    },
+    "browserCore": {
+      "passed": 5,
+      "log": "logs/browser-core.txt"
+    },
+    "browserFinalLayout": {
+      "passed": 1,
+      "viewports": [
+        "1182x1026",
+        "1440x1100",
+        "1920x1080",
+        "2560x1440",
+        "390x844"
+      ],
+      "log": "logs/browser-layout.txt",
+      "fixture": "Two explicitly illustrative news reports; tall KC win market state; production feed unchanged."
+    },
+    "analysis": {
+      "scoped": "pass",
+      "finalLayout": "pass",
+      "repository": "4 unrelated concurrent-file findings retained",
+      "findings": [
+        "account_intent.dart:56 use_null_aware_elements",
+        "lean_room.dart:41 prefer_initializing_formals",
+        "lean_room.dart:42 prefer_initializing_formals",
+        "password_account_test.dart:7 unused_import"
+      ]
+    },
+    "productionBuild": {
+      "status": "pass",
+      "command": "npm run build",
+      "target": "build/web",
+      "log": "logs/production-build.txt",
+      "mainJsSha256": "cd33ecc41dd59d709a164241ad13f6da03e9be7f5242c3c3c51458a78f6426a2"
+    },
+    "livePreview": {
+      "status": "pass",
+      "url": "http://192.168.4.85:5180/",
+      "viewport": "390x844",
+      "mobileFeedAbsent": true,
+      "record": "dev-smoke.json",
+      "structuralReloadRecovery": "Hot reload rejected const-field changes; fresh development compile on the same port/feed succeeded. Subsequent top-alignment hot reload succeeded."
+    },
+    "gitDiffCheck": "pass"
+  },
+  "limitations": [
+    "Headless Linux Chromium and Flutter widget fixtures, not physical iOS or Android certification.",
+    "Warm chart input-to-paint target exceeded 100ms in 3 of 4 measured samples; cold main-thread long tasks remain. See performance-findings.md.",
+    "Native OS back gestures, VoiceOver/TalkBack, Safari/PWA device behavior and browser process restoration not tested.",
+    "What-if harness runs, production authentication and donations/checkout are outside available fixture capabilities."
+  ],
+  "sourceSha256": {
+    "lib/layout/adaptation.dart": "90837fc0517f701aade7c98cf2902df941e169a0b166c9cb1493b062e91169e2",
+    "lib/layout/visible_chart.dart": "af66347ce0e0e180bb2a7e7f2434b931e6d91d824ce4b87ccca080380b74077d",
+    "lib/widgets/quantlay_header.dart": "a80d9cbbf9fc9ef4cddd3d420570bff0581c09b73fbe45e55000a3cec1c04b9e",
+    "lib/widgets/games.dart": "01107922b575b53d8af5124e9305b86f6bf98e6dc382c4954ce435b552507264",
+    "lib/page.dart": "bd0e7306342d9542402fe9ffa028feefba7d41909857d7e8567b762c765e3491",
+    "lib/features/live/feed_carousel.dart": "093d5b2920fdd3bfd26f47e521306fc673314c8a694177ea2364193cdd63eb60",
+    "lib/features/explorer/explorer_page.dart": "6ef0a093810f290eb0aae15461c9a526d555a9e32b85898d5332e4f726e68b19",
+    "lib/features/explorer/trajectory_view.dart": "1154ef47c0b028fc9db4d99005206fbf130e7bffeec07925aa1a89983a180042",
+    "lib/features/workspace/game_support_row.dart": "5bf74f002f694f470c091c901ea09ce412764e7d5df7276eab6f836ef621e25a",
+    "lib/features/workspace/aligned_workspace_row.dart": "d0e686c8debbd8645711384dd1d9e366287ff63afddf7a57b5a6fb142391ebbf",
+    "lib/features/workspace/attack_matchup_panel.dart": "4cdbf9a39a333d1090ed62277e4e317cb3e731b0e9b83af567da7f530dd210ff",
+    "lib/features/workspace/game_brief.dart": "2fb1727946cb4f4f598001ce82344ca494ff6186297df08f45f4d454899be2b2",
+    "lib/features/workspace/game_chat_sheet.dart": "6ffc6fa716734eb7bee46bb4d246595e3852ca6e416a0c31e45fc784bc4d1401",
+    "lib/features/workspace/analyst_panel.dart": "de58aac58516509ffc5a5ea6b8383be6c804fae17c663d5a188ce7416489bc98",
+    "lib/features/markets/market_filter_controls.dart": "b81b320e01c60634ed2b3fe7e16e316f03ce5024cd07e36f776e5827e0b6ed29",
+    "lib/features/markets/market_chart_surface.dart": "85ece9f2a4239e8a350fc78ae64a9861a719536240d821f6511baa2b548fe99f",
+    "lib/features/markets/market_chart_surface_web.dart": "75c36930142dc1303855f91b4f1df71c52d2ebc2c994216254305d5d3c950baf",
+    "lib/features/review/review_page.dart": "4131c248db2b0b1068d5141b7f611a98287ab6f227f9e985577d2334e61f844f",
+    "lib/features/what_if/what_if_page.dart": "223b5c3cbbabf3389f1060a98205bc4dbd4e1e44b164a5934b0abbaedc407b70",
+    "lib/features/guild/guild_page.dart": "f606b4d155c5d3f1e5d4ead16e8744b96e9817150fc46711aaf271ad34ea6abd",
+    "lib/features/account/account_flow.dart": "6894c6d0c93f0320ef119fbb9db601ef3fdba62b9a43d1e163cf1e56c8358a95",
+    "lib/theme/quantlay_component_themes.dart": "77cac7350eb9667464dfc9750c60028bbdc960fdfb243ec9a0888feadca6617b",
+    "test/adaptation_test.dart": "ba890c93611e5abf848822e77ce3de2641196f79f8fa2f99c7e5d7e12960579e",
+    "test/workspace_test.dart": "b0eac4852f4d754e8d8aa4fd36eebf4c3da3f7d30ec490083ea98f531a539c0a",
+    "test/game_support_row_test.dart": "61b7c30a9f0a1097e182699cb311e491284ab1a4343a43b36c82242b78bd41c2",
+    "test/review_test.dart": "3ad9b8628f06b2d93566b0b2bb50c7ae0a8fc7ceba23e9c286476564a98653c6",
+    "tests/adaptation.spec.mjs": "e9adeb547df2bfa041be2e601302e25bb16b63b5742a3656d89ad7f0c0ed0dd0",
+    "tests/support-cleanup.spec.mjs": "a8b027003b2ad37cc34f9cf40f468442d623210ff429253126e6c45afee2d8ae",
+    "scripts/browser-server.mjs": "25bee8405474543f90d7947af89249304373f18ba6aeb91a7201b7b755270c67"
+  },
+  "tabletRefinement": {
+    "recordedAt": "2026-09-19T03:08:05.469706+00:00",
+    "behavior": [
+      "Single game reading column below 1100 px of content width in both orientations; market follows explorer by 24 px",
+      "Equal square weather/map frames, with stacking for narrow panels or enlarged text",
+      "Map fills its frame with a one-tile edge buffer"
+    ],
+    "widgetTests": {
+      "passed": 33,
+      "files": [
+        "test/adaptation_test.dart",
+        "test/workspace_test.dart",
+        "test/venue_test.dart"
+      ],
+      "log": "logs/tablet-tests.txt"
+    },
+    "scopedAnalysis": {
+      "status": "pass",
+      "log": "logs/tablet-analysis.txt"
+    },
+    "productionBuild": {
+      "status": "pass",
+      "log": "logs/tablet-build.txt",
+      "mainJsSha256": "84e274539861811e0103748217896e9e1aaf03a01451340d7c83c323a45eb54d"
+    },
+    "browser": {
+      "status": "pass",
+      "record": "tablet-layout.json",
+      "viewports": [
+        "744x1133",
+        "1133x744",
+        "768x1024",
+        "1024x768",
+        "1440x1100",
+        "1920x1080"
+      ],
+      "returnResizes": [
+        "1024x768",
+        "744x1133"
+      ],
+      "fixture": "Explicit illustrative weather fixture intercepted only in this browser; production data unchanged.",
+      "measurementNote": "Map accessibility bounds are clipped by the sticky header/viewport. Equal visible dimensions are compared for side-by-side frames; stacked frames are scrolled into view separately. Full 330x330 portrait and 508x508 stacked frames are measured directly."
+    },
+    "livePreview": {
+      "status": "pass",
+      "record": "tablet-live-layout.json",
+      "viewport": "744x1133",
+      "url": "http://192.168.4.85:5180/"
+    },
+    "sourceSha256": {
+      "lib/features/explorer/explorer_page.dart": "b88ae040906ff15fbfbd629d624b1982d18637b6a03698accde408ceb8aa25bc",
+      "lib/features/workspace/workspace_panels.dart": "63fff5601089cc5e82a1ae040942e03693ce0c14208a2bff3c9d1d729045d623",
+      "lib/features/venue/stadium_map.dart": "34f2d861d8b83caf1566f7917f9e8a7e23e07868aa28d604017d28d7fe1c3e25",
+      "test/adaptation_test.dart": "d17c36f5e94a3fff83fa757d06eecd03f6f6abfb26413678b4eef07488dde199"
+    },
+    "limitations": [
+      "Chromium viewport checks; no physical iPad or Safari verification."
+    ]
+  }
+}

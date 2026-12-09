@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-09-24T09:05:00.803Z",
+  "source": "/home/leoc619/quantlay-releases/2026-09-24-product-timeline-completion-isolated-v1/source",
+  "records": [
+    {
+      "name": "version.json",
+      "status": 200,
+      "live": "bdec0782b55a4966f4715417853717542b08b2e11175f6748e9f139e54da9083",
+      "release": "bdec0782b55a4966f4715417853717542b08b2e11175f6748e9f139e54da9083",
+      "match": true
+    },
+    {
+      "name": "release.json",
+      "status": 200,
+      "live": "ef453e2ec7cb5067a6cb85561e1cfa644d3295ee0841ec478ad0c5c47601dfe4",
+      "release": "ef453e2ec7cb5067a6cb85561e1cfa644d3295ee0841ec478ad0c5c47601dfe4",
+      "match": true
+    },
+    {
+      "name": "main.dart.js",
+      "status": 200,
+      "live": "216560514015ba5ddc479b5b2301a9b04df9ae29d639ca18a5c700bd24d71d17",
+      "release": "216560514015ba5ddc479b5b2301a9b04df9ae29d639ca18a5c700bd24d71d17",
+      "match": true
+    }
+  ]
+}

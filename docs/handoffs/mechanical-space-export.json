@@ -1,0 +1,274 @@
+{
+  "assetSha256": "1cb5d9698c185e6c34ceed7fb096b1f2cf44a42c477a53467f68a2734d1fae99",
+  "releaseSha256": "4f18786e3f8ca2b4701a6594c0d05a578c07b5e04e2fe2ba625c860c869b8f87",
+  "games": [
+    {
+      "game": "2026_01_ARI_LAC",
+      "traces": [
+        {
+          "path": "traces/2026_01_ARI_LAC.npz",
+          "sha256": "e67d9e50829f3845f8189c3a851c6f8659bde47f9c3b392ce7b100a0629445c9"
+        }
+      ],
+      "paired": {
+        "0": 1788,
+        "1": 4655
+      }
+    },
+    {
+      "game": "2026_01_ATL_PIT",
+      "traces": [
+        {
+          "path": "traces/2026_01_ATL_PIT.npz",
+          "sha256": "e78493b09dcc30bf43be31784fd77a946d97b2b289667f11ccd7545355b3d965"
+        }
+      ],
+      "paired": {
+        "0": 2020,
+        "1": 4354
+      }
+    },
+    {
+      "game": "2026_01_BAL_IND",
+      "traces": [
+        {
+          "path": "traces/2026_01_BAL_IND.npz",
+          "sha256": "ef3875aa48a97a147f36f18deb07671045e66534a5fdcc509edc471559adfb96"
+        }
+      ],
+      "paired": {
+        "0": 2081,
+        "1": 3611
+      }
+    },
+    {
+      "game": "2026_01_BUF_HOU",
+      "traces": [
+        {
+          "path": "traces/2026_01_BUF_HOU.npz",
+          "sha256": "092607446526baa1616d5dfeaad1c4c561d31f8e95904d27037c9cbed5b2a063"
+        }
+      ],
+      "paired": {
+        "0": 937,
+        "1": 4333
+      }
+    },
+    {
+      "game": "2026_01_CHI_CAR",
+      "traces": [
+        {
+          "path": "traces/2026_01_CHI_CAR.npz",
+          "sha256": "7f5733b210a54087422a0fb6cfb0172458c048779a307a9eae3b23735c73c3a9"
+        }
+      ],
+      "paired": {
+        "0": 1965,
+        "1": 3996
+      }
+    },
+    {
+      "game": "2026_01_CLE_JAX",
+      "traces": [
+        {
+          "path": "traces/2026_01_CLE_JAX.npz",
+          "sha256": "733d7b4e868891c3324b36474a648835cc9a301839686c804b6f8d0d1a5e3571"
+        }
+      ],
+      "paired": {
+        "0": 1086,
+        "1": 5590
+      }
+    },
+    {
+      "game": "2026_01_DAL_NYG",
+      "traces": [
+        {
+          "path": "traces/2026_01_DAL_NYG.npz",
+          "sha256": "0de7389750b0cd7b704f77da0a10349188b7bcd8ee7b40d808fe59504b9b0cf8"
+        }
+      ],
+      "paired": {
+        "0": 1747,
+        "1": 5046
+      }
+    },
+    {
+      "game": "2026_01_DEN_KC",
+      "traces": [
+        {
+          "path": "traces/2026_01_DEN_KC.npz",
+          "sha256": "a0dbf6f7c781f1c9a8e630c10cf0513ff69cb33bf99370769a05ead0065935d5"
+        }
+      ],
+      "paired": {
+        "0": 1184,
+        "1": 5519
+      }
+    },
+    {
+      "game": "2026_01_GB_MIN",
+      "traces": [
+        {
+          "path": "traces/2026_01_GB_MIN.npz",
+          "sha256": "fab1fb93e6d325a2390c262632a5c6973767690a8bdcf8272c7bc375bad259ad"
+        }
+      ],
+      "paired": {
+        "0": 1913,
+        "1": 4105
+      }
+    },
+    {
+      "game": "2026_01_MIA_LV",
+      "traces": [
+        {
+          "path": "traces/2026_01_MIA_LV.npz",
+          "sha256": "7691eaa905701530e6138333d2825188dae8ce4a94b584891efe6ac6f4c7a6c5"
+        }
+      ],
+      "paired": {
+        "0": 2000,
+        "1": 3647
+      }
+    },
+    {
+      "game": "2026_01_NE_SEA",
+      "traces": [
+        {
+          "path": "traces/2026_01_NE_SEA.npz",
+          "sha256": "9302047df7826e7a577078da8ca89be88a959b60dcc5ce5baede0c09ceff2d56"
+        }
+      ],
+      "paired": {
+        "0": 2034,
+        "1": 4310
+      }
+    },
+    {
+      "game": "2026_01_NO_DET",
+      "traces": [
+        {
+          "path": "traces/2026_01_NO_DET.npz",
+          "sha256": "da3f856ddc4303a2b871b9448a5a0ac9b086e97cdb08567ed2ef8085aab63074"
+        }
+      ],
+      "paired": {
+        "0": 1222,
+        "1": 3224
+      }
+    },
+    {
+      "game": "2026_01_NYJ_TEN",
+      "traces": [
+        {
+          "path": "traces/2026_01_NYJ_TEN.npz",
+          "sha256": "dc639bca41218138647862edca0a39261a37e1f1839198fd14a68fbe585fa55e"
+        }
+      ],
+      "paired": {
+        "0": 1307,
+        "1": 5527
+      }
+    },
+    {
+      "game": "2026_01_SF_LA",
+      "traces": [
+        {
+          "path": "traces/2026_01_SF_LA.npz",
+          "sha256": "18316bf26c7fec7e73cd7347833e6ec2f8f422e0a1bcc44bdb4b894137f94b54"
+        }
+      ],
+      "paired": {
+        "0": 1708,
+        "1": 4265
+      }
+    },
+    {
+      "game": "2026_01_TB_CIN",
+      "traces": [
+        {
+          "path": "traces/2026_01_TB_CIN.npz",
+          "sha256": "04edfc1aecb83a060a67466164fef410f6120a26c4d28c51fe89e1871f58da5e"
+        }
+      ],
+      "paired": {
+        "0": 1989,
+        "1": 4750
+      }
+    },
+    {
+      "game": "2026_01_WAS_PHI",
+      "traces": [
+        {
+          "path": "traces/2026_01_WAS_PHI.npz",
+          "sha256": "5f4f206228194ead6b6aeb81e34c4637cf7ec4b8e2091dfad382672699c2a721"
+        }
+      ],
+      "paired": {
+        "0": 1514,
+        "1": 5360
+      }
+    }
+  ],
+  "selectionExamples": [
+    {
+      "game": "2026_01_DEN_KC",
+      "side": 0,
+      "question": "home margin >= 7",
+      "count": 440,
+      "rowDigest": "42fd5d5c4f271f4275c47de6a12d78467613f1b4b083407e66e145c49a3bba58",
+      "rmsReference": [
+        104.18493087366369,
+        81.08232352357166,
+        52.543103467098106,
+        108.86550961469487,
+        99.78094265439718,
+        316.204992416367,
+        422.23125052212225,
+        301.10897702213333
+      ],
+      "rmsCurrent": [
+        109.1384171457045,
+        122.39746013166544,
+        59.134011146091666,
+        115.00153821269087,
+        112.85650304252854,
+        366.4186194485401,
+        532.1322649059356,
+        290.6451694098553
+      ]
+    },
+    {
+      "game": "2026_01_DEN_KC",
+      "side": 1,
+      "question": "home margin >= 7",
+      "count": 1585,
+      "rowDigest": "0a599e351d65bd9e8db15dd262e905ce8e8bd2456012c89b4fa35c234c23232e",
+      "rmsReference": [
+        4.030162121711499,
+        4.790344769078271,
+        2.6682097813648196,
+        3.818137907847579,
+        4.176139223374718,
+        10.598155083522803,
+        10.685998007363537,
+        12.341697626900288
+      ],
+      "rmsCurrent": [
+        4.291894219841077,
+        5.161365125015832,
+        3.357439779033785,
+        4.625232109798027,
+        5.015894833900649,
+        12.307412719624237,
+        18.886706579130543,
+        13.416614669817687
+      ]
+    }
+  ],
+  "exporterSha256": "0aea54e620b988e6992ae97e44d98a3015dd97c29fe0325160a8b312cf4e84eb",
+  "projectionSha256": "1a0b7c8ed3760a24e5acc4fe35814fd50d30aa6aa6953a91ad8a6d17acfa79b6",
+  "verification": "Full 8D force balance, stored acceleration, reference contrast and all next states verified before projection.",
+  "display": "P10\u2013P90 reference window; Gaussian display interpolation bandwidth .24; single reported gain limits maximum normalized displacement to .14 and preserves positive cell Jacobians. Exact RMS values are unscaled."
+}

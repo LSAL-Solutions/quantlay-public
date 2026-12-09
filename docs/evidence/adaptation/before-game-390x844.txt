@@ -1,0 +1,134 @@
+- button "Quantlay, back to the week"
+- button "Open navigation"
+- button "Settings"
+- button "Sign in"
+- group "Latest updates All updates":
+  - group:
+    - button "ESPN · 19 Sep 2026 · 01:16 UTC NE 10, SEA 13, Final NE 10 · SEA 13 Final"
+    - button "ESPN · 19 Sep 2026 · 01:16 UTC SF 27, LA 7, Final SF 27 · LA 7 Final"
+    - button "ESPN · 19 Sep 2026 · 01:16 UTC TB 27, CIN 33, Final TB 27 · CIN 33 Final"
+    - button "ESPN · 19 Sep 2026 · 01:16 UTC NO 30, DET 31, Final NO 30 · DET 31 Final"
+    - button "ESPN · 19 Sep 2026 · 01:16 UTC NYJ 23, TEN 10, Final NYJ 23 · TEN 10 Final"
+    - button "ESPN · 19 Sep 2026 · 01:16 UTC BAL 41, IND 23, Final BAL 41 · IND 23 Final"
+    - button "ESPN · 19 Sep 2026 · 01:16 UTC ATL 13, PIT 20, Final ATL 13 · PIT 20 Final"
+    - button "ESPN · 19 Sep 2026 · 01:16 UTC CHI 59, CAR 37, Final CHI 59 · CAR 37 Final"
+    - button "ESPN · 19 Sep 2026 · 01:16 UTC CLE 10, JAX 34, Final CLE 10 · JAX 34 Final"
+    - button "ESPN · 19 Sep 2026 · 01:16 UTC BUF 36, HOU 31, Final BUF 36 · HOU 31 Final"
+    - button "ESPN · 19 Sep 2026 · 01:16 UTC MIA 13, LV 27, Final MIA 13 · LV 27 Final"
+    - button "ESPN · 19 Sep 2026 · 01:16 UTC GB 22, MIN 39, Final GB 22 · MIN 39 Final"
+    - button "ESPN · 19 Sep 2026 · 01:16 UTC WAS 22, PHI 24, Final WAS 22 · PHI 24 Final"
+    - button "ESPN · 19 Sep 2026 · 01:16 UTC ARI 26, LAC 14, Final ARI 26 · LAC 14 Final"
+    - button "ESPN · 19 Sep 2026 · 01:16 UTC DAL 20, NYG 28, Final DAL 20 · NYG 28 Final"
+    - button "ESPN · 19 Sep 2026 · 01:16 UTC DEN 10, KC 31, Final DEN 10 · KC 31 Final"
+    - 'button "Updated bulletin: gusts revised upward for the second half"'
+    - button "KC elevates a receiver from the practice squad"
+    - button "Wind from the south-west, 14–18 mph, expected by kickoff"
+  - button "Pause updates carousel"
+  - button "Updates"
+- group "Switch saved game":
+  - group:
+    - button "Denver at Kansas City, week 1"
+    - button "Green Bay at Minnesota, week 1"
+- group:
+  - heading "Denver at Kansas City" [level=2]
+  - button "Snapshot details"
+  - text: Saved 1 Sep 2026 · 15:09 UTC All paths 8,192 simulated games. Ask a question, then follow one of the paths behind the answer.
+  - button "How to read this"
+  - button "Show me around · 5 steps"
+  - group "W1 · 2026 1 / 2 Next · How this game shapes up":
+    - 'button "Previous: Every way this game can go" [disabled]'
+    - 'button "Next: How this game shapes up"'
+    - heading "Every way this game can go" [level=2]
+  - button "Market filters"
+  - text: Score margin · KC − DEN
+  - img "512 retained paths at quarter checkpoints. 512 shown paths match. Use the path controls below to select a path. 62 0 -93 Start Q1 Half Q3 Reg. Final":
+    - img "512 retained paths at quarter checkpoints. 512 shown paths match. Use the path controls below to select a path. 62 0 -93 Start Q1 Half Q3 Reg. Final"
+  - text: Quarter checkpoints · connections do not show individual plays
+  - group "Quick outcome filters":
+    - checkbox "All paths" [checked]
+    - checkbox "Total over 47.5"
+    - checkbox "Denver wins"
+    - checkbox "KC by 7+"
+    - checkbox "Kansas City wins"
+  - text: Final margin distribution All 8,192 paths
+  - img "Exact Final margin distribution from all 8,192 eligible retained paths. 8,192 match All paths. Full support -144 to 125 points."
+  - text: "-144 KC − DEN, including OT 125 8,192 of 8,192 retained paths in this world"
+  - button "Previous matching path"
+  - text: Choose a path
+  - button "Next matching path"
+  - button "Pin path" [disabled]
+  - button "Open one of these games"
+  - text: Opens the selected game’s quarter summary. Market & model
+  - button "Win"
+  - button "Spread"
+  - button "Total"
+  - checkbox "DEN"
+  - checkbox "KC"
+  - text: Choose a Win, Spread or Total outcome. Select an outcome to see its chance. Forecast saved 1 Sep 2026 · 15:09 UTC Players Denver · Away
+  - button "Previous DEN players"
+  - button "Next DEN players"
+  - group:
+    - button "View Courtland Sutton, 135 recorded targets in 2025"
+    - button "View Troy Franklin, 107 recorded targets in 2025"
+    - button "View Jaylen Waddle, 100 recorded targets in 2025, observed for MIA"
+    - button "View Evan Engram, 82 recorded targets in 2025"
+  - text: Kansas City · Home
+  - button "Previous KC players"
+  - button "Next KC players"
+  - group:
+    - button "View Travis Kelce, 108 recorded targets in 2025"
+    - button "View Rashee Rice, 78 recorded targets in 2025"
+    - button "View Xavier Worthy, 72 recorded targets in 2025"
+    - button "View Kenneth Walker III, 47 recorded targets in 2025, observed for SEA"
+  - text: Receiving workloads · 2025 · roster 2026-09-01 Conditions at kickoff Weather unavailable No sourced kickoff forecast for this snapshot, and the live forecast could not be read.
+  - group "Map of Arrowhead Stadium":
+    - button "Map of Arrowhead Stadium, Kansas City, MO Arrowhead Stadium Arrowhead Stadium"
+  - text: Arrowhead Stadium · Kansas City, MO Open air Surface unverified
+  - checkbox "Denver with the ball" [checked]
+  - checkbox "Kansas City with the ball"
+  - heading "Denver’s attack. Kansas City’s answer." [level=2]
+  - text: Historical matchup study · Run and pass Run Carry share / rushes faced Denver Kansas City defense
+  - 'button "Left edge. Denver: 14.4% of carries (64/444). Kansas City: 11.9% of rushes faced (47/394)."'
+  - 'button "Left tackle. Denver: 11.7% of carries (52/444). Kansas City: 12.7% of rushes faced (50/394)."'
+  - 'button "Left guard. Denver: 13.1% of carries (58/444). Kansas City: 15.0% of rushes faced (59/394)."'
+  - 'button "Middle. Denver: 20.3% of carries (90/444). Kansas City: 24.4% of rushes faced (96/394)."'
+  - 'button "Right guard. Denver: 12.4% of carries (55/444). Kansas City: 10.9% of rushes faced (43/394)."'
+  - 'button "Right tackle. Denver: 14.2% of carries (63/444). Kansas City: 10.4% of rushes faced (41/394)."'
+  - 'button "Right edge. Denver: 12.2% of carries (54/444). Kansas City: 14.0% of rushes faced (55/394)."'
+  - text: "Left ← offense perspective → Right Area scale · 10 / 25 / 50% · paired, not stacked Unknown / unpublished: 8 of 444 DEN rushes; 3 of 394 KC rushes faced. Middle Denver: 20.3% of carries (90/444). Kansas City: 24.4% of rushes faced (96/394)."
+  - button "Explore the run"
+  - text: Pass 642 targeted throws → air yards
+  - button "Behind the line · 135 < 0 yd · 21.0%"
+  - button "Short · 320 0–9 yd · 49.8%"
+  - button "Intermediate · 108 10–19 yd · 16.8%"
+  - button "Deep · 79 20+ yd · 12.3%"
+  - text: "Ribbon width = targets · 0 unknown depth 36 unassigned throws, 26 sacks and 42 scrambles sit outside these 642 targets. Short Denver: 49.8% of targeted throws (320/642) travel 0–9 yd in the air. Kansas City: 48.5% of targets faced (235/485) in the same depth group."
+  - button "Explore the pass"
+  - button "Explore Denver’s attack"
+  - text: Observed usage on both sides. Open the brief for gains, context and interpretation. Around this game Updates connected · Checked 19 Sep 2026 · 01:16 UTC
+  - tablist:
+    - tab "All" [selected]
+    - tab "DEN"
+    - tab "KC"
+  - group:
+    - 'group "Weather · DEN · KC · 18 Sep 2026 · 21:02 UTC Updated bulletin: gusts revised upward for the second half Sample weather bulletin Sample content for reviewing the story browser, its scope and the follow-ups a report opens. It is not a published report."':
+      - button "Read update"
+    - text: Availability · KC · 18 Sep 2026 · 21:02 UTC KC elevates a receiver from the practice squad Sample club report Sample content for reviewing the story browser, its scope and the follow-ups a report opens. It is not a published report.
+  - button "View all updates"
+  - button "Previous update" [disabled]
+  - text: 1 / 6
+  - button "Next update"
+  - text: "FOLLOW THE REPORT What could this change? Updated bulletin: gusts revised upward for the second half"
+  - button "Where would wind matter? Where would wind matter?"
+  - button "Is it in this forecast? Is it in this forecast?"
+  - button "Explore different conditions Explore different conditions"
+  - text: IN THIS FORECAST Saved 1 Sep 2026 15:09 UTC New reports. Same saved forecast.
+  - button "See inputs See inputs"
+  - group "About Quantlay quantlay.world · saved forecasts · every read keeps its source":
+    - button "Track record"
+    - button "Model"
+    - button "Support"
+    - button "Appearance"
+- button "Compare"
+- button "Chat"
+- button "Saved"

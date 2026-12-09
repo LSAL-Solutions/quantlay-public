@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <!-- Match Flutter's viewport before its engine starts, so the boot screen
+       uses the phone's width from the first paint. Zoom stays available. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <script>
+    // iPhone and iPad only (owner 2026-09-30: "the screen rises and gets stuck"): Safari zooms into
+    // a text field whose type is under 16 px and stays zoomed, and leaves the page scrolled up after
+    // the keyboard closes. Every field's type is 16 px or more (the body step of the type scale), so
+    // there is no focus zoom to stop and zoom stays the reader's (owner 2026-10-17, the polish pass:
+    // no maximum-scale=1). Flutter writes its own viewport tag at start with no viewport-fit, so it is
+    // set again once it appears: viewport-fit=cover keeps the safe areas; and the page returns to the
+    // top whenever the keyboard goes away.
+    //
+    // The Home Screen app (owner 2026-09-30: "chat and buttons are not working"): under a
+    // translucent status bar the header sat beneath it, where iOS takes the touches; the status bar
+    // is now solid (the apple-mobile-web-app-status-bar-style tag below), so the app starts under it.
+    // viewport-fit=cover stays everywhere: it is what lets the app read the home bar's inset
+    // (env(safe-area-inset-bottom), QDevice.bottomInset) and lift the Ask button clear of it
+    // ("the chat button is positioned" on the home bar without it).
+    (function () {
+      var ios = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      if (!ios) return;
+      var standalone = navigator.standalone === true ||
+        (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
+      var wanted = 'width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover';
+      if (standalone) document.documentElement.setAttribute('data-standalone', '');
+      function pin() {
+        var metas = document.head.querySelectorAll('meta[name="viewport"]');
+        for (var i = 0; i < metas.length; i++) {
+          if (metas[i].content !== wanted) metas[i].content = wanted;
+        }
+      }
+      pin();
+      new MutationObserver(pin).observe(document.head, { childList: true, subtree: true, attributes: true, attributeFilter: ['content'] });
+      // iOS 26 can leave the visual viewport shifted after the keyboard closes (offsetTop stays
+      // above 0 while scrollY reads 0), and every touch then lands below where it is drawn: always
+      // return to the top, and nudge once more while the viewport is still shifted.
+      function settle() {
+        setTimeout(function () {
+          window.scrollTo(0, 0);
+          var v = window.visualViewport;
+          if (v && v.offsetTop > 0.5) {
+            window.scrollTo(0, 1);
+            window.scrollTo(0, 0);
+          }
+        }, 60);
+      }
+      window.addEventListener('focusout', settle, true);
+      if (window.visualViewport) {
+        var tall = window.visualViewport.height;
+        window.visualViewport.addEventListener('resize', function () {
+          var h = window.visualViewport.height;
+          if (h >= tall - 1) settle();
+          tall = Math.max(tall, h);
+        });
+      }
+    })();
+  </script>
+  <meta name="theme-color" content="#f0ebe2">
+  <meta name="description" content="See how likely every player line is and where both teams should land. Plain numbers, read from the rosters, their units and their coaches.">
+  <link rel="canonical" href="https://quantlay.world/">
+  <!-- The page's own words, for a link shared as a card: a large card in the site's own ground,
+       wordmark and claim (owner 2026-10-17, the polish pass); the app is one URL. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Quantlay">
+  <meta property="og:title" content="Quantlay: NFL game forecasts, from the players up">
+  <meta property="og:description" content="See how likely every player line is and where both teams should land. Plain numbers, read from the rosters, their units and their coaches.">
+  <meta property="og:url" content="https://quantlay.world/">
+  <meta property="og:image" content="https://quantlay.world/icons/share-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Quantlay: NFL game forecasts, from the players up.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://quantlay.world/icons/share-card.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <!-- default, not black-translucent: the Home Screen app starts below the status bar, since
+       Flutter cannot pad its header clear of it (Safari ignores this tag) -->
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Quantlay">
+  <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16.png?v=fan">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png?v=fan">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=fan">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png?v=fan">
+  <link rel="manifest" href="manifest.json">
+  <title>Quantlay: NFL game forecasts, from the players up</title>
+  <script>
+    try { const p=localStorage.getItem('quantlay.appearance.v1');
+      document.documentElement.dataset.appearance = p === 'dark' || p === 'plasterDark' ? 'dark' :
+        p === 'system' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : 'light';
+    } catch (_) { document.documentElement.dataset.appearance = 'light'; }
+    // The browser's bar on the boot screen's ground in the appearance chosen; once the app has
+    // started it sets the bar to its top chrome (MaterialApp.color).
+    document.querySelector('meta[name="theme-color"]').content =
+      document.documentElement.dataset.appearance === 'dark' ? '#242524' : '#f0ebe2';
+  </script>
+  <style>
+    :root { --ground:#f0ebe2; --ink:#625b52; --arc:#2f6f7a; --mark:#242524; color-scheme:light; }
+    :root[data-appearance="dark"] { --ground:#242524; --ink:#c8c5d0; --arc:#6fb3ad; --mark:#eee8de; color-scheme:dark; }
+    html,body { margin:0; background:var(--ground); color:var(--ink); }
+    .flutter-loader { display:none!important; }
+    /* The app is starting and no page exists yet to draw a skeleton into.
+       The wordmark's own Q ring starts round, flexes out of round toward
+       the word, holds, and returns to round once when the shell paints:
+       there is no separate ring around the mark. Beneath it a running
+       readout counts the app's declared parts as they arrive, so a long
+       start is never a still screen. No script draws the page, so the first
+       paint is already this product, on the reader's own ground. */
+    #loading { position:fixed; inset:0; z-index:1000; box-sizing:border-box; padding:24px;
+      display:grid; place-content:center; justify-items:center; gap:28px;
+      background:var(--ground); color:var(--ink); text-align:center;
+      font:500 13px/1.5 system-ui,sans-serif; }
+    /* Keep the whole lockup in view when browser bars are open. */
+    @supports (height:100dvh) { #loading { height:100dvh; bottom:auto; } }
+    /* The shell has painted: the ring returns once, then the screen gives
+       way over the handoff without holding the page underneath. */
+    #loading.settling { pointer-events:none; animation:ql-leave .18s ease-out .24s forwards; }
+    @keyframes ql-leave { to { opacity:0; } }
+    /* While the wordmark is being made inline, so its ring can start round,
+       the drawn image waits; a slow or failed read shows it as drawn. */
+    #loading.inlining img.word { visibility:hidden; }
+    /* A running readout: the word breathes from 480 to 760 and back over
+       3.2 seconds beside a count of parts arrived against the declared
+       total. Never a percentage. In sentence case at a size that reads, as
+       every label is (owner 2026-10-17, the polish pass). */
+    .boot-readout { margin:0; display:flex; gap:8px; align-items:baseline;
+      font:400 13px/1.4 system-ui,sans-serif; }
+    .boot-word { font-weight:480; animation:ql-breathe 3.2s ease-in-out infinite; }
+    .boot-count { font-variant-numeric:tabular-nums; }
+    @keyframes ql-breathe { 50% { font-weight:760; } }
+    /* The mark is drawn in its field, not on top of it: the lattice arrives
+       once beneath the letters, which already ride its bend, then holds
+       still. */
+    #loading .lockup { position:relative; width:196px; max-width:100%; }
+    #loading .word { display:block; width:100%; height:auto; position:relative; }
+    #loading .field { position:absolute; inset:0; width:100%; height:auto; opacity:0;
+      transform:translateY(6px) scale(.985); transform-origin:16% 40%;
+      animation:ql-field 1.6s cubic-bezier(.2,.7,.2,1) .25s forwards; }
+    :root[data-appearance="light"] .word, :root[data-appearance="light"] .field { filter:brightness(.5); }
+    @keyframes ql-field { to { opacity:1; transform:none; } }
+    /* Reduced motion keeps the lockup as drawn and the readout still. */
+    @media (prefers-reduced-motion: reduce) {
+      #loading .field { animation:none; opacity:1; transform:none; }
+      .boot-word { animation:none; font-weight:620; }
+    }
+    .boot-failure { max-width:440px; }
+    .boot-failure[hidden] { display:none; }
+    .boot-failure button, .boot-recovery button { font:inherit; color:var(--ink); background:transparent;
+      padding:12px 20px; border:0; border-radius:10px; cursor:pointer;
+      background:color-mix(in srgb, var(--ink) 12%, transparent); }
+    #loading.failed .boot-readout { display:none; }
+    /* After a reclaimed session the page opens empty: no app, no rail, one
+       line saying why, and the reader chooses what loads next. */
+    /* It is the one surface with no skeleton, no data and no renderer, and
+       nothing on it moves: a recovery that looks busy can be killed too. */
+    #loading.recovering .boot-readout { display:none; }
+    #loading.recovering .field { animation:none; opacity:1; transform:none; }
+    .boot-recovery { max-width:440px; display:grid; gap:16px; justify-items:center; }
+    .boot-recovery[hidden], .boot-recovery button[hidden] { display:none; }
+    .boot-actions { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; }
+    /* Development only: where the last session stopped, read off the trail. */
+    .boot-trail { margin:0; max-width:100%; overflow-x:auto; text-align:left; white-space:pre;
+      font:11px/1.45 ui-monospace, SFMono-Regular, Menlo, monospace; opacity:.72; }
+    .boot-trail[hidden] { display:none; }
+    /* A long trail scrolls from its top rather than overflowing both edges. */
+    #loading.recovering { overflow-y:auto; place-content:safe center; }
+  </style>
+  <script type="text/plain" data-src="explorer/conversation.js"></script>
+</head>
+<body>
+  <div id="loading" role="status" aria-label="Opening Quantlay">
+    <div class="lockup">
+      <img class="field" src="wordmark-field.svg?v=dedd00c38435" width="560" height="170" alt="" aria-hidden="true">
+      <img class="word" src="wordmark.svg?v=e9da5916cea2" width="560" height="170" alt="Quantlay">
+    </div>
+    <p class="boot-readout" aria-hidden="true"><span class="boot-word">Opening</span><span class="boot-count">0 of 3</span></p>
+    <div class="boot-failure" hidden><p>Quantlay has not finished opening. Your saved views are kept.</p>
+      <button type="button" onclick="location.reload()">Retry opening Quantlay</button></div>
+    <div class="boot-recovery" hidden><p>The browser closed Quantlay to free memory, so it reopened here instead of reloading the last page.</p>
+      <div class="boot-actions"><button type="button" data-open="resume">Reopen the last page</button>
+        <button type="button" data-open="week">Open this week</button></div>
+      <pre class="boot-trail" hidden></pre>
+      <button type="button" class="boot-copy" hidden>Copy what it recorded</button></div>
+  </div>
+  <script>
+    // The screen gives way to the app's first frame alone. Boot has its own
+    // ceiling, not the eight seconds a block on a page gets: starting the
+    // engine on a slow connection is a long wait that is expected, so the
+    // readout shows it moving and only a failed script, or 45 seconds,
+    // turns it into a failure and a retry.
+    const bootCeiling = 45000;
+    const bootFailure = () => {
+      const loading=document.getElementById('loading'), failure=document.querySelector('.boot-failure');
+      if(!loading || !failure || failure.hidden===false) return;
+      clearTimeout(bootDeadline);
+      bootRing.hold();
+      loading.classList.add('failed'); failure.hidden=false;
+      loading.setAttribute('aria-label','Quantlay has not finished opening');
+    };
+    const bootDeadline = setTimeout(bootFailure, bootCeiling);
+    const bootStill = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // The readout's quantity: the app's declared parts that have arrived,
+    // its code and its renderer as the browser records them, then its first
+    // page. It counts what has happened, never an estimate.
+    const bootParts = [/main\.dart\.(js|mjs|wasm)(\?|$)/, /(canvaskit|skwasm)[^/]*\.wasm/];
+    const bootArrived = new Set();
+    const bootShow = (done) => {
+      const count = document.querySelector('.boot-count');
+      if (count) count.textContent = `${done ? bootParts.length + 1 : bootArrived.size} of ${bootParts.length + 1}`;
+    };
+    try {
+      new PerformanceObserver((list) => {
+        for (const entry of list.getEntries()) {
+          bootParts.forEach((part, i) => { if (part.test(entry.name)) bootArrived.add(i); });
+        }
+        bootShow(false);
+      }).observe({ type: 'resource', buffered: true });
+    } catch (_) {}
+
+    // The Q's ring. The drawn wordmark carries it bent toward the word; its
+    // round state is the same ring at its base radius around the core. Both
+    // come from the file itself, so a regenerated mark flexes as drawn.
+    const bootRing = (() => {
+      const loading = document.getElementById('loading');
+      const img = loading?.querySelector('img.word');
+      const still = { settle: (done) => done(), hold() {} };
+      if (!loading || !img || bootStill || !window.fetch || !window.DOMParser) return still;
+      let ring = null, round = [], bent = [], level = 0, frame = 0, held = false;
+      const draw = (t) => {
+        level = t;
+        ring?.setAttribute('d', 'M' + round.map(([x, y], i) =>
+          `${(x + (bent[i][0] - x) * t).toFixed(2)} ${(y + (bent[i][1] - y) * t).toFixed(2)}`).join(' L') + ' Z');
+      };
+      const run = (to, ms, done) => {
+        cancelAnimationFrame(frame);
+        const from = level, start = performance.now();
+        const step = (now) => {
+          const k = Math.min(1, (now - start) / ms), eased = 1 - Math.pow(1 - k, 3);
+          draw(from + (to - from) * eased);
+          if (k < 1) frame = requestAnimationFrame(step); else done?.();
+        };
+        frame = requestAnimationFrame(step);
+      };
+      const reveal = () => loading.classList.remove('inlining');
+      loading.classList.add('inlining');
+      const fallback = setTimeout(reveal, 600);
+      fetch(img.currentSrc || img.src).then((r) => r.ok ? r.text() : Promise.reject()).then((text) => {
+        const drawn = new DOMParser().parseFromString(text, 'image/svg+xml').documentElement;
+        const svg = document.importNode(drawn, true);
+        const path = svg.querySelector(':scope > path'), core = svg.querySelector(':scope > circle');
+        if (!path || !core || !img.isConnected || held) return;
+        const cx = +core.getAttribute('cx'), cy = +core.getAttribute('cy');
+        const numbers = (path.getAttribute('d').match(/-?\d+(\.\d+)?/g) || []).map(Number);
+        for (let i = 0; i + 1 < numbers.length; i += 2) bent.push([numbers[i], numbers[i + 1]]);
+        if (bent.length < 12 || !isFinite(cx) || !isFinite(cy)) { bent = []; return; }
+        const base = Math.min(...bent.map(([x, y]) => Math.hypot(x - cx, y - cy)));
+        round = bent.map(([x, y]) => {
+          const a = Math.atan2(y - cy, x - cx);
+          return [cx + base * Math.cos(a), cy + base * Math.sin(a)];
+        });
+        ring = path;
+        svg.setAttribute('class', 'word');
+        svg.setAttribute('width', '560'); svg.setAttribute('height', '170');
+        svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', 'Quantlay');
+        draw(0);
+        img.replaceWith(svg);
+        clearTimeout(fallback); reveal();
+        // Round first, then out of round toward the word, and held there.
+        requestAnimationFrame(() => run(1, 700));
+      }).catch(() => { clearTimeout(fallback); reveal(); });
+      return {
+        // Back to round once, as the shell paints.
+        settle: (done) => ring && !held ? run(0, 240, done) : done(),
+        // Still from here on: a failure or a recovery shows the mark as drawn.
+        hold() { held = true; cancelAnimationFrame(frame); if (ring) draw(1); reveal(); },
+      };
+    })();
+
+    window.addEventListener('error', (e) => { const t=e.target; if (t && t.tagName === 'SCRIPT') bootFailure(); }, true);
+    window.addEventListener('flutter-first-frame', () => {
+      clearTimeout(bootDeadline);
+      if (window.performance && performance.mark) performance.mark('quantlay:first-frame');
+      const loading = document.getElementById('loading');
+      if (!loading) return;
+      bootShow(true);
+      if (bootStill) { loading.remove(); return; }
+      // The shell has painted: the ring returns to round once, then goes.
+      loading.classList.add('settling');
+      bootRing.settle(() => {});
+      setTimeout(() => loading.remove(), 420);
+    }, {once:true});
+  </script>
+  <script type="text/plain" data-src="explorer/renderer.js"></script>
+  <script type="text/plain" data-src="explorer/market_charts.js"></script>
+  <script>
+    // Clean-exit marker. iOS can reclaim a backgrounded tab's process without
+    // a pagehide, and Safari then reloads the same URL into the same memory
+    // pressure. A running page keeps the marker 'open' and marks it 'clean'
+    // when it leaves. A boot that finds it open, recent, and held by no live
+    // tab follows a kill: it shows an empty page with one line of explanation
+    // and starts nothing until the reader chooses where to go.
+    // Anything that goes wrong in this check starts the app as before.
+    //
+    // Development trail: each step a boot reaches (this script's, and the
+    // app's through window.quantlayTrail), and a heartbeat once a second,
+    // kept in storage that outlives a kill. Off the public site the recovery
+    // page shows the last session's trail: a heartbeat that stops beside the
+    // last step means the page froze there; one that ran on means something
+    // else ended it. A beat that comes late records how long the main thread
+    // was held. Off the public site, each beat also reads a gauge of what the
+    // page holds: CanvasKit's heap (it only grows), the elements and canvases
+    // in the page with its open shadow roots, and what the app reports
+    // through window.quantlayGauge (its images, the frames it drew). And a
+    // watchdog in a worker, which runs while the main thread does not, keeps
+    // the main thread's last sign of life, the last frame, and its own last
+    // tick in IndexedDB: a page that froze before it closed reads apart from
+    // one that was closed while it ran.
+    //
+    // The same tail also leaves the phone without a cable, off the public
+    // site. A kill destroys memory, not storage, so at the next boot the
+    // last session's trail, heartbeat, gauge and watchdog record are still
+    // there to read; when that session left a trail and did not mark a
+    // clean exit they are kept whole under one key before this session's
+    // keys are reset, and the app posts them to the feed once it is
+    // running, then removes the key. It is the only read of the moment
+    // before a kill: anything held in memory died with the page. Every host
+    // keeps the payload, the public site too, so a tester's phone that was
+    // killed reports it: the feed takes the post at /feed/diagnostics.
+    const trailKey = 'quantlay.boot.trail.v1', beatKey = 'quantlay.boot.beat.v1',
+      gaugeKey = 'quantlay.boot.gauge.v1', originKey = 'quantlay.boot.origin.v1';
+    // The clean-exit marker the check below keeps, and the last session's
+    // tail kept for the app to carry off.
+    const markerKey = 'quantlay.session.v1', lastSessionKey = 'quantlay.boot.lastSession.v1';
+    const diagnose = true;
+    // A phone pays for every reading: its gauge runs every fifth beat and
+    // its watchdog ping once a second.
+    const phone = navigator.maxTouchPoints > 1 && matchMedia('(pointer: coarse)').matches;
+    let lastTrail = null, lastBeat = null, lastGauge = null, lastOrigin = null;
+    let lastWatch = Promise.resolve(null), lastSession = null;
+    try {
+      try { lastTrail = JSON.parse(localStorage.getItem(trailKey) || 'null'); } catch (_) {}
+      try { lastBeat = JSON.parse(localStorage.getItem(beatKey) || 'null'); } catch (_) {}
+      try { lastGauge = JSON.parse(localStorage.getItem(gaugeKey) || 'null'); } catch (_) {}
+      try { lastOrigin = JSON.parse(localStorage.getItem(originKey) || 'null'); } catch (_) {}
+      // The payload the app carries off: the tail the recovery page shows,
+      // whole. Only a session that left a trail and did not mark a clean
+      // exit is kept, read from the marker as the check below reads it:
+      // 'open' means the page was running when it ended, 'clean' that it
+      // left, no marker that nothing is known. Written before the reset so
+      // nothing of the dead session is lost; the watchdog's record joins
+      // once IndexedDB has answered.
+      if (diagnose && Array.isArray(lastTrail) && lastTrail.length) {
+        try {
+          let marker = null;
+          try { marker = JSON.parse(localStorage.getItem(markerKey) || 'null'); } catch (_) {}
+          const state = marker && typeof marker === 'object' ? marker.state : null;
+          const ended = state === 'open' ? 'killed' : state === 'clean' ? 'clean' : 'unknown';
+          const readings = Array.isArray(lastGauge) ? lastGauge : [];
+          if (ended !== 'clean') {
+            lastSession = {
+              version: 1,
+              origin: typeof lastOrigin === 'number' ? lastOrigin : null,
+              ended,
+              userAgent: navigator.userAgent,
+              // The hash this boot opened on: after a kill Safari reopens
+              // the tab on the URL it was at, so it is the dead session's
+              // then; a boot from another tab or a bookmark records its
+              // own start, and the trail's page steps say where the dead
+              // session went.
+              url: location.hash || location.pathname,
+              trail: lastTrail.slice(-64),
+              beat: typeof lastBeat === 'number' ? lastBeat : null,
+              // The first reading, what the page began with, and the last 24.
+              gauge: readings.length > 25 ? [readings[0], ...readings.slice(-24)] : readings,
+              watchdog: null,
+            };
+            localStorage.setItem(lastSessionKey, JSON.stringify(lastSession));
+          }
+        } catch (_) { lastSession = null; }
+      }
+      try {
+        localStorage.removeItem(beatKey); localStorage.removeItem(gaugeKey);
+        localStorage.setItem(originKey, JSON.stringify(Math.round(performance.timeOrigin)));
+      } catch (_) {}
+      const trail = [];
+      window.quantlayTrail = (step) => {
+        // A step is cut at a length the app's allocation lines fit under:
+        // the population line runs near a hundred characters, and a count
+        // cut short is a count lost.
+        trail.push([String(step).slice(0, 160), Math.round(performance.now())]);
+        // The last 200 steps, rolling: the recovery page shows the last 16
+        // of them and the payload carries the last 64, from the same store.
+        if (trail.length > 200) trail.shift();
+        try { localStorage.setItem(trailKey, JSON.stringify(trail)); } catch (_) {}
+      };
+      quantlayTrail('page script');
+      if (diagnose) {
+        // The last session's watchdog record is read before this session's
+        // watchdog starts writing over it.
+        const store = () => new Promise((resolve, reject) => {
+          const open = indexedDB.open('quantlay-watch', 1);
+          open.onupgradeneeded = () => open.result.createObjectStore('watch');
+          open.onsuccess = () => resolve(open.result);
+          open.onerror = () => reject(open.error);
+        });
+        lastWatch = store().then((db) => new Promise((resolve) => {
+          const read = db.transaction('watch').objectStore('watch').get('last');
+          read.onsuccess = () => { resolve(read.result || null); db.close(); };
+          read.onerror = () => { resolve(null); db.close(); };
+        })).catch(() => null);
+        // The watchdog's record of the same session joins the payload,
+        // unless the app has posted it and removed the key by then.
+        lastWatch.then((watch) => {
+          if (!lastSession || !watch || watch.origin !== lastOrigin) return;
+          try {
+            if (localStorage.getItem(lastSessionKey) === null) return;
+            lastSession.watchdog = {
+              main: watch.main || null, frame: watch.frame || null, worker: watch.worker || null,
+            };
+            localStorage.setItem(lastSessionKey, JSON.stringify(lastSession));
+          } catch (_) {}
+        }).catch(() => {});
+        lastWatch.then(() => {
+          const source = `
+            let db = null, origin = 0, main = 0, frame = 0;
+            const open = indexedDB.open('quantlay-watch', 1);
+            open.onupgradeneeded = () => open.result.createObjectStore('watch');
+            open.onsuccess = () => { db = open.result; };
+            onmessage = (event) => { [origin, main, frame] = event.data; };
+            setInterval(() => {
+              if (!db || !origin) return;
+              try {
+                db.transaction('watch', 'readwrite').objectStore('watch')
+                  .put({ origin, main, frame, worker: Date.now() }, 'last');
+              } catch (_) {}
+            }, 500);`;
+          const watchdog = new Worker(URL.createObjectURL(
+            new Blob([source], { type: 'text/javascript' })));
+          const origin = Math.round(performance.timeOrigin);
+          setInterval(() => watchdog.postMessage(
+            [origin, Date.now(), window.quantlayFrameAt || 0]), phone ? 1000 : 250);
+        }).catch(() => {});
+      }
+      const gauge = [];
+      const mb = (bytes) => Math.round(bytes / 1048576) + 'MB';
+      const read = () => {
+        let elements = 0, canvases = 0;
+        const walk = (root) => {
+          for (const element of root.querySelectorAll('*')) {
+            elements++;
+            if (element.tagName === 'CANVAS') canvases++;
+            if (element.shadowRoot) walk(element.shadowRoot);
+          }
+        };
+        walk(document);
+        const heap = window.flutterCanvasKit?.HEAPU8?.buffer?.byteLength;
+        return [
+          'wasm ' + (heap ? mb(heap) : '–'),
+          performance.memory ? 'js ' + mb(performance.memory.usedJSHeapSize) : null,
+          'dom ' + elements, 'canvas ' + canvases, window.quantlayGauge || null,
+        ].filter(Boolean).join(' · ');
+      };
+      // A hidden page's beat is throttled by the browser to every second or
+      // two and its frames stop: a late beat there is the browser's doing,
+      // not the main thread's. The trail records each change of view and,
+      // on the first beat back in view, how long the page was away.
+      let hiddenAt = null, resumedAt = null, beats = 0;
+      document.addEventListener('visibilitychange', () => {
+        const now = performance.now();
+        if (document.visibilityState === 'hidden') hiddenAt = now;
+        else resumedAt = now;
+        quantlayTrail(document.visibilityState);
+      });
+      let previous = performance.now();
+      setInterval(() => {
+        const now = performance.now();
+        const late = now - previous - 1000;
+        if (document.visibilityState === 'visible') {
+          if (resumedAt !== null) {
+            const away = hiddenAt === null ? 0 : Math.round((resumedAt - hiddenAt) / 1000);
+            quantlayTrail('resumed after ' + away + 's');
+            hiddenAt = resumedAt = null;
+          } else if (late > 500) {
+            // A beat this late in view was held: the main thread did not yield.
+            quantlayTrail('main thread held ' + Math.round(late) + 'ms');
+          }
+        }
+        previous = now;
+        const at = Math.round(now);
+        try { localStorage.setItem(beatKey, JSON.stringify(at)); } catch (_) {}
+        if (!diagnose) return;
+        beats++;
+        if (phone && beats % 5 !== 1) return;
+        try {
+          gauge.push([at, read() + ' · ' + document.visibilityState[0]]);
+          // The first reading stays: it is what the page began with.
+          if (gauge.length > 150) gauge.splice(1, 1);
+          localStorage.setItem(gaugeKey, JSON.stringify(gauge));
+        } catch (_) {}
+      }, 1000);
+    } catch (_) { window.quantlayTrail = () => {}; }
+    // A section's code arrives as its own script the first time the section
+    // is shown (a deferred part of the compiled app). The runtime asks this
+    // hook for it: the URL carries the app's own stamp, so a cache never
+    // pairs an old part with a new app, and the trail names each part.
+    self.dartDeferredLibraryLoader = (uri, success, error, loadId) => {
+      const stamp = (document.querySelector('script[src*="main.dart.js"]')?.src || '').split('?')[1] || '';
+      const part = document.createElement('script');
+      part.src = uri + (stamp ? '?' + stamp : '');
+      part.async = false;
+      part.onload = () => { quantlayTrail('part ' + loadId + ' loaded'); success(); };
+      part.onerror = () => { quantlayTrail('part ' + loadId + ' failed'); error(new Error('part ' + uri + ' did not load')); };
+      quantlayTrail('part ' + loadId + ' requested');
+      document.body.appendChild(part);
+    };
+    let appStarted = false;
+    const bootApp = () => {
+      if (appStarted) return;
+      appStarted = true;
+      // Only the engine boots here. The explorer renderers (the inert
+      // script tags above, stamped per release) are fetched by the app when
+      // a view that mounts one first appears, so a page that shows none of
+      // them, the landing above all, never parses them.
+      const script = document.createElement('script');
+      script.src = 'flutter_bootstrap.js';
+      script.async = true;
+      script.onload = () => quantlayTrail('flutter bootstrap loaded');
+      document.body.appendChild(script);
+    };
+    try { (() => {
+      const key = markerKey, recent = 12 * 60 * 60 * 1000;
+      const mark = (state) => {
+        try { localStorage.setItem(key, JSON.stringify({ state, at: Date.now() })); } catch (_) {}
+      };
+      let previous = null;
+      try { previous = JSON.parse(localStorage.getItem(key) || 'null'); } catch (_) {}
+      const suspect = !!previous && previous.state === 'open' &&
+        typeof previous.at === 'number' && Date.now() - previous.at < recent;
+      // Every running page answers, so a second tab never reads a live one
+      // as killed.
+      let channel = null;
+      try { channel = new BroadcastChannel(key); } catch (_) {}
+      channel?.addEventListener('message', (event) => {
+        if (event.data === 'alive?') channel.postMessage('alive');
+      });
+      let leaving = false;
+      mark('open');
+      addEventListener('pagehide', () => { leaving = true; mark('clean'); });
+      addEventListener('pageshow', (event) => {
+        if (event.persisted) { leaving = false; mark('open'); }
+      });
+      // A background kill follows the page leaving view, so the stamp is
+      // refreshed then: a recent stamp means a recent kill.
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'hidden' && !leaving) mark('open');
+      });
+      const recover = () => {
+        const from = location.hash;
+        try {
+          localStorage.setItem('quantlay.session.recovered.v1',
+            JSON.stringify({ from, at: new Date().toISOString() }));
+        } catch (_) {}
+        const loading = document.getElementById('loading');
+        const panel = document.querySelector('.boot-recovery');
+        const resume = panel?.querySelector('[data-open="resume"]');
+        const week = panel?.querySelector('[data-open="week"]');
+        if (!loading || !panel || !resume || !week) return bootApp();
+        clearTimeout(bootDeadline);
+        bootRing.hold();
+        loading.classList.add('recovering');
+        loading.setAttribute('aria-label', 'Quantlay reopened without loading a page');
+        panel.hidden = false;
+        // Development: where the last session stopped.
+        const box = panel.querySelector('.boot-trail');
+        if (box && Array.isArray(lastTrail) && lastTrail.length &&
+            location.hostname !== 'quantlay.world') {
+          const at = (ms) => (ms / 1000).toFixed(1).padStart(6) + 's';
+          // The last eight readings, and six spread over what came before,
+          // the first kept.
+          const readings = Array.isArray(lastGauge) ? lastGauge : [];
+          const tail = readings.slice(-8), head = readings.slice(0, -8);
+          const spread = head.length <= 6 ? head : Array.from({ length: 6 },
+            (_, i) => head[Math.round(i * (head.length - 1) / 5)]);
+          const held = [...spread, ...tail];
+          box.textContent = ['Before it closed:',
+            ...lastTrail.slice(-16).map(([step, ms]) => at(ms) + '  ' + step),
+            typeof lastBeat === 'number' ? at(lastBeat) + '  last heartbeat' : '        no heartbeat recorded',
+            ...(held.length ? ['', 'What it held:', ...held.map(([ms, text]) => at(ms) + '  ' + text)] : []),
+          ].join('\n');
+          // One tap copies everything above, the watchdog's lines included.
+          const copy = panel.querySelector('.boot-copy');
+          if (copy) {
+            copy.hidden = false;
+            copy.addEventListener('click', () => {
+              const text = box.textContent;
+              const area = document.createElement('textarea');
+              area.value = text;
+              area.setAttribute('readonly', '');
+              area.style.cssText = 'position:fixed;top:0;left:0;opacity:0;';
+              document.body.appendChild(area);
+              area.focus();
+              area.setSelectionRange(0, text.length);
+              let copied = false;
+              try { copied = document.execCommand('copy'); } catch (_) {}
+              area.remove();
+              copy.textContent = copied ? 'Copied' : 'Select the text above to copy it';
+            });
+          }
+          // The watchdog's record of the same session, when it kept one.
+          lastWatch.then((watch) => {
+            if (!watch || watch.origin !== lastOrigin) return;
+            const since = (epoch) => epoch ? at(epoch - watch.origin) : '     –';
+            box.textContent += ['', '', 'Watchdog:',
+              since(watch.main) + '  main thread last answered',
+              since(watch.frame) + '  last frame drawn',
+              since(watch.worker) + '  page last alive',
+            ].join('\n');
+          });
+          box.hidden = false;
+        }
+        // On the week page already, the week is the only way forward.
+        resume.hidden = (from.replace(/^#/, '').split('?')[0] || '/') === '/';
+        const open = (hash) => {
+          history.replaceState(history.state, '', location.pathname + location.search + hash);
+          panel.hidden = true;
+          loading.classList.remove('recovering');
+          loading.setAttribute('aria-label', 'Opening Quantlay');
+          setTimeout(bootFailure, 45000);
+          bootApp();
+        };
+        resume.addEventListener('click', () => open(from || '#/'), { once: true });
+        week.addEventListener('click', () => open('#/'), { once: true });
+      };
+      // A payload is checked the same way whatever the marker's age: the
+      // tab that wrote the trail may still be open beside this one, and a
+      // live session is not a record to carry off.
+      if (!suspect && !lastSession) return bootApp();
+      if (!channel) return suspect ? recover() : bootApp();
+      let alive = false;
+      const heard = (event) => { if (event.data === 'alive') alive = true; };
+      channel.addEventListener('message', heard);
+      channel.postMessage('alive?');
+      setTimeout(() => {
+        try {
+          channel.removeEventListener('message', heard);
+          if (alive) {
+            // A live tab answered: the open marker was its own, not a dead
+            // session's, so there is nothing to carry off.
+            try { localStorage.removeItem(lastSessionKey); } catch (_) {}
+            bootApp();
+          } else if (suspect) recover(); else bootApp();
+        } catch (_) { bootApp(); }
+      }, 250);
+    })(); } catch (_) { bootApp(); }
+  </script>
+</body>
+</html>

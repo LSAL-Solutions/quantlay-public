@@ -1,0 +1,777 @@
+{
+  "object": "QuantlayTeamMediaV1",
+  "copiedFrom": "state-trace-sports media index media_g1",
+  "licensing": "ESPN/NFL imagery is proprietary; snapshotted for internal product use \u2014 a recorded product decision, not a licence grant",
+  "law": "images are static assets vouched for by this gated manifest; identity keys are the served gsisId and nflverse team abbreviation; absence is listed with its reason, never filled with a stock image",
+  "teamsSource": {
+    "url": "https://github.com/nflverse/nflverse-pbp/raw/master/teams_colors_logos.csv",
+    "sha256": "4eab559fcf89cb4eaf61cb63a88abc47b01b6c9049187c59f3efe95888c3d048",
+    "fetchedAt": "2026-09-06T18:45:33Z"
+  },
+  "teams": {
+    "ARI": {
+      "name": "Arizona Cardinals",
+      "nick": "Cardinals",
+      "colors": [
+        "#97233F",
+        "#000000",
+        "#ffb612",
+        "#a5acaf"
+      ],
+      "logo": {
+        "path": "assets/teams/ARI.png",
+        "sha256": "f870b58b43585a5b7717d578dd433b0b1e0c462d64ef4bea2aeb8c03f4ae7854",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/ARI-dark.png",
+        "sha256": "f870b58b43585a5b7717d578dd433b0b1e0c462d64ef4bea2aeb8c03f4ae7854",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ari.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "ATL": {
+      "name": "Atlanta Falcons",
+      "nick": "Falcons",
+      "colors": [
+        "#A71930",
+        "#000000",
+        "#a5acaf",
+        "#a30d2d"
+      ],
+      "logo": {
+        "path": "assets/teams/ATL.png",
+        "sha256": "fe566e9da6f7986b2bac321571bd751247ff93af15c51ae555486fb1bee90c91",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/ATL-dark.png",
+        "sha256": "fe566e9da6f7986b2bac321571bd751247ff93af15c51ae555486fb1bee90c91",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/atl.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "BAL": {
+      "name": "Baltimore Ravens",
+      "nick": "Ravens",
+      "colors": [
+        "#241773",
+        "#9E7C0C",
+        "#9e7c0c",
+        "#c60c30"
+      ],
+      "logo": {
+        "path": "assets/teams/BAL.png",
+        "sha256": "67796023c172c9aeab5bcdac9204823d3590097246ad1cb92971134b5f26dcc0",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/BAL-dark.png",
+        "sha256": "67796023c172c9aeab5bcdac9204823d3590097246ad1cb92971134b5f26dcc0",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/bal.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "BUF": {
+      "name": "Buffalo Bills",
+      "nick": "Bills",
+      "colors": [
+        "#00338D",
+        "#C60C30",
+        "#0c2e82",
+        "#d50a0a"
+      ],
+      "logo": {
+        "path": "assets/teams/BUF.png",
+        "sha256": "79b71e2f536ee29f9d23834e89828883af2d95bf6968cbd07a505444229cdd20",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/BUF-dark.png",
+        "sha256": "79b71e2f536ee29f9d23834e89828883af2d95bf6968cbd07a505444229cdd20",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/buf.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "CAR": {
+      "name": "Carolina Panthers",
+      "nick": "Panthers",
+      "colors": [
+        "#0085CA",
+        "#000000",
+        "#bfc0bf",
+        "#0085ca"
+      ],
+      "logo": {
+        "path": "assets/teams/CAR.png",
+        "sha256": "2cebc1bbdcfd89f28c1578b397f440d229d93fa9a30bfa1193cc286482c82298",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/car.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/CAR-dark.png",
+        "sha256": "2cebc1bbdcfd89f28c1578b397f440d229d93fa9a30bfa1193cc286482c82298",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/car.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "CHI": {
+      "name": "Chicago Bears",
+      "nick": "Bears",
+      "colors": [
+        "#0B162A",
+        "#E64100",
+        "#0b162a",
+        "#E64100"
+      ],
+      "logo": {
+        "path": "assets/teams/CHI.png",
+        "sha256": "fd7b5a207b9ad443f950b384d43dba6cb367c5737ad50a51a15e3893fa31753b",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/CHI-dark.png",
+        "sha256": "fd7b5a207b9ad443f950b384d43dba6cb367c5737ad50a51a15e3893fa31753b",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/chi.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "CIN": {
+      "name": "Cincinnati Bengals",
+      "nick": "Bengals",
+      "colors": [
+        "#FB4F14",
+        "#000000",
+        "#000000",
+        "#d32f1e"
+      ],
+      "logo": {
+        "path": "assets/teams/CIN.png",
+        "sha256": "8e549c0ecac92453140370b2aef3e4a140139b50d16e92507532e8ee49930d4e",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/CIN-dark.png",
+        "sha256": "8e549c0ecac92453140370b2aef3e4a140139b50d16e92507532e8ee49930d4e",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/cin.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "CLE": {
+      "name": "Cleveland Browns",
+      "nick": "Browns",
+      "colors": [
+        "#FF3C00",
+        "#311D00",
+        "#a5acaf",
+        "#d32f1e"
+      ],
+      "logo": {
+        "path": "assets/teams/CLE.png",
+        "sha256": "9b286fc4286dc39b1b5a6a08aab042b456ba5fdce99e45e49a4d1e2672411fa2",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/CLE-dark.png",
+        "sha256": "9b286fc4286dc39b1b5a6a08aab042b456ba5fdce99e45e49a4d1e2672411fa2",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/cle.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "DAL": {
+      "name": "Dallas Cowboys",
+      "nick": "Cowboys",
+      "colors": [
+        "#002244",
+        "#B0B7BC",
+        "#acc0c6",
+        "#a5acaf"
+      ],
+      "logo": {
+        "path": "assets/teams/DAL.png",
+        "sha256": "f4ea9a2ec7d7d500f08db94c8c6f1b23f75361ffe39c4d4b480a684a511ce61e",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/DAL-dark.png",
+        "sha256": "a4612d560386298a5fe5dbb9d1f62e208933b9442782a623bd4a6695e952db00",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/dal.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "DEN": {
+      "name": "Denver Broncos",
+      "nick": "Broncos",
+      "colors": [
+        "#002244",
+        "#FB4F14",
+        "#00234c",
+        "#ff5200"
+      ],
+      "logo": {
+        "path": "assets/teams/DEN.png",
+        "sha256": "c98bec2be32e27b19f79f5da86ac6ef133c78d75ab78aadb28ef36696c3213e8",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/DEN-dark.png",
+        "sha256": "6e7fd6ff89d3fa7f4ad4c914a49d71248144be3a86ee252dba4231db8c3897aa",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/den.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "DET": {
+      "name": "Detroit Lions",
+      "nick": "Lions",
+      "colors": [
+        "#0076B6",
+        "#B0B7BC",
+        "#000000",
+        "#004e89"
+      ],
+      "logo": {
+        "path": "assets/teams/DET.png",
+        "sha256": "9776b567ebab0bd3640165e915d948d8e736e35967dfc19ce62b967cfe7b4eb1",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/DET-dark.png",
+        "sha256": "9776b567ebab0bd3640165e915d948d8e736e35967dfc19ce62b967cfe7b4eb1",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/det.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "GB": {
+      "name": "Green Bay Packers",
+      "nick": "Packers",
+      "colors": [
+        "#203731",
+        "#FFB612",
+        "#1c2d25",
+        "#eead1e"
+      ],
+      "logo": {
+        "path": "assets/teams/GB.png",
+        "sha256": "7ea8154cdbff5db84d248f235c1f1c78a1a8b4cb8c14335b5886ec10ee20b00e",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/GB-dark.png",
+        "sha256": "bb2f1c6da48ce879b7c90cc8f7e44de625810cafc9eb9c1b01d0794c4f53db5f",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/gb.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "HOU": {
+      "name": "Houston Texans",
+      "nick": "Texans",
+      "colors": [
+        "#03202F",
+        "#A71930",
+        "#00071c",
+        "#a30d2d"
+      ],
+      "logo": {
+        "path": "assets/teams/HOU.png",
+        "sha256": "54b0fe559761860e4953851c197d995b2f9c0c4e278164edda7b608ffd64f39b",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/HOU-dark.png",
+        "sha256": "54b0fe559761860e4953851c197d995b2f9c0c4e278164edda7b608ffd64f39b",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/hou.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "IND": {
+      "name": "Indianapolis Colts",
+      "nick": "Colts",
+      "colors": [
+        "#002C5F",
+        "#a5acaf",
+        "#013369",
+        "#9ba1a2"
+      ],
+      "logo": {
+        "path": "assets/teams/IND.png",
+        "sha256": "f1f5222a876f810956aa8d4e75d4e6b47bcb3a6d11f876642b674010233c8a97",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/IND-dark.png",
+        "sha256": "f1f5222a876f810956aa8d4e75d4e6b47bcb3a6d11f876642b674010233c8a97",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ind.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "JAX": {
+      "name": "Jacksonville Jaguars",
+      "nick": "Jaguars",
+      "colors": [
+        "#006778",
+        "#000000",
+        "#9f792c",
+        "#d7a22a"
+      ],
+      "logo": {
+        "path": "assets/teams/JAX.png",
+        "sha256": "15cb9a1c77ebfaea885d0d3a34f33dabc4e6a00eb7d5462148fceed641d49397",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/JAX-dark.png",
+        "sha256": "15cb9a1c77ebfaea885d0d3a34f33dabc4e6a00eb7d5462148fceed641d49397",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/jax.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "KC": {
+      "name": "Kansas City Chiefs",
+      "nick": "Chiefs",
+      "colors": [
+        "#E31837",
+        "#FFB612",
+        "#000000",
+        "#e31837"
+      ],
+      "logo": {
+        "path": "assets/teams/KC.png",
+        "sha256": "3d77958dc6373768919bb2681cbe1b143f56c07a1f013460def665a5026a7f3d",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/KC-dark.png",
+        "sha256": "3d77958dc6373768919bb2681cbe1b143f56c07a1f013460def665a5026a7f3d",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/kc.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "LA": {
+      "name": "Los Angeles Rams",
+      "nick": "Rams",
+      "colors": [
+        "#003594",
+        "#FFD100",
+        "#001532",
+        "#af925d"
+      ],
+      "logo": {
+        "path": "assets/teams/LA.png",
+        "sha256": "e289b738a5e1259cccea921bee02eec881d35b4241761a8c4e12fe5964cab75c",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/LA-dark.png",
+        "sha256": "bcab950eb0446f08fbde39df8910db2cb6849708d68157d45b0ada7242124945",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lar.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "LAC": {
+      "name": "Los Angeles Chargers",
+      "nick": "Chargers",
+      "colors": [
+        "#007BC7",
+        "#ffc20e",
+        "#ffb612",
+        "#001532"
+      ],
+      "logo": {
+        "path": "assets/teams/LAC.png",
+        "sha256": "5400f85bd93129c056717a771da57a97225e15f39c0022107ce89ef993f15bb0",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/LAC-dark.png",
+        "sha256": "5400f85bd93129c056717a771da57a97225e15f39c0022107ce89ef993f15bb0",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lac.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "LV": {
+      "name": "Las Vegas Raiders",
+      "nick": "Raiders",
+      "colors": [
+        "#000000",
+        "#A5ACAF",
+        "#a6aeb0",
+        "#000000"
+      ],
+      "logo": {
+        "path": "assets/teams/LV.png",
+        "sha256": "25fbb03e972ae872fa024026b73c7b63ef9f23c2f2c51f87d1614d800dcee6e7",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/LV-dark.png",
+        "sha256": "0edfae0fcdd8766074d5da4659643ecf3328fbc91de0c51e9d357acf6f32899d",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/lv.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "MIA": {
+      "name": "Miami Dolphins",
+      "nick": "Dolphins",
+      "colors": [
+        "#008E97",
+        "#F58220",
+        "#005778",
+        "#008e97"
+      ],
+      "logo": {
+        "path": "assets/teams/MIA.png",
+        "sha256": "b9631269a82abda39bd748afc82390679ca67bfc167bc3581665e237407de8e0",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/MIA-dark.png",
+        "sha256": "b9631269a82abda39bd748afc82390679ca67bfc167bc3581665e237407de8e0",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/mia.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "MIN": {
+      "name": "Minnesota Vikings",
+      "nick": "Vikings",
+      "colors": [
+        "#4F2683",
+        "#FFC62F",
+        "#e9bf9b",
+        "#000000"
+      ],
+      "logo": {
+        "path": "assets/teams/MIN.png",
+        "sha256": "72759956b149bc1c9496ea6ebb9a6ae34093dfed371cc6abb425c13f14f53448",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/MIN-dark.png",
+        "sha256": "ad12c95cdc282ff5f1ab1aa1005accc4ddd7d456e3b00c116a67478df1f5a600",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/min.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "NE": {
+      "name": "New England Patriots",
+      "nick": "Patriots",
+      "colors": [
+        "#002244",
+        "#C60C30",
+        "#b0b7bc",
+        "#001532"
+      ],
+      "logo": {
+        "path": "assets/teams/NE.png",
+        "sha256": "dac19aa9a573dcf9075e2422bee3e35a4955b9ab494bb3191ab3bacfd3609729",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/NE-dark.png",
+        "sha256": "dac19aa9a573dcf9075e2422bee3e35a4955b9ab494bb3191ab3bacfd3609729",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ne.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "NO": {
+      "name": "New Orleans Saints",
+      "nick": "Saints",
+      "colors": [
+        "#D3BC8D",
+        "#000000",
+        "#9f8958",
+        "#000000"
+      ],
+      "logo": {
+        "path": "assets/teams/NO.png",
+        "sha256": "68ddfdf1d7ee8317f1af083a0c6d59142a11e8af4dad73c3c50bbafc338e0a94",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/NO-dark.png",
+        "sha256": "68ddfdf1d7ee8317f1af083a0c6d59142a11e8af4dad73c3c50bbafc338e0a94",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/no.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "NYG": {
+      "name": "New York Giants",
+      "nick": "Giants",
+      "colors": [
+        "#0B2265",
+        "#A71930",
+        "#a5acaf",
+        "#012352"
+      ],
+      "logo": {
+        "path": "assets/teams/NYG.png",
+        "sha256": "62e361850e7ba3a50dfd09cbb38429e994d1c23b0f999c74421f10e37c7067e7",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/NYG-dark.png",
+        "sha256": "5a772c3ec7eb3ebb22a521d67b6ec3a6892feabf46a1b80a74765c351a400a8f",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/nyg.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "NYJ": {
+      "name": "New York Jets",
+      "nick": "Jets",
+      "colors": [
+        "#003F2D",
+        "#000000"
+      ],
+      "logo": {
+        "path": "assets/teams/NYJ.png",
+        "sha256": "775ed4d09852045b7b3337bd2109361c43be72a35ddf2f76c3f8cb99b338161d",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/NYJ-dark.png",
+        "sha256": "b684b4aa1d573d22b5334634676535a19d5edcf2884944e8dc0288b44eb09e31",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/nyj.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "PHI": {
+      "name": "Philadelphia Eagles",
+      "nick": "Eagles",
+      "colors": [
+        "#004C54",
+        "#A5ACAF",
+        "#acc0c6",
+        "#000000"
+      ],
+      "logo": {
+        "path": "assets/teams/PHI.png",
+        "sha256": "2875f50f8b756ed5ea3866105b4683f5c603aa542e2c7f7870287e1d3d006100",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/PHI-dark.png",
+        "sha256": "2875f50f8b756ed5ea3866105b4683f5c603aa542e2c7f7870287e1d3d006100",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/phi.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "PIT": {
+      "name": "Pittsburgh Steelers",
+      "nick": "Steelers",
+      "colors": [
+        "#000000",
+        "#FFB612",
+        "#c60c30",
+        "#00539b"
+      ],
+      "logo": {
+        "path": "assets/teams/PIT.png",
+        "sha256": "806bcb72e75ed184a99bea34df458e6cd87145fc9a863945f3356b01122aeb6f",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/PIT-dark.png",
+        "sha256": "806bcb72e75ed184a99bea34df458e6cd87145fc9a863945f3356b01122aeb6f",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/pit.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "SEA": {
+      "name": "Seattle Seahawks",
+      "nick": "Seahawks",
+      "colors": [
+        "#002244",
+        "#69be28",
+        "#a5acaf",
+        "#001532"
+      ],
+      "logo": {
+        "path": "assets/teams/SEA.png",
+        "sha256": "2546b1d4fe5cf6c2d75cda53d3fb56bbc4dd43c6b00200586dab5a85df8fa492",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/SEA-dark.png",
+        "sha256": "2546b1d4fe5cf6c2d75cda53d3fb56bbc4dd43c6b00200586dab5a85df8fa492",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sea.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "SF": {
+      "name": "San Francisco 49ers",
+      "nick": "49ers",
+      "colors": [
+        "#AA0000",
+        "#B3995D",
+        "#000000",
+        "#a5acaf"
+      ],
+      "logo": {
+        "path": "assets/teams/SF.png",
+        "sha256": "82ae812f6c15718ce5abdd402863e8b4553fa9971e4baa5d45ff585c52948a45",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/SF-dark.png",
+        "sha256": "82ae812f6c15718ce5abdd402863e8b4553fa9971e4baa5d45ff585c52948a45",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/sf.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "TB": {
+      "name": "Tampa Bay Buccaneers",
+      "nick": "Buccaneers",
+      "colors": [
+        "#A71930",
+        "#322F2B",
+        "#000000",
+        "#ff7900"
+      ],
+      "logo": {
+        "path": "assets/teams/TB.png",
+        "sha256": "bcc5d267024650938c9f35558077fe00a31913b89c61768d4ebb63d1ea31fbfd",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/TB-dark.png",
+        "sha256": "bcc5d267024650938c9f35558077fe00a31913b89c61768d4ebb63d1ea31fbfd",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/tb.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "TEN": {
+      "name": "Tennessee Titans",
+      "nick": "Titans",
+      "colors": [
+        "#4495D2",
+        "#D50A0A"
+      ],
+      "logo": {
+        "path": "assets/teams/TEN.png",
+        "sha256": "27cf283fca5b2e9e1c5e995a465a54223424c157d2013b603a6491f99333cf45",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/TEN-dark.png",
+        "sha256": "27cf283fca5b2e9e1c5e995a465a54223424c157d2013b603a6491f99333cf45",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ten.png",
+        "width": 500,
+        "height": 500
+      }
+    },
+    "WAS": {
+      "name": "Washington Commanders",
+      "nick": "Commanders",
+      "colors": [
+        "#5A1414",
+        "#FFB612",
+        "#000000",
+        "#5b2b2f"
+      ],
+      "logo": {
+        "path": "assets/teams/WAS.png",
+        "sha256": "2f67805ef9e385a4c67adb0a9320706bd481a52e3aa0e0faea995dad2b501112",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+        "width": 500,
+        "height": 500
+      },
+      "logoDark": {
+        "path": "assets/teams/WAS-dark.png",
+        "sha256": "2f67805ef9e385a4c67adb0a9320706bd481a52e3aa0e0faea995dad2b501112",
+        "source": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/wsh.png",
+        "width": 500,
+        "height": 500
+      }
+    }
+  }
+}

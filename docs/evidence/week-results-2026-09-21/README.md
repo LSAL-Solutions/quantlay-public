@@ -1,0 +1,1 @@
+Browser verification of the 270px results accordion, 26px team marks and kickoff/surprise ordering. Screenshots use explicitly labeled test events and publication receipts from `tests/week-results.spec.mjs`; these are not production result evidence. Tested at 1440×950 and 390×950 in both themes.

@@ -1,0 +1,16 @@
+{
+  "date": "2026-09-19T02:29:36.897Z",
+  "scrollEvidence": {
+    "beforeY": 431,
+    "afterY": 347,
+    "selected": null,
+    "gesture": "Chromium CDP touch swipe on plot interior; no OS edge gesture claim"
+  },
+  "browserBack": "Focused chart returns to the same game",
+  "offscreen": {
+    "created": 5,
+    "disposed": 5,
+    "views": []
+  },
+  "errors": []
+}

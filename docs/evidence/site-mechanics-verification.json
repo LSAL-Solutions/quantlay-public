@@ -1,0 +1,325 @@
+{
+  "started": "2026-09-22T16:57:53.219Z",
+  "deployment": "not performed",
+  "inputs": [
+    {
+      "path": "lib/main.dart",
+      "sha256": "1104317611028439ef53232dac30fec95e9824585a1761b3e6d7143293c0e349"
+    },
+    {
+      "path": "lib/design_system.dart",
+      "sha256": "6dc3bbb7707612b0fd3f79ea7718c44f1eeec6c599013896a43dc84cdf83f07b"
+    },
+    {
+      "path": "lib/theme.dart",
+      "sha256": "71a9fc8c708792c125835b68a811f85fb3eda5b8d6520a3a29a41834bc367c03"
+    },
+    {
+      "path": "lib/theme/quantlay_action_language.dart",
+      "sha256": "a71e1b7965e3afed3fd414c65735ac4944e274a0da7e24e77398af7cc278ae97"
+    },
+    {
+      "path": "lib/theme/quantlay_action_tokens.dart",
+      "sha256": "f99d4d93fdfc1382e81ca0715ff5b92078efe3f03ba59f4161be395c8b01af6b"
+    },
+    {
+      "path": "lib/theme/quantlay_arrival.dart",
+      "sha256": "583cb5460949324a06612d417d4f60114bdf75d297bc7e6d165ca64d22873a58"
+    },
+    {
+      "path": "lib/theme/quantlay_carousel_theme.dart",
+      "sha256": "12ab06e9913ecafd1d181eb1e115915606cbcab79248f0a89390d9fff40e5ed4"
+    },
+    {
+      "path": "lib/theme/quantlay_chart_theme.dart",
+      "sha256": "6649a2f21b2ea6bbee13705e8252ae671f032e029d01aad1e7e9c9164962edc8"
+    },
+    {
+      "path": "lib/theme/quantlay_chat_theme.dart",
+      "sha256": "ba8b07c3861ab994486ec4bb4ecc9eb797f4b59bdd7e4e8c313a980dd411dd9f"
+    },
+    {
+      "path": "lib/theme/quantlay_collapse.dart",
+      "sha256": "1016e875bedd5ec911521c09465240e9829d2194b3fab65dc20e4e77e5292db3"
+    },
+    {
+      "path": "lib/theme/quantlay_colors.dart",
+      "sha256": "d114e71bce71e98583cc058686c083adf3c672f39d0c0a08d456edee4bbf301b"
+    },
+    {
+      "path": "lib/theme/quantlay_component_themes.dart",
+      "sha256": "8de005d0ec38762e846b9adf3fc956d80ec9e0dcb615f922d510ed3ec892752c"
+    },
+    {
+      "path": "lib/theme/quantlay_expression.dart",
+      "sha256": "00bff7eddb41892d6b9d5ba27d5ddb2a653279efd4308134d0a3e661ff049216"
+    },
+    {
+      "path": "lib/theme/quantlay_extensions.dart",
+      "sha256": "7764467b6ab93c95469f4d13786800f416c0f2707d7139abd0e1464ae9eefe0d"
+    },
+    {
+      "path": "lib/theme/quantlay_guidance.dart",
+      "sha256": "4814675f1b14c86e9d727bfd70f597624d76d2f3d62f7911fc0c1073e13faea9"
+    },
+    {
+      "path": "lib/theme/quantlay_hero_header_theme.dart",
+      "sha256": "00da90290ecbbe357ad8530489e7286aaa5cafb7e9b30458f87a02dfad9b9476"
+    },
+    {
+      "path": "lib/theme/quantlay_matchup_shapes.dart",
+      "sha256": "284c160512c37291f6d185ba256f9e12d77353953a8469d8dc60e50a94fbff71"
+    },
+    {
+      "path": "lib/theme/quantlay_motion.dart",
+      "sha256": "85b8408dc218f873d62ebfbd41d2e36a30733c779c5b0222257936f086936a27"
+    },
+    {
+      "path": "lib/theme/quantlay_navigation_colors.dart",
+      "sha256": "65623cd8201c03645ea95eebb1245b6eabd5937f205288e55f9a6eaa2f9bb563"
+    },
+    {
+      "path": "lib/theme/quantlay_population_type.dart",
+      "sha256": "c3b874a5c613edb550c513b6ca57a4dc75b513ce8229f84c4b1a955e1bc08a2a"
+    },
+    {
+      "path": "lib/theme/quantlay_reader_theme.dart",
+      "sha256": "b451a783091800e0421cc69eb4bd5d714f3572a0856aec4367a9d011c0d2a366"
+    },
+    {
+      "path": "lib/theme/quantlay_register_theme.dart",
+      "sha256": "022197f5b51e5d31c38e1d115548ad62428566810820144e4ed6828d391954fd"
+    },
+    {
+      "path": "lib/theme/quantlay_render_palette.dart",
+      "sha256": "7fa2d5b66ae740fd880a1cd6e4bc674c8567d82e3868a97be303cace9ef8de78"
+    },
+    {
+      "path": "lib/theme/quantlay_scroll_theme.dart",
+      "sha256": "36c96cf2b350d491363c6efd557ab588425616990c515ccaedde38914788238c"
+    },
+    {
+      "path": "lib/theme/quantlay_shape_library.dart",
+      "sha256": "eaf975b7bffe070f37ef195e3ee42cbde3df1da9fceada9cae8db63c771c6981"
+    },
+    {
+      "path": "lib/theme/quantlay_spacing.dart",
+      "sha256": "bf99722f64c0fa95ec1dfa906089f208509cabb662b269253a5515a66a0c0434"
+    },
+    {
+      "path": "lib/theme/quantlay_surface_shapes.dart",
+      "sha256": "ee647b39ff8ea057ab0edb68dd75ce4ea17537bfda5ec1f4038d81137659bc12"
+    },
+    {
+      "path": "lib/theme/quantlay_surfaces.dart",
+      "sha256": "d9990200097322b477ec1fd25bcde5e306c83530d85f01b3d319d2e5a06c9025"
+    },
+    {
+      "path": "lib/theme/quantlay_tactile.dart",
+      "sha256": "aa8dc599bbca1dd0a0c97870c723551738ee717d739caeaac2d9a5e97a80087d"
+    },
+    {
+      "path": "lib/theme/quantlay_team_identity.dart",
+      "sha256": "a4707253c4d952e7be91cfbb0920efc8ef266179e6b4488f92174050d9993e76"
+    },
+    {
+      "path": "lib/theme/quantlay_team_plaster.dart",
+      "sha256": "10dc7f6bd833b65649a26bde714311f6ff57f720aeb717d723cae58e3aea506c"
+    },
+    {
+      "path": "lib/theme/quantlay_theme.dart",
+      "sha256": "9c3386980b6f55cd23c0b68a8a43ed8103a8ed15c5da8846f0899b56427c3576"
+    },
+    {
+      "path": "lib/theme/quantlay_theme_mode.dart",
+      "sha256": "542fd1428b14184240febb88dbda4d9640b96f63aafa3a637ae98b5ed6553cf8"
+    },
+    {
+      "path": "lib/theme/quantlay_type_tokens.dart",
+      "sha256": "3e32b62bab4ad2f07423ea4b1a329f823e32294b2167345ef6abc8bc7e2da303"
+    },
+    {
+      "path": "lib/theme/quantlay_typography.dart",
+      "sha256": "6b136414d7ccd6ca7056a27f48fa0ba8e976cf3579ba2cd924a6aff861b774f8"
+    },
+    {
+      "path": "lib/theme/quantlay_typography_scope.dart",
+      "sha256": "771d885dda1f24cc139bcaf4f1032a222cbec5d007ba046f49a4e0537ca9f4e0"
+    },
+    {
+      "path": "lib/theme/quantlay_visual_layers.dart",
+      "sha256": "dc258653a9c087bbbaf7f0f65ad9b4928772f36d369e34909d2892d277ac8294"
+    },
+    {
+      "path": "lib/theme/quantlay_workspace_theme.dart",
+      "sha256": "2be77e789a107ae59ed5085b6a0c4903be52c5d399d7283b568f71bbcf414441"
+    },
+    {
+      "path": "lib/theme/tactile_raster_cache.dart",
+      "sha256": "bfbccc301f613f1b17f0a926a9965dab9eb2aa716ca47d83add26725a2aba7ae"
+    },
+    {
+      "path": "lib/widgets/quantlay_carousel.dart",
+      "sha256": "7e3afb9586a804ac1f38dcebb24ef83a3bc0d948c125ea196f929e96c318f65b"
+    },
+    {
+      "path": "lib/widgets/site_action.dart",
+      "sha256": "b528a195ba1737c3973348083fde917d1b42521867dbff13f8f07214f877bb79"
+    },
+    {
+      "path": "lib/widgets/meaningful_shapes.dart",
+      "sha256": "bb21fbb73de2c190f4174f8449c77cf67deb665459b58778ad0d5b77ce21e252"
+    },
+    {
+      "path": "lib/widgets/win_chance_track.dart",
+      "sha256": "37fb667d0d8685e5fc72b3e8f9da49fbc6b067c670600e39e00640f850ce7155"
+    },
+    {
+      "path": "lib/widgets/scroll_field.dart",
+      "sha256": "5199962072c79c98d6c9d8b00bbc4af0161428fddfa2caf53ac7601c5e9f9e5b"
+    },
+    {
+      "path": "lib/widgets/player_portrait.dart",
+      "sha256": "d93d0aa3e89fedccddd335db48edb36e9a6dbd614ad89ac87144122fad6a5197"
+    },
+    {
+      "path": "lib/widgets/conversation_dock.dart",
+      "sha256": "857c2dfc5bc5348adb8a4af16b7aae4a5676a498a014ba5e87dee0b1e63de6b1"
+    },
+    {
+      "path": "lib/layout/compact_layout.dart",
+      "sha256": "52bc88c8db24c68db1fb181dae93824a354275b9f42d0b54639fce393fe34689"
+    },
+    {
+      "path": "lib/features/homepage/featured_game_header.dart",
+      "sha256": "e4ff1868248b19eed330fbf52d1e582264a38c43447ce3cdef1fbc4e97cc9a04"
+    },
+    {
+      "path": "lib/features/homepage/featured_game_hero.dart",
+      "sha256": "f12a69321acfb976148222fec5565e38fb0eb0eb596a98b69384e11cfef9374e"
+    },
+    {
+      "path": "lib/features/explorer/game_question_controls.dart",
+      "sha256": "e5db95efd49b02818800ee52eabd98301b3aeded2d21764a52cb0db78e9f1ada"
+    },
+    {
+      "path": "lib/features/explorer/game_outcome_explorer.dart",
+      "sha256": "e19d27b851f1a8c89b5bcf08cf651b4d1f24ff4eca14f44ace0ae40053bee29e"
+    },
+    {
+      "path": "lib/features/markets/market_chart_spec.dart",
+      "sha256": "a9b63cf81088cc762787619c3403384fa332410b839ce018ec400b72413557c6"
+    },
+    {
+      "path": "lib/features/workspace/players_panel.dart",
+      "sha256": "a8ae7680a2b8f2e993f5c3eb12f4e215202beee10cd4e3bd493bbef553c24f33"
+    },
+    {
+      "path": "lib/features/workspace/game_brief.dart",
+      "sha256": "f7da41e5be3faa98ff8e8dc0a4d268e864c44dfd92127c4db9ff06569ed256ef"
+    },
+    {
+      "path": "renderer/market_charts.js",
+      "sha256": "9082b3e6585bdd635ce4bd12ea776b7f4b73f3d6ed74aca87962d916cf954baf"
+    },
+    {
+      "path": "test/site_mechanics_test.dart",
+      "sha256": "edb79a3b953d9820cc9fc44e5b2a15b0d94ffbbf860f4511c9baedefa8a6d397"
+    },
+    {
+      "path": "test/site_mechanics_specimen_test.dart",
+      "sha256": "80b5aaefd7d19f295c39e25fa590b546c994b51dbc52f5d87d2b76b7ff6bfdda"
+    },
+    {
+      "path": "test/theme_test.dart",
+      "sha256": "9a81c8e4204c30909befc05c7f5b1b835c84952dab9bbd5e3cc03c9f4ea8581a"
+    },
+    {
+      "path": "tests/market-charts.test.mjs",
+      "sha256": "9bc38e3262f167cb32e77ab5613c7e6d934a7e591c046a168af4cc7a913823d6"
+    }
+  ],
+  "checks": [
+    {
+      "name": "analyzer",
+      "command": [
+        "node",
+        "scripts/flutter.mjs",
+        "analyze",
+        "lib/theme",
+        "lib/widgets/site_action.dart",
+        "lib/widgets/meaningful_shapes.dart",
+        "lib/widgets/quantlay_carousel.dart",
+        "lib/widgets/scroll_field.dart",
+        "lib/widgets/win_chance_track.dart",
+        "lib/widgets/player_portrait.dart",
+        "lib/features/markets/market_chart_spec.dart",
+        "lib/features/explorer/game_question_controls.dart",
+        "test/site_mechanics_test.dart",
+        "test/site_mechanics_specimen_test.dart"
+      ],
+      "exitCode": 0,
+      "passedTests": 0,
+      "log": "docs/evidence/site-mechanics-analyzer.log"
+    },
+    {
+      "name": "contracts",
+      "command": [
+        "node",
+        "scripts/flutter.mjs",
+        "test",
+        "test/site_mechanics_test.dart",
+        "test/site_mechanics_specimen_test.dart",
+        "test/theme_test.dart",
+        "test/carousel_treatment_test.dart",
+        "test/scroll_policy_test.dart",
+        "test/hero_palette_test.dart",
+        "test/typography_contract_test.dart",
+        "test/inherited_families_test.dart",
+        "test/market_probability_test.dart",
+        "test/week_results_test.dart",
+        "--reporter",
+        "expanded"
+      ],
+      "exitCode": 1,
+      "passedTests": 0,
+      "log": "docs/evidence/site-mechanics-contracts.log"
+    },
+    {
+      "name": "renderer",
+      "command": [
+        "node",
+        "--test",
+        "tests/market-charts.test.mjs"
+      ],
+      "exitCode": 0,
+      "passedTests": 2,
+      "log": "docs/evidence/site-mechanics-renderer.log"
+    }
+  ],
+  "changedDuringChecks": [],
+  "sitePalette": {
+    "path": "lib/theme/quantlay_colors.dart",
+    "sha256": "d114e71bce71e98583cc058686c083adf3c672f39d0c0a08d456edee4bbf301b"
+  },
+  "specimens": [
+    {
+      "path": "docs/evidence/site-mechanics-specimens/mechanics-1440-dark.png",
+      "sha256": "26dca50ab9331f295a736640160a0cd5def3c958855d2e58310260290ca39831"
+    },
+    {
+      "path": "docs/evidence/site-mechanics-specimens/mechanics-1440-light.png",
+      "sha256": "4cd51ba5f9101f0e339464899de006d21c8ecc760bc8c48b2b205e82c4826025"
+    },
+    {
+      "path": "docs/evidence/site-mechanics-specimens/mechanics-390-dark.png",
+      "sha256": "5747554190879946ad04ebfb1444ae760abf68eb9e6b2589addf6413e9d04161"
+    },
+    {
+      "path": "docs/evidence/site-mechanics-specimens/mechanics-390-light.png",
+      "sha256": "262d03692c5f8cd287ff9ba2b606105c9ff924de8d9ed7aad7927f31ffe35d94"
+    }
+  ],
+  "finished": "2026-09-22T16:58:03.096Z",
+  "passed": false
+}

@@ -1,0 +1,6 @@
+{
+  "QUANTLAY_SITE": "https://lab.quantlay.world",
+  "QUANTLAY_CHAT_URL": "/api/chat",
+  "QUANTLAY_ACCESS_ID": "<Cloudflare Access service token: Client ID>",
+  "QUANTLAY_ACCESS_SECRET": "<Cloudflare Access service token: Client Secret>"
+}

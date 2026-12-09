@@ -1,0 +1,97 @@
+{
+ "object": "QuantlayMarketPopulationV2",
+ "gameId": "2026_04_ATL_NO",
+ "N": 64,
+ "probabilityLaw": "EXACT_UNIFORM_RETAINED_SIMULATION",
+ "personnelScope": "PUBLISHED_FIXED_PERSONNEL_CONDITIONAL",
+ "productBettingProbabilityAuthorized": false,
+ "live": {
+  "stateRevision": 118,
+  "stateReceipt": "fixture-receipt-118",
+  "engine": "hypervolume",
+  "provisional": true
+ },
+ "measures": [
+  {
+   "key": "TOTAL:G",
+   "species": "TOTAL",
+   "entity": "G",
+   "label": "TOTAL:G",
+   "binary": false
+  },
+  {
+   "key": "PASS_TOUCHDOWNS:00-0039917",
+   "species": "PASS_TOUCHDOWNS",
+   "entity": "00-0039917",
+   "label": "PASS_TOUCHDOWNS:00-0039917",
+   "binary": false
+  },
+  {
+   "key": "PASS_YARDS:00-0039917",
+   "species": "PASS_YARDS",
+   "entity": "00-0039917",
+   "label": "PASS_YARDS:00-0039917",
+   "binary": false
+  },
+  {
+   "key": "PASS_YARDS:00-0040743",
+   "species": "PASS_YARDS",
+   "entity": "00-0040743",
+   "label": "PASS_YARDS:00-0040743",
+   "binary": false
+  },
+  {
+   "key": "PASS_TOUCHDOWNS:00-0040743",
+   "species": "PASS_TOUCHDOWNS",
+   "entity": "00-0040743",
+   "label": "PASS_TOUCHDOWNS:00-0040743",
+   "binary": false
+  },
+  {
+   "key": "ANYTIME_TD:00-0033906",
+   "species": "ANYTIME_TD",
+   "entity": "00-0033906",
+   "label": "ANYTIME_TD:00-0033906",
+   "binary": true
+  }
+ ],
+ "identities": {
+  "00-0039917": {
+   "name": "Michael Penix Jr.",
+   "team": "ATL"
+  },
+  "00-0040743": {
+   "name": "Tyler Shough",
+   "team": "NO"
+  },
+  "00-0033906": {
+   "name": "Alvin Kamara",
+   "team": "NO"
+  }
+ },
+ "references": [],
+ "unsupported": [],
+ "columns": {
+  "layout": "QuantlayForecastColumnsV1",
+  "length": 64,
+  "keys": [
+   "TOTAL:G",
+   "PASS_TOUCHDOWNS:00-0039917",
+   "PASS_YARDS:00-0039917",
+   "PASS_YARDS:00-0040743",
+   "PASS_TOUCHDOWNS:00-0040743",
+   "ANYTIME_TD:00-0033906"
+  ],
+  "widths": [
+   16,
+   16,
+   16,
+   16,
+   16,
+   16
+  ],
+  "bytes": 2048,
+  "sha256": "016470da5631e11c3df14bc19f91f90940672110e1dc2a4bba2d0d5dce72ad3d",
+  "path": "118.bin"
+ }
+}

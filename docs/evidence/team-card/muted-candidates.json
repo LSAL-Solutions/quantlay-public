@@ -1,0 +1,162 @@
+{
+ "ARI": {
+  "base": "#822A35",
+  "lighter": "#822A35",
+  "deeper": "#461219"
+ },
+ "ATL": {
+  "base": "#842A2A",
+  "lighter": "#842A2A",
+  "deeper": "#471212"
+ },
+ "BAL": {
+  "base": "#3F476A",
+  "lighter": "#3F476A",
+  "deeper": "#1E233C"
+ },
+ "BUF": {
+  "base": "#304A6E",
+  "lighter": "#304A6E",
+  "deeper": "#06244B"
+ },
+ "CAR": {
+  "base": "#92B1CC",
+  "lighter": "#BCD7EF",
+  "deeper": "#26435A"
+ },
+ "CHI": {
+  "base": "#093670",
+  "lighter": "#304A6E",
+  "deeper": "#0C2445"
+ },
+ "CIN": {
+  "base": "#F1977D",
+  "lighter": "#FC9A80",
+  "deeper": "#DD9884"
+ },
+ "CLE": {
+  "base": "#53360B",
+  "lighter": "#4F3D24",
+  "deeper": "#433118"
+ },
+ "DAL": {
+  "base": "#04244E",
+  "lighter": "#1A4886",
+  "deeper": "#04244E"
+ },
+ "DEN": {
+  "base": "#1C364B",
+  "lighter": "#2D475C",
+  "deeper": "#112A3E"
+ },
+ "DET": {
+  "base": "#0E4387",
+  "lighter": "#304A6E",
+  "deeper": "#0C2445"
+ },
+ "GB": {
+  "base": "#33563E",
+  "lighter": "#A0C1A9",
+  "deeper": "#1E3725"
+ },
+ "HOU": {
+  "base": "#0D4152",
+  "lighter": "#254956",
+  "deeper": "#0B303C"
+ },
+ "IND": {
+  "base": "#2A475F",
+  "lighter": "#2A475F",
+  "deeper": "#0B2A41"
+ },
+ "JAX": {
+  "base": "#67B1CD",
+  "lighter": "#8FB3C2",
+  "deeper": "#0D303B"
+ },
+ "KC": {
+  "base": "#701022",
+  "lighter": "#7A3138",
+  "deeper": "#701022"
+ },
+ "LAC": {
+  "base": "#7EB0F6",
+  "lighter": "#AAC8F3",
+  "deeper": "#233C60"
+ },
+ "LAR": {
+  "base": "#1B3456",
+  "lighter": "#1A4886",
+  "deeper": "#04244E"
+ },
+ "LV": {
+  "base": "#B1ACB5",
+  "lighter": "#B1ACB5",
+  "deeper": "#B1ACB5"
+ },
+ "MIA": {
+  "base": "#0D303B",
+  "lighter": "#264955",
+  "deeper": "#0D303B"
+ },
+ "MIN": {
+  "base": "#674D93",
+  "lighter": "#B7A7DA",
+  "deeper": "#462D6C"
+ },
+ "NE": {
+  "base": "#122637",
+  "lighter": "#354B5E",
+  "deeper": "#122637"
+ },
+ "NO": {
+  "base": "#FAD687",
+  "lighter": "#FBDD9B",
+  "deeper": "#C2A564"
+ },
+ "NYG": {
+  "base": "#1C2343",
+  "lighter": "#414763",
+  "deeper": "#1C2343"
+ },
+ "NYJ": {
+  "base": "#32493C",
+  "lighter": "#32493C",
+  "deeper": "#1F3427"
+ },
+ "PHI": {
+  "base": "#234546",
+  "lighter": "#2E494A",
+  "deeper": "#1A3435"
+ },
+ "PIT": {
+  "base": "#C4A45D",
+  "lighter": "#F9DEA0",
+  "deeper": "#C4A45D"
+ },
+ "SEA": {
+  "base": "#C9EAB6",
+  "lighter": "#C9EAB6",
+  "deeper": "#9AAD8F"
+ },
+ "SF": {
+  "base": "#73311B",
+  "lighter": "#703A28",
+  "deeper": "#402015"
+ },
+ "TB": {
+  "base": "#681F0A",
+  "lighter": "#713929",
+  "deeper": "#512214"
+ },
+ "TEN": {
+  "base": "#BEDEF9",
+  "lighter": "#BEDEF9",
+  "deeper": "#92B1CC"
+ },
+ "WAS": {
+  "base": "#5C0B10",
+  "lighter": "#793331",
+  "deeper": "#471212"
+ }
+}

@@ -1,0 +1,187 @@
+{
+  "source": "https://portolapaints.com/collections/roman-clay",
+  "sampledAt": "2026-09-18",
+  "method": "Median RGB of the central 50% of the official digital swatch. Display references only, not official paint specifications. Fields may be darkened for bone text contrast; original team media is unchanged.",
+  "samples": [
+    {
+      "name": "Rustica",
+      "reference": "https://portolapaints.com/products/rustica-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/26_-_Rustica.jpg?v=1641329494",
+      "sample": "#877B6D"
+    },
+    {
+      "name": "Gem",
+      "reference": "https://portolapaints.com/products/gem-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/Gem-RC-WEB.png?v=1679589457",
+      "sample": "#D5D2CF"
+    },
+    {
+      "name": "Anchor",
+      "reference": "https://portolapaints.com/products/anchor-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/3_-_Anchor.jpg?v=1641329557",
+      "sample": "#424343"
+    },
+    {
+      "name": "Jacket",
+      "reference": "https://portolapaints.com/products/jacket-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/23_-_Jacket.jpg?v=1641329503",
+      "sample": "#42423F"
+    },
+    {
+      "name": "Fade to Black",
+      "reference": "https://portolapaints.com/products/fade-to-black-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/12_-_Fade_to_Black.jpg?v=1641329537",
+      "sample": "#35312E"
+    },
+    {
+      "name": "Mineral",
+      "reference": "https://portolapaints.com/products/mineral-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/Mineral-RC_c7d9d9c2-924d-4643-b1a5-536a8a38d4ce.jpg?v=1646732841",
+      "sample": "#A1A19E"
+    },
+    {
+      "name": "Prospekt",
+      "reference": "https://portolapaints.com/products/prospekt-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/9_-_Prospekt.jpg?v=1641329544",
+      "sample": "#575858"
+    },
+    {
+      "name": "Klamath",
+      "reference": "https://portolapaints.com/products/klamath-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/files/24_-_Klamath_2.png?v=1779811632",
+      "sample": "#5C5450"
+    },
+    {
+      "name": "Forest Floor",
+      "reference": "https://portolapaints.com/products/forest-floor-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/files/30_-_Forest_Floor_2.png?v=1779811546",
+      "sample": "#3A342F"
+    },
+    {
+      "name": "Poe",
+      "reference": "https://portolapaints.com/products/poe-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/files/RC_POE_3eec2056-9e2b-46b3-a249-0627e039a3a7.png?v=1704241405",
+      "sample": "#573C3C"
+    },
+    {
+      "name": "Meritage",
+      "reference": "https://portolapaints.com/products/meritage-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/22_-_Meritage.jpg?v=1641329501",
+      "sample": "#604141"
+    },
+    {
+      "name": "Costes",
+      "reference": "https://portolapaints.com/products/costes-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/Costes-RC_b04c03da-1d0b-410c-af5a-4531c7bf7ec4.jpg?v=1646732885",
+      "sample": "#B07F70"
+    },
+    {
+      "name": "Zion",
+      "reference": "https://portolapaints.com/products/zion-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/files/RC_ZION_9a64198a-ccfa-42b2-956b-08cc313b3be5.png?v=1704241379",
+      "sample": "#8B5B46"
+    },
+    {
+      "name": "Bandelier",
+      "reference": "https://portolapaints.com/products/bandelier-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/files/RC_BANDELIER_aaa9fbfd-3a70-419c-8fe9-be853b98ac5c.png?v=1704241335",
+      "sample": "#BD8C65"
+    },
+    {
+      "name": "Highland",
+      "reference": "https://portolapaints.com/products/highland-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/Highland-RC_718ba1fa-7406-43fb-9feb-1f91a43fcded.jpg?v=1646732910",
+      "sample": "#808067"
+    },
+    {
+      "name": "Ponderosa",
+      "reference": "https://portolapaints.com/products/ponderosa-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/files/RC_PONDEROSA_931ddae3-92cd-49b0-9773-9398beb4acaa.png?v=1704241176",
+      "sample": "#534E3A"
+    },
+    {
+      "name": "Wonderland",
+      "reference": "https://portolapaints.com/products/wonderland-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/files/RC_WONDERLAND_06f09823-08c5-4405-8966-fdced1cf0843.png?v=1704241199",
+      "sample": "#595B46"
+    },
+    {
+      "name": "Lone Park",
+      "reference": "https://portolapaints.com/products/lone-park-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/16_-_Lone_Park.jpg?v=1641329520",
+      "sample": "#2C302B"
+    },
+    {
+      "name": "Salem",
+      "reference": "https://portolapaints.com/products/salem-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/Salem-RC_17bda7f5-2764-4151-ad8b-33d5a8c5765f.jpg?v=1646732921",
+      "sample": "#848F92"
+    },
+    {
+      "name": "Quell",
+      "reference": "https://portolapaints.com/products/quell-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/Quell-RC_83273da2-6839-481f-a9c9-f8fb7174ed61.jpg?v=1646732926",
+      "sample": "#3A4141"
+    },
+    {
+      "name": "Vera",
+      "reference": "https://portolapaints.com/products/vera-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/Vera-RC_1943dcdc-4e62-4d8a-a02d-1177e8c73732.jpg?v=1646732930",
+      "sample": "#B9BBBB"
+    },
+    {
+      "name": "Sirene",
+      "reference": "https://portolapaints.com/products/sirene-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/Sirene-RC_f6fea8e8-d41c-47f5-9682-c4f0cfa6c3a7.jpg?v=1646732933",
+      "sample": "#93A2AE"
+    },
+    {
+      "name": "Mare Island",
+      "reference": "https://portolapaints.com/products/mare-island-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/1_-_Mare_Island.jpg?v=1641329560",
+      "sample": "#374956"
+    },
+    {
+      "name": "In the Navy",
+      "reference": "https://portolapaints.com/products/in-the-navy-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/4_-_In_the_Navy.jpg?v=1641328413",
+      "sample": "#30353B"
+    },
+    {
+      "name": "Aberdeen",
+      "reference": "https://portolapaints.com/products/aberdeen-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/files/L_G_Aberdeen_RC_2_white_BG.png?v=1773706686",
+      "sample": "#B1B4AA"
+    },
+    {
+      "name": "Havana",
+      "reference": "https://portolapaints.com/products/havana-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/files/L_G_Havana_RC_2_white_BG.png?v=1773706492",
+      "sample": "#BAA192"
+    },
+    {
+      "name": "Patisserie",
+      "reference": "https://portolapaints.com/products/patisserie-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/files/L_G_Patisserie_RC_2_white_BG.png?v=1773706427",
+      "sample": "#F6E3BA"
+    },
+    {
+      "name": "Terra",
+      "reference": "https://portolapaints.com/products/terra-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/files/L_G_Terra_RC_2_white_BG.png?v=1773706350",
+      "sample": "#AC877F"
+    },
+    {
+      "name": "Society",
+      "reference": "https://portolapaints.com/products/society-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/Society-RC_8110909b-c51b-4018-bf5b-50c55ab4ce1c.jpg?v=1646732877",
+      "sample": "#D9CAC6"
+    },
+    {
+      "name": "Sebastian",
+      "reference": "https://portolapaints.com/products/sebastian-roman-clay",
+      "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/Sebastian-RC_4a805e6d-0188-4548-aa9b-d05505ea59ea.jpg?v=1646732880",
+      "sample": "#CCB3AD"
+    }
+  ]
+}

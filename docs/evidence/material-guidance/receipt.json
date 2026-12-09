@@ -1,0 +1,343 @@
+{
+  "recordedAt": "2026-09-19T04:36:37.751280+00:00",
+  "scope": "Anchored walkthrough tooltips with user-requested dimming; quiet desktop report layout; Material easing, duration and writing follow-up; carousel integration.",
+  "results": {
+    "widgetRegression": {
+      "passed": 66
+    },
+    "widgetFollowup": {
+      "passed": 15,
+      "note": "Includes the new selection-preservation case and reruns targeted walkthrough tests; overlaps the regression run."
+    },
+    "analysis": "No issues found in the 13 changed Dart targets.",
+    "browserScenarios": 6,
+    "productionBuild": "passed",
+    "livePreview": "Verified at http://192.168.4.85:5180/"
+  },
+  "browser": [
+    {
+      "width": 1356,
+      "height": 820,
+      "reduced": false,
+      "first": {
+        "x": 48,
+        "y": 392,
+        "width": 320,
+        "height": 208
+      },
+      "result": {
+        "x": 48,
+        "y": 379.2799987792969,
+        "width": 320,
+        "height": 208.00003051757812
+      },
+      "tip": {
+        "x": 776,
+        "y": 248,
+        "width": 320,
+        "height": 208
+      },
+      "chart": {
+        "x": 56,
+        "y": 315.79998779296875,
+        "width": 701.59375,
+        "height": 281
+      },
+      "errors": [],
+      "matchingPreserved": true,
+      "selectedPreserved": true,
+      "targetPixels": {
+        "target-active.png": {
+          "size": [
+            284,
+            82
+          ],
+          "meanRgb": [
+            58.1279628993473,
+            59.604173823428376,
+            58.52172792854689
+          ],
+          "channelExtrema": [
+            [
+              42,
+              238
+            ],
+            [
+              44,
+              232
+            ],
+            [
+              44,
+              222
+            ]
+          ]
+        },
+        "target-plain.png": {
+          "size": [
+            306,
+            82
+          ],
+          "meanRgb": [
+            57.74784791965567,
+            59.23800414474733,
+            58.18029650884744
+          ],
+          "channelExtrema": [
+            [
+              42,
+              238
+            ],
+            [
+              44,
+              232
+            ],
+            [
+              44,
+              222
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "reduced": true,
+      "first": {
+        "x": 24,
+        "y": 296,
+        "width": 320,
+        "height": 208
+      },
+      "result": {
+        "x": 24,
+        "y": 265.1199951171875,
+        "width": 320,
+        "height": 208
+      },
+      "tip": {
+        "x": 24,
+        "y": 488,
+        "width": 320,
+        "height": 208
+      },
+      "chart": {
+        "x": 32,
+        "y": 181.8800048828125,
+        "width": 326,
+        "height": 241
+      },
+      "errors": [],
+      "matchingPreserved": true,
+      "selectedPreserved": true,
+      "targetPixels": {
+        "target-active.png": {
+          "size": [
+            142,
+            41
+          ],
+          "meanRgb": [
+            60.519752662315355,
+            61.90312607351426,
+            60.69615252490553
+          ],
+          "channelExtrema": [
+            [
+              42,
+              238
+            ],
+            [
+              44,
+              232
+            ],
+            [
+              44,
+              222
+            ]
+          ]
+        },
+        "target-plain.png": {
+          "size": [
+            153,
+            41
+          ],
+          "meanRgb": [
+            60.069982464530526,
+            61.468197034911526,
+            60.28662521919337
+          ],
+          "channelExtrema": [
+            [
+              42,
+              238
+            ],
+            [
+              44,
+              232
+            ],
+            [
+              44,
+              222
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "width": 744,
+      "height": 1133,
+      "reduced": false,
+      "first": {
+        "x": 24,
+        "y": 288,
+        "width": 320,
+        "height": 208
+      },
+      "result": {
+        "x": 24,
+        "y": 280,
+        "width": 320,
+        "height": 208
+      },
+      "tip": {
+        "x": 24,
+        "y": 512,
+        "width": 320,
+        "height": 208
+      },
+      "chart": {
+        "x": 32,
+        "y": 218.239990234375,
+        "width": 680,
+        "height": 241
+      },
+      "errors": [],
+      "matchingPreserved": true,
+      "selectedPreserved": true,
+      "targetPixels": {
+        "target-active.png": {
+          "size": [
+            142,
+            41
+          ],
+          "meanRgb": [
+            60.519752662315355,
+            61.90312607351426,
+            60.69615252490553
+          ],
+          "channelExtrema": [
+            [
+              42,
+              238
+            ],
+            [
+              44,
+              232
+            ],
+            [
+              44,
+              222
+            ]
+          ]
+        },
+        "target-plain.png": {
+          "size": [
+            153,
+            41
+          ],
+          "meanRgb": [
+            60.069982464530526,
+            61.46883468834688,
+            60.309102502789735
+          ],
+          "channelExtrema": [
+            [
+              42,
+              238
+            ],
+            [
+              44,
+              232
+            ],
+            [
+              44,
+              222
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "width": 744,
+      "height": 1133,
+      "reduced": false,
+      "browser": "153.0.8010.12",
+      "errors": [],
+      "verified": [
+        "destination draft retained",
+        "explorer peer retained",
+        "sheet flush to edge",
+        "tab retained on reopen",
+        "Escape dismisses"
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 1100,
+      "reduced": false,
+      "browser": "153.0.8010.12",
+      "errors": [],
+      "verified": [
+        "destination draft retained",
+        "explorer peer retained",
+        "sheet flush to edge",
+        "tab retained on reopen",
+        "Escape dismisses"
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "reduced": true,
+      "browser": "153.0.8010.12",
+      "errors": [],
+      "verified": [
+        "destination draft retained",
+        "explorer peer retained",
+        "sheet flush to edge",
+        "tab retained on reopen",
+        "Escape dismisses"
+      ]
+    }
+  ],
+  "pixelCheck": "The target retains full foreground channel maxima with the guide active; the visible button label/count may differ as semantics and query presentation settle. Widget pixel coverage separately asserts a clear target and dimmed exterior.",
+  "limits": [
+    "Chromium viewport emulation; not a physical Safari device or frame-time benchmark.",
+    "Weather requests aborted in browser checks; feed is an explicit empty-report test fixture.",
+    "UI filtering and guidance do not run new simulations."
+  ],
+  "sourceSha256": {
+    "lib/features/walkthrough/walkthrough_host.dart": "97c463a497fa0afdf86d8d83be9cbe1a68e65a3079781c5ce8a2817e7be9eb0d",
+    "lib/features/walkthrough/walkthrough_controller.dart": "2e610d1cd00e405ef9f1e0923d9a6765890bec9b8d6cd2c7e0dc7ac5817fe7f0",
+    "lib/features/walkthrough/tooltip_placement.dart": "9e596bc133a158a142ac55be9bc12b7ef5daff8e442d7612ef020294a65a9f41",
+    "lib/features/explorer/explorer_page.dart": "c9561617c2dddf35509b094c252e9730913a3b1012aa52437927e568393048d1",
+    "lib/features/explorer/explorer_carousel.dart": "322c8b822b16752f10c8a71de8bde86b3cc4b0d0c365805ddce82a11b44183c2",
+    "lib/features/explorer/game_switcher.dart": "d2805deb4ff49d14c669f62aa88bcec0b3a7d01814c3c3bcd925135a73e61f28",
+    "lib/features/workspace/attack_matchup_panel.dart": "313d7df0f6f509c3853ca158cfdede956fd3b4146a6ebbb1d86c6a838e9e29af",
+    "lib/features/workspace/game_support_row.dart": "0748b1a32edbc3b64ed3dabf7b20a098bdafacf0a447f4bc41c09c70009210ec",
+    "lib/features/workspace/game_brief.dart": "5d3f891d3479237306aa627c4a2f64903d5af18082fbaf262d2e305abf13d803",
+    "lib/features/workspace/game_chat_sheet.dart": "fb4c6f61ebc6a74aa0fc54663b4e6c2160eb78d0a54cab7ce57d86e07627fa9b",
+    "lib/features/markets/market_filter_controls.dart": "dd85ae8df4762418c3ba8639c8d7f9278140c28086543f3278d2f500f8b3af25",
+    "lib/widgets/games.dart": "9de9c6c7ee777df47a32f5af546054913ee485b672be99bcb819deef6efb5175",
+    "lib/widgets/matchup_rail.dart": "639e6774fe0fad4a0cd1288cd070c41dda642be5622248c18fae5c22d0932722",
+    "lib/widgets/lateral_view.dart": "a1b8a6baec3e608a20cafe9ab1246369c398ce7ff5c903cc1212df7b4e07d7f0",
+    "lib/theme/quantlay_motion.dart": "85b8408dc218f873d62ebfbd41d2e36a30733c779c5b0222257936f086936a27",
+    "test/walkthrough_test.dart": "8f5c72f25ea145fde46f0850bcd44a634d0082d8bc9aa6b2dc9d3dd7c55f9d09",
+    "test/games_test.dart": "24ea8ddb3b03d60c6760116bf009a6ade9bf3391ee5619d432bdbf4f3166d259",
+    "test/game_support_row_test.dart": "bec8778992a054eb36f0e7dade7f4157fef2240a77bb1d3b16d17668b0dcd9ef",
+    "test/motion_test.dart": "f9e19f5896b81e69a2ca77b0d51cb731290cde018523aca13cf274e99bf1cb23",
+    "tests/guide-tooltips.spec.mjs": "7d8660d95987a7ba75eeab9824124b33f67abc5be2fecf84d1f8025da3852fb6",
+    "tests/material-motion.spec.mjs": "103073ca875c7f2f275cacf715cb6df19448f1ed2c2a452f75eea96b54ddee82",
+    "build/web/main.dart.js": "7d74ee7d5a00eaaba4d22007b96b319542a6be46e33c5f9ef2859aab70b811e2"
+  }
+}

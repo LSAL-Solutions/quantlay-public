@@ -1,0 +1,556 @@
+{
+ "object": "QuantlayAttestedReceiptsV1",
+ "closed": [
+  {
+   "season": 2026,
+   "week": 1
+  }
+ ],
+ "receipts": [
+  {
+   "id": "attested:2026_01_ARI_LAC:c3d88d0e6d61",
+   "tier": "attested",
+   "gameId": "2026_01_ARI_LAC",
+   "digest": "c3d88d0e6d616ba4a31aa4f148e9e017d002f2faef88f6791b6dfb4b1fb988fb",
+   "event": {
+    "provider": "ESPN",
+    "eventId": "401872926",
+    "league": "NFL",
+    "season": 2026,
+    "seasonType": 2,
+    "week": 1,
+    "home": "LAC",
+    "away": "ARI",
+    "kickoff": "2026-09-13T20:25:00.000Z"
+   },
+   "runAt": "2026-09-01T15:09:52Z",
+   "evidence": {
+    "run": {
+     "sha256": "c3d88d0e6d616ba4a31aa4f148e9e017d002f2faef88f6791b6dfb4b1fb988fb",
+     "populationRef": "population:2026_01_ARI_LAC:sha256:a04668c14821d735658a89541b7e66d998fbddeafbdb24e2a3b8c3c02e03315e:N8192",
+     "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+     "worldRef": "mechanical-world:bf689e3943e8ef4d39f8b56970d688fb817b9c285209484737ecb317e515733c"
+    },
+    "timing": {
+     "issuedAt": "2026-09-01T15:09:52Z",
+     "source": "the artefact's own issueAt, inside the file its digest covers",
+     "beforeKickoffHours": 293.3
+    },
+    "publication": null,
+    "publicationNote": "No record from before kickoff can be pointed at: the earliest release on record, f936d10, started 2026-09-15T20:45:51Z, after the week.",
+    "missing": "No pregame receipt. The mechanism arrived after the week did."
+   }
+  },
+  {
+   "id": "attested:2026_01_ATL_PIT:b60b2b2606cf",
+   "tier": "attested",
+   "gameId": "2026_01_ATL_PIT",
+   "digest": "b60b2b2606cf99f0cb66fbcc1c39c3f06020be59a10999e7334d384619914d0b",
+   "event": {
+    "provider": "ESPN",
+    "eventId": "401872658",
+    "league": "NFL",
+    "season": 2026,
+    "seasonType": 2,
+    "week": 1,
+    "home": "PIT",
+    "away": "ATL",
+    "kickoff": "2026-09-13T17:00:00.000Z"
+   },
+   "runAt": "2026-09-01T15:09:52Z",
+   "evidence": {
+    "run": {
+     "sha256": "b60b2b2606cf99f0cb66fbcc1c39c3f06020be59a10999e7334d384619914d0b",
+     "populationRef": "population:2026_01_ATL_PIT:sha256:17bda2a2fd0df3dd4a1c095c89c88282d742496ae5420286db5ba327f1d5f525:N8192",
+     "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+     "worldRef": "mechanical-world:8f0e128f497879011a2de1a3ab4ac64433068c159bec6194c5dd4ab92e3427b8"
+    },
+    "timing": {
+     "issuedAt": "2026-09-01T15:09:52Z",
+     "source": "the artefact's own issueAt, inside the file its digest covers",
+     "beforeKickoffHours": 289.8
+    },
+    "publication": null,
+    "publicationNote": "No record from before kickoff can be pointed at: the earliest release on record, f936d10, started 2026-09-15T20:45:51Z, after the week.",
+    "missing": "No pregame receipt. The mechanism arrived after the week did."
+   }
+  },
+  {
+   "id": "attested:2026_01_BAL_IND:da072d9a99c9",
+   "tier": "attested",
+   "gameId": "2026_01_BAL_IND",
+   "digest": "da072d9a99c91c282e6a18af8963c10e50c55010db3750ce6ee4f5de27cc3ac2",
+   "event": {
+    "provider": "ESPN",
+    "eventId": "401872659",
+    "league": "NFL",
+    "season": 2026,
+    "seasonType": 2,
+    "week": 1,
+    "home": "IND",
+    "away": "BAL",
+    "kickoff": "2026-09-13T17:00:00.000Z"
+   },
+   "runAt": "2026-09-01T15:09:52Z",
+   "evidence": {
+    "run": {
+     "sha256": "da072d9a99c91c282e6a18af8963c10e50c55010db3750ce6ee4f5de27cc3ac2",
+     "populationRef": "population:2026_01_BAL_IND:sha256:17f5174761cf650306a64fe88e9d1517b4cc0697d63883a7a5fba2a3572d926d:N8192",
+     "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+     "worldRef": "mechanical-world:907cc21361a054cc2047f159c28158079d514787b9a463af5240cf0b3df0cfc8"
+    },
+    "timing": {
+     "issuedAt": "2026-09-01T15:09:52Z",
+     "source": "the artefact's own issueAt, inside the file its digest covers",
+     "beforeKickoffHours": 289.8
+    },
+    "publication": null,
+    "publicationNote": "No record from before kickoff can be pointed at: the earliest release on record, f936d10, started 2026-09-15T20:45:51Z, after the week.",
+    "missing": "No pregame receipt. The mechanism arrived after the week did."
+   }
+  },
+  {
+   "id": "attested:2026_01_BUF_HOU:d8c00fa2b5bb",
+   "tier": "attested",
+   "gameId": "2026_01_BUF_HOU",
+   "digest": "d8c00fa2b5bb7a69b5efd99ec6673fdbcdfd835366e4af18bbc2da1bc731a4a5",
+   "event": {
+    "provider": "ESPN",
+    "eventId": "401872660",
+    "league": "NFL",
+    "season": 2026,
+    "seasonType": 2,
+    "week": 1,
+    "home": "HOU",
+    "away": "BUF",
+    "kickoff": "2026-09-13T17:00:00.000Z"
+   },
+   "runAt": "2026-09-01T15:09:52Z",
+   "evidence": {
+    "run": {
+     "sha256": "d8c00fa2b5bb7a69b5efd99ec6673fdbcdfd835366e4af18bbc2da1bc731a4a5",
+     "populationRef": "population:2026_01_BUF_HOU:sha256:c84dd70fd88d91f5b4191f8f87303647a2a2c5997b6c380c1594592946a3ef78:N8192",
+     "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+     "worldRef": "mechanical-world:5e3c03927a66baf28a2b19724d2af9f7982746edc41e6f8f04bd02ba9d69853c"
+    },
+    "timing": {
+     "issuedAt": "2026-09-01T15:09:52Z",
+     "source": "the artefact's own issueAt, inside the file its digest covers",
+     "beforeKickoffHours": 289.8
+    },
+    "publication": null,
+    "publicationNote": "No record from before kickoff can be pointed at: the earliest release on record, f936d10, started 2026-09-15T20:45:51Z, after the week.",
+    "missing": "No pregame receipt. The mechanism arrived after the week did."
+   }
+  },
+  {
+   "id": "attested:2026_01_CHI_CAR:e8b2bac6002f",
+   "tier": "attested",
+   "gameId": "2026_01_CHI_CAR",
+   "digest": "e8b2bac6002f37151479c8ad635f3b8ec2a6e63e5a1a52d404387713cb8dff69",
+   "event": {
+    "provider": "ESPN",
+    "eventId": "401872661",
+    "league": "NFL",
+    "season": 2026,
+    "seasonType": 2,
+    "week": 1,
+    "home": "CAR",
+    "away": "CHI",
+    "kickoff": "2026-09-13T17:00:00.000Z"
+   },
+   "runAt": "2026-09-01T15:09:52Z",
+   "evidence": {
+    "run": {
+     "sha256": "e8b2bac6002f37151479c8ad635f3b8ec2a6e63e5a1a52d404387713cb8dff69",
+     "populationRef": "population:2026_01_CHI_CAR:sha256:65846b6f5bac5224b3d371da0a06af28a98703c0308a03a3d528e92bc089bada:N8192",
+     "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+     "worldRef": "mechanical-world:728267d64bcbb88767502e07d6745aedc9b7ce5113e96e9345d3f43922b3a375"
+    },
+    "timing": {
+     "issuedAt": "2026-09-01T15:09:52Z",
+     "source": "the artefact's own issueAt, inside the file its digest covers",
+     "beforeKickoffHours": 289.8
+    },
+    "publication": null,
+    "publicationNote": "No record from before kickoff can be pointed at: the earliest release on record, f936d10, started 2026-09-15T20:45:51Z, after the week.",
+    "missing": "No pregame receipt. The mechanism arrived after the week did."
+   }
+  },
+  {
+   "id": "attested:2026_01_CLE_JAX:609553569370",
+   "tier": "attested",
+   "gameId": "2026_01_CLE_JAX",
+   "digest": "609553569370edc563ddc3fe43b4c6693701fbc4db9a34d1d9bcf1f3a241ca9d",
+   "event": {
+    "provider": "ESPN",
+    "eventId": "401872922",
+    "league": "NFL",
+    "season": 2026,
+    "seasonType": 2,
+    "week": 1,
+    "home": "JAX",
+    "away": "CLE",
+    "kickoff": "2026-09-13T17:00:00.000Z"
+   },
+   "runAt": "2026-09-01T15:09:52Z",
+   "evidence": {
+    "run": {
+     "sha256": "609553569370edc563ddc3fe43b4c6693701fbc4db9a34d1d9bcf1f3a241ca9d",
+     "populationRef": "population:2026_01_CLE_JAX:sha256:83608ebcf4cbbb487c59e53204685612ba372f2db42acc7bec481cc6cfa63959:N8192",
+     "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+     "worldRef": "mechanical-world:36db68e62e8779c5f7f9cad20181f745116bca16b29dfe7e1a196bdfcf16c1a7"
+    },
+    "timing": {
+     "issuedAt": "2026-09-01T15:09:52Z",
+     "source": "the artefact's own issueAt, inside the file its digest covers",
+     "beforeKickoffHours": 289.8
+    },
+    "publication": null,
+    "publicationNote": "No record from before kickoff can be pointed at: the earliest release on record, f936d10, started 2026-09-15T20:45:51Z, after the week.",
+    "missing": "No pregame receipt. The mechanism arrived after the week did."
+   }
+  },
+  {
+   "id": "attested:2026_01_DAL_NYG:829403a31a48",
+   "tier": "attested",
+   "gameId": "2026_01_DAL_NYG",
+   "digest": "829403a31a4894119ad76cc4f17d4a886202dacaf9bbf2af0b19125284dd9ffc",
+   "event": {
+    "provider": "ESPN",
+    "eventId": "401872930",
+    "league": "NFL",
+    "season": 2026,
+    "seasonType": 2,
+    "week": 1,
+    "home": "NYG",
+    "away": "DAL",
+    "kickoff": "2026-09-14T00:20:00.000Z"
+   },
+   "runAt": "2026-09-01T15:09:52Z",
+   "evidence": {
+    "run": {
+     "sha256": "829403a31a4894119ad76cc4f17d4a886202dacaf9bbf2af0b19125284dd9ffc",
+     "populationRef": "population:2026_01_DAL_NYG:sha256:a11ec794d6b0582eee945d6d866857aefb92b9e1bbb80c22942ae01148354c79:N8192",
+     "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+     "worldRef": "mechanical-world:c732648adc3454f79845f74f620ab7d0c22beede0726f5e303cdf285220e059f"
+    },
+    "timing": {
+     "issuedAt": "2026-09-01T15:09:52Z",
+     "source": "the artefact's own issueAt, inside the file its digest covers",
+     "beforeKickoffHours": 297.2
+    },
+    "publication": null,
+    "publicationNote": "No record from before kickoff can be pointed at: the earliest release on record, f936d10, started 2026-09-15T20:45:51Z, after the week.",
+    "missing": "No pregame receipt. The mechanism arrived after the week did."
+   }
+  },
+  {
+   "id": "attested:2026_01_DEN_KC:6084541580b1",
+   "tier": "attested",
+   "gameId": "2026_01_DEN_KC",
+   "digest": "6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+   "event": {
+    "provider": "ESPN",
+    "eventId": "401872931",
+    "league": "NFL",
+    "season": 2026,
+    "seasonType": 2,
+    "week": 1,
+    "home": "KC",
+    "away": "DEN",
+    "kickoff": "2026-09-15T00:15:00.000Z"
+   },
+   "runAt": "2026-09-01T15:09:52Z",
+   "evidence": {
+    "run": {
+     "sha256": "6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+     "populationRef": "population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192",
+     "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+     "worldRef": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d"
+    },
+    "timing": {
+     "issuedAt": "2026-09-01T15:09:52Z",
+     "source": "the artefact's own issueAt, inside the file its digest covers",
+     "beforeKickoffHours": 321.1
+    },
+    "publication": null,
+    "publicationNote": "No record from before kickoff can be pointed at: the earliest release on record, f936d10, started 2026-09-15T20:45:51Z, after the week.",
+    "missing": "No pregame receipt. The mechanism arrived after the week did."
+   }
+  },
+  {
+   "id": "attested:2026_01_GB_MIN:193f33d3e1fd",
+   "tier": "attested",
+   "gameId": "2026_01_GB_MIN",
+   "digest": "193f33d3e1fd7c5170169b0e8e460c134618009f4889c9398c75da0461c6fded",
+   "event": {
+    "provider": "ESPN",
+    "eventId": "401872927",
+    "league": "NFL",
+    "season": 2026,
+    "seasonType": 2,
+    "week": 1,
+    "home": "MIN",
+    "away": "GB",
+    "kickoff": "2026-09-13T20:25:00.000Z"
+   },
+   "runAt": "2026-09-01T15:09:52Z",
+   "evidence": {
+    "run": {
+     "sha256": "193f33d3e1fd7c5170169b0e8e460c134618009f4889c9398c75da0461c6fded",
+     "populationRef": "population:2026_01_GB_MIN:sha256:d83b1a0c343b9627c9a2599334a2d09b99b5e0320f216ae6afae55bdaf7d0ac7:N8192",
+     "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+     "worldRef": "mechanical-world:753340195a04824403993711a98d5eba22f2a916c1641f8caa0e146b6d133a5b"
+    },
+    "timing": {
+     "issuedAt": "2026-09-01T15:09:52Z",
+     "source": "the artefact's own issueAt, inside the file its digest covers",
+     "beforeKickoffHours": 293.3
+    },
+    "publication": null,
+    "publicationNote": "No record from before kickoff can be pointed at: the earliest release on record, f936d10, started 2026-09-15T20:45:51Z, after the week.",
+    "missing": "No pregame receipt. The mechanism arrived after the week did."
+   }
+  },
+  {
+   "id": "attested:2026_01_MIA_LV:968d523565ad",
+   "tier": "attested",
+   "gameId": "2026_01_MIA_LV",
+   "digest": "968d523565add1f39ea9e0c5e547c5bc284d196a37ce2b433a09085584fce9ad",
+   "event": {
+    "provider": "ESPN",
+    "eventId": "401872928",
+    "league": "NFL",
+    "season": 2026,
+    "seasonType": 2,
+    "week": 1,
+    "home": "LV",
+    "away": "MIA",
+    "kickoff": "2026-09-13T20:25:00.000Z"
+   },
+   "runAt": "2026-09-01T15:09:52Z",
+   "evidence": {
+    "run": {
+     "sha256": "968d523565add1f39ea9e0c5e547c5bc284d196a37ce2b433a09085584fce9ad",
+     "populationRef": "population:2026_01_MIA_LV:sha256:b1cc5d55e057f92263804f11649f165181369889a1fc1450cd7dd1fe75f17201:N8192",
+     "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+     "worldRef": "mechanical-world:2970a89c24c31f64ea6e670a554d2c6ca66d5a87e2dcbf7e9b965520012dc99e"
+    },
+    "timing": {
+     "issuedAt": "2026-09-01T15:09:52Z",
+     "source": "the artefact's own issueAt, inside the file its digest covers",
+     "beforeKickoffHours": 293.3
+    },
+    "publication": null,
+    "publicationNote": "No record from before kickoff can be pointed at: the earliest release on record, f936d10, started 2026-09-15T20:45:51Z, after the week.",
+    "missing": "No pregame receipt. The mechanism arrived after the week did."
+   }
+  },
+  {
+   "id": "attested:2026_01_NE_SEA:37bca2e21a72",
+   "tier": "attested",
+   "gameId": "2026_01_NE_SEA",
+   "digest": "37bca2e21a729c1ff5a7cc33d0c6020711abbecd3fb7e72ff473bb7b6db5c7bf",
+   "event": {
+    "provider": "ESPN",
+    "eventId": "401872656",
+    "league": "NFL",
+    "season": 2026,
+    "seasonType": 2,
+    "week": 1,
+    "home": "SEA",
+    "away": "NE",
+    "kickoff": "2026-09-10T00:20:00.000Z"
+   },
+   "runAt": "2026-09-01T15:09:52Z",
+   "evidence": {
+    "run": {
+     "sha256": "37bca2e21a729c1ff5a7cc33d0c6020711abbecd3fb7e72ff473bb7b6db5c7bf",
+     "populationRef": "population:2026_01_NE_SEA:sha256:83b6ad4a1d7b5859e7232f0e9b835f2ada4b15271c19a1a7ee0315ab31ea2e87:N8192",
+     "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+     "worldRef": "mechanical-world:86afe62ea35895bd7dfc00c904f96cca3b1682a912da842e882184c832b5b99c"
+    },
+    "timing": {
+     "issuedAt": "2026-09-01T15:09:52Z",
+     "source": "the artefact's own issueAt, inside the file its digest covers",
+     "beforeKickoffHours": 201.2
+    },
+    "publication": null,
+    "publicationNote": "No record from before kickoff can be pointed at: the earliest release on record, f936d10, started 2026-09-15T20:45:51Z, after the week.",
+    "missing": "No pregame receipt. The mechanism arrived after the week did."
+   }
+  },
+  {
+   "id": "attested:2026_01_NO_DET:1cee6fbf28d0",
+   "tier": "attested",
+   "gameId": "2026_01_NO_DET",
+   "digest": "1cee6fbf28d02eec0c01937a19150ae9fc5524a28be8ffdec16056da295c07d4",
+   "event": {
+    "provider": "ESPN",
+    "eventId": "401872923",
+    "league": "NFL",
+    "season": 2026,
+    "seasonType": 2,
+    "week": 1,
+    "home": "DET",
+    "away": "NO",
+    "kickoff": "2026-09-13T17:00:00.000Z"
+   },
+   "runAt": "2026-09-01T15:09:52Z",
+   "evidence": {
+    "run": {
+     "sha256": "1cee6fbf28d02eec0c01937a19150ae9fc5524a28be8ffdec16056da295c07d4",
+     "populationRef": "population:2026_01_NO_DET:sha256:61a30cc0f9228c5d4089dc614d6fe47dad432d08409846808345cf8a850a0610:N8192",
+     "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+     "worldRef": "mechanical-world:c5d38684aa4a5edf42c1c5d431547e104ed106f189662d92dcdffdf66ebf3730"
+    },
+    "timing": {
+     "issuedAt": "2026-09-01T15:09:52Z",
+     "source": "the artefact's own issueAt, inside the file its digest covers",
+     "beforeKickoffHours": 289.8
+    },
+    "publication": null,
+    "publicationNote": "No record from before kickoff can be pointed at: the earliest release on record, f936d10, started 2026-09-15T20:45:51Z, after the week.",
+    "missing": "No pregame receipt. The mechanism arrived after the week did."
+   }
+  },
+  {
+   "id": "attested:2026_01_NYJ_TEN:aa87e9d86cba",
+   "tier": "attested",
+   "gameId": "2026_01_NYJ_TEN",
+   "digest": "aa87e9d86cbae576e159bbf69158597b52166fe8ae47f5b38fad5ac9ad43ab5a",
+   "event": {
+    "provider": "ESPN",
+    "eventId": "401872924",
+    "league": "NFL",
+    "season": 2026,
+    "seasonType": 2,
+    "week": 1,
+    "home": "TEN",
+    "away": "NYJ",
+    "kickoff": "2026-09-13T17:00:00.000Z"
+   },
+   "runAt": "2026-09-01T15:09:52Z",
+   "evidence": {
+    "run": {
+     "sha256": "aa87e9d86cbae576e159bbf69158597b52166fe8ae47f5b38fad5ac9ad43ab5a",
+     "populationRef": "population:2026_01_NYJ_TEN:sha256:8ee8b66995c4376ad4d8a013f32a58896409dc4e0d3ea86789c117b75f30e0f8:N8192",
+     "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+     "worldRef": "mechanical-world:0fde3b6e57ec9eaa3166c11fd7e2979b889a8708dfbd839a3b4d6d6fbaf3681b"
+    },
+    "timing": {
+     "issuedAt": "2026-09-01T15:09:52Z",
+     "source": "the artefact's own issueAt, inside the file its digest covers",
+     "beforeKickoffHours": 289.8
+    },
+    "publication": null,
+    "publicationNote": "No record from before kickoff can be pointed at: the earliest release on record, f936d10, started 2026-09-15T20:45:51Z, after the week.",
+    "missing": "No pregame receipt. The mechanism arrived after the week did."
+   }
+  },
+  {
+   "id": "attested:2026_01_SF_LA:537e160b8e24",
+   "tier": "attested",
+   "gameId": "2026_01_SF_LA",
+   "digest": "537e160b8e2462d722215a8048a41fa46cceac326212e8176a7758dd42b49567",
+   "event": {
+    "provider": "ESPN",
+    "eventId": "401872657",
+    "league": "NFL",
+    "season": 2026,
+    "seasonType": 2,
+    "week": 1,
+    "home": "LA",
+    "away": "SF",
+    "kickoff": "2026-09-11T00:35:00.000Z"
+   },
+   "runAt": "2026-09-01T15:09:52Z",
+   "evidence": {
+    "run": {
+     "sha256": "537e160b8e2462d722215a8048a41fa46cceac326212e8176a7758dd42b49567",
+     "populationRef": "population:2026_01_SF_LA:sha256:4b642f19c790cacbdbd8af0427610e8ac540d32c77ad366061f98800892d718b:N8192",
+     "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+     "worldRef": "mechanical-world:6f03cbe6ea18917cc80870297dface542674abaa4a25acb0ef6ff4d635dd0419"
+    },
+    "timing": {
+     "issuedAt": "2026-09-01T15:09:52Z",
+     "source": "the artefact's own issueAt, inside the file its digest covers",
+     "beforeKickoffHours": 225.4
+    },
+    "publication": null,
+    "publicationNote": "No record from before kickoff can be pointed at: the earliest release on record, f936d10, started 2026-09-15T20:45:51Z, after the week.",
+    "missing": "No pregame receipt. The mechanism arrived after the week did."
+   }
+  },
+  {
+   "id": "attested:2026_01_TB_CIN:bea4182a5ec6",
+   "tier": "attested",
+   "gameId": "2026_01_TB_CIN",
+   "digest": "bea4182a5ec64ce37d1f4d2645951eab1c7967e8336ff63eba472077bf643f0d",
+   "event": {
+    "provider": "ESPN",
+    "eventId": "401872925",
+    "league": "NFL",
+    "season": 2026,
+    "seasonType": 2,
+    "week": 1,
+    "home": "CIN",
+    "away": "TB",
+    "kickoff": "2026-09-13T17:00:00.000Z"
+   },
+   "runAt": "2026-09-01T15:09:52Z",
+   "evidence": {
+    "run": {
+     "sha256": "bea4182a5ec64ce37d1f4d2645951eab1c7967e8336ff63eba472077bf643f0d",
+     "populationRef": "population:2026_01_TB_CIN:sha256:5dac155245bb7a019dfca9efef234957df670f74a5293c30db28baea904dbd60:N8192",
+     "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+     "worldRef": "mechanical-world:ed92343ce369cc4769ab2ab2ed55707f64fea65276fe687866a1eb102a7f4941"
+    },
+    "timing": {
+     "issuedAt": "2026-09-01T15:09:52Z",
+     "source": "the artefact's own issueAt, inside the file its digest covers",
+     "beforeKickoffHours": 289.8
+    },
+    "publication": null,
+    "publicationNote": "No record from before kickoff can be pointed at: the earliest release on record, f936d10, started 2026-09-15T20:45:51Z, after the week.",
+    "missing": "No pregame receipt. The mechanism arrived after the week did."
+   }
+  },
+  {
+   "id": "attested:2026_01_WAS_PHI:182504fb719a",
+   "tier": "attested",
+   "gameId": "2026_01_WAS_PHI",
+   "digest": "182504fb719ab3509784c837133e197f48c1c0dad7f49f7e433f644ce2071454",
+   "event": {
+    "provider": "ESPN",
+    "eventId": "401872929",
+    "league": "NFL",
+    "season": 2026,
+    "seasonType": 2,
+    "week": 1,
+    "home": "PHI",
+    "away": "WAS",
+    "kickoff": "2026-09-13T20:25:00.000Z"
+   },
+   "runAt": "2026-09-01T15:09:52Z",
+   "evidence": {
+    "run": {
+     "sha256": "182504fb719ab3509784c837133e197f48c1c0dad7f49f7e433f644ce2071454",
+     "populationRef": "population:2026_01_WAS_PHI:sha256:977656260fed3d79166613496e4109befbf89c47ecb05fe731a7e9cb9783864d:N8192",
+     "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+     "worldRef": "mechanical-world:26628eb6724a9b7d3bd6b48d377db690ec75cf6ee8a833058ad49c43c4e60013"
+    },
+    "timing": {
+     "issuedAt": "2026-09-01T15:09:52Z",
+     "source": "the artefact's own issueAt, inside the file its digest covers",
+     "beforeKickoffHours": 293.3
+    },
+    "publication": null,
+    "publicationNote": "No record from before kickoff can be pointed at: the earliest release on record, f936d10, started 2026-09-15T20:45:51Z, after the week.",
+    "missing": "No pregame receipt. The mechanism arrived after the week did."
+   }
+  }
+ ],
+ "note": "Attested runs for 2026 week 1: run before kickoff, without a receipt, because the receipt mechanism did not exist yet. Each receipt names its evidence."
+}

@@ -1,0 +1,47 @@
+name: quantlay
+description: Quantlay responsive Flutter workspace.
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: ^3.13.3
+dependencies:
+  crypto: ^3.0.7
+  web: ^1.1.1
+  cupertino_icons: ^1.0.9
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.3.0
+  flutter_map: ^8.3.2
+  latlong2: ^0.9.1
+  http: ^1.6.0
+  # Numbers and day names in the reader's own conventions (Web Interface Guidelines: Intl, never hand formats).
+  intl: ^0.20.3
+  timezone: ^0.11.1
+  auth0_flutter: ^2.6.2
+  markdown: ^7.3.1
+  supabase_flutter: ^2.18.2
+  # Opens a link outside the app on a phone (a highlight, a score's source); the web opens a tab itself.
+  url_launcher: ^6.3.3
+  liquid_glass_widgets: ^1.13.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  # What the app shows of itself: its brand, icons, team identities, player headshots and the masthead's motion.
+  # The data (the week, forecasts, lines, games, news) comes from the backend; the old pipeline's saved files stay
+  # in the repository as the tests' fixtures only.
+  assets:
+    - assets/brand/
+    - assets/figma/
+    - assets/model/masthead.json
+    - assets/teams/
+    - assets/homepage/players/
+  fonts:
+    - family: Newsreader
+      fonts:
+        - asset: assets/fonts/Newsreader.ttf
+    - family: Archivo
+      fonts:
+        - asset: assets/fonts/Archivo.ttf

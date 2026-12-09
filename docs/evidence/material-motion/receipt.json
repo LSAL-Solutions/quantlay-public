@@ -1,0 +1,98 @@
+{
+  "recordedAt": "2026-09-19T03:50:04.192987+00:00",
+  "reference": [
+    "https://m3.material.io/styles/motion/transitions/transition-patterns",
+    "https://m3.material.io/styles/motion/transitions/applying-transitions"
+  ],
+  "widgetRegression": {
+    "passed": 93,
+    "log": "widget-regression.log"
+  },
+  "menuFollowup": {
+    "passed": 20,
+    "log": "menu-followup.log"
+  },
+  "browserTransitions": [
+    {
+      "width": 744,
+      "height": 1133,
+      "reduced": false,
+      "browser": "153.0.8010.12",
+      "errors": [],
+      "verified": [
+        "destination draft retained",
+        "explorer peer retained",
+        "sheet flush to edge",
+        "tab retained on reopen",
+        "Escape dismisses"
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 1100,
+      "reduced": false,
+      "browser": "153.0.8010.12",
+      "errors": [],
+      "verified": [
+        "destination draft retained",
+        "explorer peer retained",
+        "sheet flush to edge",
+        "tab retained on reopen",
+        "Escape dismisses"
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "reduced": true,
+      "browser": "153.0.8010.12",
+      "errors": [],
+      "verified": [
+        "destination draft retained",
+        "explorer peer retained",
+        "sheet flush to edge",
+        "tab retained on reopen",
+        "Escape dismisses"
+      ]
+    }
+  ],
+  "otherBrowserChecks": [
+    {
+      "suite": "player-analysis.spec.mjs",
+      "passed": 2,
+      "artifacts": "test-results/browser-5261"
+    },
+    {
+      "suite": "guild.spec.mjs",
+      "passed": 2,
+      "artifacts": "test-results/browser-5262"
+    }
+  ],
+  "productionBuild": "passed",
+  "scopedAnalysis": "No issues found",
+  "sourceSha256": {
+    "lib/theme/quantlay_motion.dart": "d08f4ef4a766471860f134f695a6aa959f3e262cbc4028d8210cf632deac08ce",
+    "lib/widgets/destination_reader.dart": "c61942d50d147961bee0b1df7c3d72c13b9b4c10585503be57643e271c9fea6b",
+    "lib/widgets/lateral_view.dart": "c6dadb12b7d55da5a94e04af652253fcc82c5fe47eaeee432580b44a19de3c55",
+    "lib/widgets/edge_transition.dart": "1f5bacc5dc88956722a98804839453582226f22d906039f840e4f3ad63c2b914",
+    "lib/widgets/quantlay_header.dart": "25a646fdef9783048d4573eac2e60f1605e273acc3e480b5e553306f8d8a24da",
+    "lib/layout/visible_chart.dart": "e64f5dcbd62bf01acd091b6f23a49ccc0f65b82ee6893d6340e15a7713a62d13",
+    "lib/page.dart": "1a29f033b61da5317a5fcae1bbfb6b76f95d1f7a307586e058c2c22fce0cfda0",
+    "lib/features/explorer/explorer_page.dart": "c2a5cfe7b636d040cd40107a97a3018b68b7eea99cdbfdeb79d7137497aca8b2",
+    "lib/features/explorer/explorer_carousel.dart": "226d6c8f5623da979e00db9c6621b602e5c8f7b665cf0c57546ac8e985b8a365",
+    "lib/features/guild/guild_page.dart": "fadcae2bc823a71b4b6f7a2e1f6270d45d81bc40299213eccd43abd10d7b9c59",
+    "lib/features/markets/market_readout.dart": "f33f6d1daddb12e16908a42d8828fb2f81e411890fe2c1b7b6e2e5f84a3dd4a2",
+    "lib/features/players/player_brief.dart": "638fd2fa419e88e23c21b4ca1565aa40a292fcf0b9d9b34b99398be1ed5e53b2",
+    "lib/features/workspace/game_brief.dart": "672b0325af90ebca48fca4997f40ea576781f03b390342d7bef17937d367c5c7",
+    "lib/features/workspace/game_chat_sheet.dart": "10caaba5f54c62663663cad26f5ec88dedb90c5fa58054236f9f418c95153000"
+  },
+  "limits": [
+    "Chromium web checks and Flutter widget checks; no physical iPad/Safari verification.",
+    "No universal frame-rate or input-latency claim."
+  ],
+  "livePreview": {
+    "url": "http://192.168.4.85:5180/",
+    "verified": "live Games \u2192 What if \u2192 Games",
+    "errors": []
+  }
+}

@@ -1,0 +1,9 @@
+# The :5180 dev server relays the paths production's cells serve, so the app reads its data from its
+# own origin: /backend/ (the backend's data API) from the lab cell by its private name, which routes it
+# to lab's backend. Realtime's socket isn't carried by this relay: a dev page reads again on reload rather
+# than on a hint (the phone lane, scripts/phone_lane.mjs, relays the socket too). /api/ had no backend
+# once the session service was sunset (owner 2026-10-11; docs/backend/session-service.md).
+server:
+  proxy:
+    - prefix: "/backend/"
+      target: "http://quantlay-web.quantlay-lab.svc.cluster.local/"

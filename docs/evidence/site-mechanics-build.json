@@ -1,0 +1,30 @@
+{
+  "finished": "2026-09-22T07:33:09.051871+00:00",
+  "command": "npm run build",
+  "passed": true,
+  "sourceVerification": "site-mechanics-verification.json",
+  "sourceChangedSinceVerification": [],
+  "log": "site-mechanics-build.log",
+  "artifacts": [
+    {
+      "path": "build/web/main.dart.js",
+      "bytes": 5788797,
+      "sha256": "a6c6cb8bb0d7e48eee051b9d3e4d0d84e6b3c58704a7036ab7ee3c19fa826a2e"
+    },
+    {
+      "path": "build/web/flutter_bootstrap.js",
+      "bytes": 13119,
+      "sha256": "8951e1c0e30f05a9bb72169762d880c766dce90a6120ffb1395e5cd55f6cd039"
+    },
+    {
+      "path": "build/web/assets/FontManifest.json",
+      "bytes": 635,
+      "sha256": "bc8c11afdbaffe40f90df1a870407398a893c334ff6cb8fb8fe7fa838bfcd2e7"
+    }
+  ],
+  "deployment": "not performed",
+  "validationLimits": [
+    "Flutter widget specimens and gesture tests; no physical iPhone audit.",
+    "Two older mobile layout assertions failed in the additional integration run; see site-mechanics-additional-layout.log."
+  ]
+}

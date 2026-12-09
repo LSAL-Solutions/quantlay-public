@@ -1,0 +1,2942 @@
+[
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "displayLarge",
+    "family": "Newsreader",
+    "size": 32.0,
+    "height": 1.1,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "displayMedium",
+    "family": "Newsreader",
+    "size": 24.0,
+    "height": 1.16,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "headline",
+    "family": "Newsreader",
+    "size": 24.0,
+    "height": 1.15,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "sceneIdentity",
+    "family": "Newsreader",
+    "size": 38.0,
+    "height": 1.05,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "sceneCompactIdentity",
+    "family": "Newsreader",
+    "size": 17.0,
+    "height": 1.1,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "sceneBadge",
+    "family": "Archivo",
+    "size": 9.0,
+    "height": 1.2,
+    "weight": 600,
+    "tracking": 1.2,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "scenePlace",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.2,
+    "weight": 500,
+    "tracking": 1.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "sceneDate",
+    "family": "Archivo",
+    "size": 11.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.4,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "sceneConditions",
+    "family": "Archivo",
+    "size": 10.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.4,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "finding",
+    "family": "Archivo",
+    "size": 20.0,
+    "height": 1.35,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "bodyLarge",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "read",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.62,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "body",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "caption",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "label",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.43,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "labelSelected",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.43,
+    "weight": 700,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "labelMedium",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.33,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "titleLarge",
+    "family": "Newsreader",
+    "size": 24.0,
+    "height": 1.2,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "kicker",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.33,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "metadata",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.33,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "dataLarge",
+    "family": "Archivo",
+    "size": 44.0,
+    "height": 1.0,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "dataMedium",
+    "family": "Archivo",
+    "size": 24.0,
+    "height": 1.15,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "score",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.3,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "data",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "bodyEmphasis",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "navigationSelected",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "dataStrong",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.3,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "dataCompact",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "teamAbbreviation",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.2,
+    "weight": 600,
+    "tracking": 0.4,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "compactTitle",
+    "family": "Newsreader",
+    "size": 32.0,
+    "height": 1.1,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "compactHeadline",
+    "family": "Newsreader",
+    "size": 24.0,
+    "height": 1.16,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "compactBody",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "compactMeta",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "compactNumber",
+    "family": "Archivo",
+    "size": 20.0,
+    "height": 1.2,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 390.0,
+    "role": "collapsedTitle",
+    "family": "Newsreader",
+    "size": 16.0,
+    "height": 1.2,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "displayLarge",
+    "family": "Newsreader",
+    "size": 44.0,
+    "height": 1.05,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "displayMedium",
+    "family": "Newsreader",
+    "size": 32.0,
+    "height": 1.1,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "headline",
+    "family": "Newsreader",
+    "size": 24.0,
+    "height": 1.15,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "sceneIdentity",
+    "family": "Newsreader",
+    "size": 38.0,
+    "height": 1.05,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "sceneCompactIdentity",
+    "family": "Newsreader",
+    "size": 17.0,
+    "height": 1.1,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "sceneBadge",
+    "family": "Archivo",
+    "size": 9.0,
+    "height": 1.2,
+    "weight": 600,
+    "tracking": 1.2,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "scenePlace",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.2,
+    "weight": 500,
+    "tracking": 1.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "sceneDate",
+    "family": "Archivo",
+    "size": 11.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.4,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "sceneConditions",
+    "family": "Archivo",
+    "size": 10.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.4,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "finding",
+    "family": "Archivo",
+    "size": 20.0,
+    "height": 1.35,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "bodyLarge",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "read",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.62,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "body",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "caption",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "label",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.43,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "labelSelected",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.43,
+    "weight": 700,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "labelMedium",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.33,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "titleLarge",
+    "family": "Newsreader",
+    "size": 24.0,
+    "height": 1.2,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "kicker",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.33,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "metadata",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.33,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "dataLarge",
+    "family": "Archivo",
+    "size": 44.0,
+    "height": 1.0,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "dataMedium",
+    "family": "Archivo",
+    "size": 24.0,
+    "height": 1.15,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "score",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.3,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "data",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "bodyEmphasis",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "navigationSelected",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "dataStrong",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.3,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "dataCompact",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "teamAbbreviation",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.2,
+    "weight": 600,
+    "tracking": 0.4,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "compactTitle",
+    "family": "Newsreader",
+    "size": 32.0,
+    "height": 1.1,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "compactHeadline",
+    "family": "Newsreader",
+    "size": 24.0,
+    "height": 1.16,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "compactBody",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "compactMeta",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "compactNumber",
+    "family": "Archivo",
+    "size": 20.0,
+    "height": 1.2,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 768.0,
+    "role": "collapsedTitle",
+    "family": "Newsreader",
+    "size": 16.0,
+    "height": 1.2,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "displayLarge",
+    "family": "Newsreader",
+    "size": 44.0,
+    "height": 1.05,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "displayMedium",
+    "family": "Newsreader",
+    "size": 32.0,
+    "height": 1.1,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "headline",
+    "family": "Newsreader",
+    "size": 24.0,
+    "height": 1.15,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "sceneIdentity",
+    "family": "Newsreader",
+    "size": 38.0,
+    "height": 1.05,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "sceneCompactIdentity",
+    "family": "Newsreader",
+    "size": 17.0,
+    "height": 1.1,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "sceneBadge",
+    "family": "Archivo",
+    "size": 9.0,
+    "height": 1.2,
+    "weight": 600,
+    "tracking": 1.2,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "scenePlace",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.2,
+    "weight": 500,
+    "tracking": 1.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "sceneDate",
+    "family": "Archivo",
+    "size": 11.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.4,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "sceneConditions",
+    "family": "Archivo",
+    "size": 10.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.4,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "finding",
+    "family": "Archivo",
+    "size": 20.0,
+    "height": 1.35,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "bodyLarge",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "read",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.62,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "body",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "caption",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "label",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.43,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "labelSelected",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.43,
+    "weight": 700,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "labelMedium",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.33,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "titleLarge",
+    "family": "Newsreader",
+    "size": 24.0,
+    "height": 1.2,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "kicker",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.33,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "metadata",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.33,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "dataLarge",
+    "family": "Archivo",
+    "size": 44.0,
+    "height": 1.0,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "dataMedium",
+    "family": "Archivo",
+    "size": 24.0,
+    "height": 1.15,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "score",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.3,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "data",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "bodyEmphasis",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "navigationSelected",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "dataStrong",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.3,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "dataCompact",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "teamAbbreviation",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.2,
+    "weight": 600,
+    "tracking": 0.4,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "compactTitle",
+    "family": "Newsreader",
+    "size": 32.0,
+    "height": 1.1,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "compactHeadline",
+    "family": "Newsreader",
+    "size": 24.0,
+    "height": 1.16,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "compactBody",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "compactMeta",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "compactNumber",
+    "family": "Archivo",
+    "size": 20.0,
+    "height": 1.2,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "light",
+    "width": 1440.0,
+    "role": "collapsedTitle",
+    "family": "Newsreader",
+    "size": 16.0,
+    "height": 1.2,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "displayLarge",
+    "family": "Newsreader",
+    "size": 32.0,
+    "height": 1.1,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "displayMedium",
+    "family": "Newsreader",
+    "size": 24.0,
+    "height": 1.16,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "headline",
+    "family": "Newsreader",
+    "size": 24.0,
+    "height": 1.15,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "sceneIdentity",
+    "family": "Newsreader",
+    "size": 38.0,
+    "height": 1.05,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "sceneCompactIdentity",
+    "family": "Newsreader",
+    "size": 17.0,
+    "height": 1.1,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "sceneBadge",
+    "family": "Archivo",
+    "size": 9.0,
+    "height": 1.2,
+    "weight": 600,
+    "tracking": 1.2,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "scenePlace",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.2,
+    "weight": 500,
+    "tracking": 1.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "sceneDate",
+    "family": "Archivo",
+    "size": 11.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.4,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "sceneConditions",
+    "family": "Archivo",
+    "size": 10.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.4,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "finding",
+    "family": "Archivo",
+    "size": 20.0,
+    "height": 1.35,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "bodyLarge",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "read",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.62,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "body",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "caption",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "label",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.43,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "labelSelected",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.43,
+    "weight": 700,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "labelMedium",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.33,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "titleLarge",
+    "family": "Newsreader",
+    "size": 24.0,
+    "height": 1.2,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "kicker",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.33,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "metadata",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.33,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "dataLarge",
+    "family": "Archivo",
+    "size": 44.0,
+    "height": 1.0,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "dataMedium",
+    "family": "Archivo",
+    "size": 24.0,
+    "height": 1.15,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "score",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.3,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "data",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "bodyEmphasis",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "navigationSelected",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "dataStrong",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.3,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "dataCompact",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "teamAbbreviation",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.2,
+    "weight": 600,
+    "tracking": 0.4,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "compactTitle",
+    "family": "Newsreader",
+    "size": 32.0,
+    "height": 1.1,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "compactHeadline",
+    "family": "Newsreader",
+    "size": 24.0,
+    "height": 1.16,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "compactBody",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "compactMeta",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "compactNumber",
+    "family": "Archivo",
+    "size": 20.0,
+    "height": 1.2,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 390.0,
+    "role": "collapsedTitle",
+    "family": "Newsreader",
+    "size": 16.0,
+    "height": 1.2,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "displayLarge",
+    "family": "Newsreader",
+    "size": 44.0,
+    "height": 1.05,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "displayMedium",
+    "family": "Newsreader",
+    "size": 32.0,
+    "height": 1.1,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "headline",
+    "family": "Newsreader",
+    "size": 24.0,
+    "height": 1.15,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "sceneIdentity",
+    "family": "Newsreader",
+    "size": 38.0,
+    "height": 1.05,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "sceneCompactIdentity",
+    "family": "Newsreader",
+    "size": 17.0,
+    "height": 1.1,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "sceneBadge",
+    "family": "Archivo",
+    "size": 9.0,
+    "height": 1.2,
+    "weight": 600,
+    "tracking": 1.2,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "scenePlace",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.2,
+    "weight": 500,
+    "tracking": 1.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "sceneDate",
+    "family": "Archivo",
+    "size": 11.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.4,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "sceneConditions",
+    "family": "Archivo",
+    "size": 10.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.4,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "finding",
+    "family": "Archivo",
+    "size": 20.0,
+    "height": 1.35,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "bodyLarge",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "read",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.62,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "body",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "caption",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "label",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.43,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "labelSelected",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.43,
+    "weight": 700,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "labelMedium",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.33,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "titleLarge",
+    "family": "Newsreader",
+    "size": 24.0,
+    "height": 1.2,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "kicker",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.33,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "metadata",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.33,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "dataLarge",
+    "family": "Archivo",
+    "size": 44.0,
+    "height": 1.0,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "dataMedium",
+    "family": "Archivo",
+    "size": 24.0,
+    "height": 1.15,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "score",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.3,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "data",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "bodyEmphasis",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "navigationSelected",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "dataStrong",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.3,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "dataCompact",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "teamAbbreviation",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.2,
+    "weight": 600,
+    "tracking": 0.4,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "compactTitle",
+    "family": "Newsreader",
+    "size": 32.0,
+    "height": 1.1,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "compactHeadline",
+    "family": "Newsreader",
+    "size": 24.0,
+    "height": 1.16,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "compactBody",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "compactMeta",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "compactNumber",
+    "family": "Archivo",
+    "size": 20.0,
+    "height": 1.2,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 768.0,
+    "role": "collapsedTitle",
+    "family": "Newsreader",
+    "size": 16.0,
+    "height": 1.2,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "displayLarge",
+    "family": "Newsreader",
+    "size": 44.0,
+    "height": 1.05,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "displayMedium",
+    "family": "Newsreader",
+    "size": 32.0,
+    "height": 1.1,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "headline",
+    "family": "Newsreader",
+    "size": 24.0,
+    "height": 1.15,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "sceneIdentity",
+    "family": "Newsreader",
+    "size": 38.0,
+    "height": 1.05,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "sceneCompactIdentity",
+    "family": "Newsreader",
+    "size": 17.0,
+    "height": 1.1,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "sceneBadge",
+    "family": "Archivo",
+    "size": 9.0,
+    "height": 1.2,
+    "weight": 600,
+    "tracking": 1.2,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "scenePlace",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.2,
+    "weight": 500,
+    "tracking": 1.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "sceneDate",
+    "family": "Archivo",
+    "size": 11.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.4,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "sceneConditions",
+    "family": "Archivo",
+    "size": 10.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.4,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "finding",
+    "family": "Archivo",
+    "size": 20.0,
+    "height": 1.35,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "bodyLarge",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "read",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.62,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "body",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "caption",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "label",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.43,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "labelSelected",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.43,
+    "weight": 700,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "labelMedium",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.33,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "titleLarge",
+    "family": "Newsreader",
+    "size": 24.0,
+    "height": 1.2,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "kicker",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.33,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "metadata",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.33,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "dataLarge",
+    "family": "Archivo",
+    "size": 44.0,
+    "height": 1.0,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "dataMedium",
+    "family": "Archivo",
+    "size": 24.0,
+    "height": 1.15,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "score",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.3,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "data",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "bodyEmphasis",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "navigationSelected",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "dataStrong",
+    "family": "Archivo",
+    "size": 14.0,
+    "height": 1.3,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "dataCompact",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "teamAbbreviation",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.2,
+    "weight": 600,
+    "tracking": 0.4,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "compactTitle",
+    "family": "Newsreader",
+    "size": 32.0,
+    "height": 1.1,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "compactHeadline",
+    "family": "Newsreader",
+    "size": 24.0,
+    "height": 1.16,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "compactBody",
+    "family": "Archivo",
+    "size": 16.0,
+    "height": 1.5,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "compactMeta",
+    "family": "Archivo",
+    "size": 12.0,
+    "height": 1.3,
+    "weight": 400,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "compactNumber",
+    "family": "Archivo",
+    "size": 20.0,
+    "height": 1.2,
+    "weight": 600,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  },
+  {
+    "appearance": "dark",
+    "width": 1440.0,
+    "role": "collapsedTitle",
+    "family": "Newsreader",
+    "size": 16.0,
+    "height": 1.2,
+    "weight": 500,
+    "tracking": 0.0,
+    "features": [
+      "tnum",
+      "lnum"
+    ]
+  }
+]

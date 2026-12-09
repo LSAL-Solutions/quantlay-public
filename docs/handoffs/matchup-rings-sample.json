@@ -1,0 +1,390 @@
+{
+ "version": 1,
+ "asOf": "2026-10-06T00:15:00Z",
+ "through": {
+  "season": 2026,
+  "weeks": [
+   1,
+   2,
+   3
+  ]
+ },
+ "provisional": true,
+ "note": "Where each offence's points come from against this defence. Explains the matchup; not a pick.",
+ "summary": [
+  "Up front, pressure should run near 30.7% on New Orleans' passer and 25.8% on Atlanta's (league 29.8%).",
+  "The biggest single push in this game is in coverage for Atlanta's offence: \u22121.6 points next to an average matchup.",
+  "Over all four areas, the matchup is worth \u22121.5 points to New Orleans' offence and +0.5 to Atlanta's, each next to an average one."
+ ],
+ "directions": [
+  {
+   "offence": "NO",
+   "defence": "ATL",
+   "totalPts": -1.47,
+   "rings": [
+    {
+     "ring": "line",
+     "label": "At the line",
+     "offenceUnit": "Offensive line",
+     "defenceUnit": "Pass rush and front",
+     "offencePts": 0.04,
+     "defencePts": -0.05,
+     "carriedPts": 0.0,
+     "pts": -0.01,
+     "measures": [
+      {
+       "key": "pressure_rate",
+       "label": "Pressure",
+       "unit": "pct",
+       "offence": 0.295,
+       "defence": 0.311,
+       "matchup": 0.307,
+       "league": 0.298,
+       "offenceWantsHigher": false
+      },
+      {
+       "key": "qb_hit_rate",
+       "label": "QB hits",
+       "unit": "pct",
+       "offence": 0.139,
+       "defence": 0.148,
+       "matchup": 0.144,
+       "league": 0.143,
+       "offenceWantsHigher": false
+      },
+      {
+       "key": "stuff_rate",
+       "label": "Runs stuffed",
+       "unit": "pct",
+       "offence": 0.199,
+       "defence": 0.193,
+       "matchup": 0.204,
+       "league": 0.189,
+       "offenceWantsHigher": false
+      }
+     ],
+     "untracked": 0.034
+    },
+    {
+     "ring": "run",
+     "label": "Run game",
+     "offenceUnit": "Running backs and run blocking",
+     "defenceUnit": "Front and linebackers",
+     "offencePts": -0.75,
+     "defencePts": -0.0,
+     "carriedPts": -0.14,
+     "pts": -0.89,
+     "measures": [
+      {
+       "key": "run_success",
+       "label": "Run success",
+       "unit": "pct",
+       "offence": 0.362,
+       "defence": 0.399,
+       "matchup": 0.355,
+       "league": 0.4,
+       "offenceWantsHigher": true
+      },
+      {
+       "key": "yards_per_carry",
+       "label": "Yards per carry",
+       "unit": "yds",
+       "offence": 3.58,
+       "defence": 3.95,
+       "matchup": 3.52,
+       "league": 3.93,
+       "offenceWantsHigher": true
+      },
+      {
+       "key": "explosive_run_rate",
+       "label": "10+ yard runs",
+       "unit": "pct",
+       "offence": 0.088,
+       "defence": 0.1,
+       "matchup": 0.086,
+       "league": 0.101,
+       "offenceWantsHigher": true
+      }
+     ],
+     "untracked": 0.007
+    },
+    {
+     "ring": "pocket",
+     "label": "In the pocket",
+     "offenceUnit": "Quarterback",
+     "defenceUnit": "Pass rush",
+     "offencePts": 0.0,
+     "defencePts": 0.1,
+     "carriedPts": -0.02,
+     "pts": 0.08,
+     "measures": [
+      {
+       "key": "time_to_throw",
+       "label": "Time to throw",
+       "unit": "sec",
+       "offence": 2.54,
+       "defence": 2.71,
+       "matchup": 2.58,
+       "league": 2.68,
+       "offenceWantsHigher": true
+      },
+      {
+       "key": "sack_rate",
+       "label": "Sack rate",
+       "unit": "pct",
+       "offence": 0.071,
+       "defence": 0.069,
+       "matchup": 0.075,
+       "league": 0.066,
+       "offenceWantsHigher": false
+      },
+      {
+       "key": "air_yards_per_attempt",
+       "label": "Air yards per attempt",
+       "unit": "yds",
+       "offence": 8.17,
+       "defence": 8.23,
+       "matchup": 8.62,
+       "league": 7.76,
+       "offenceWantsHigher": true
+      }
+     ],
+     "untracked": 0.006
+    },
+    {
+     "ring": "coverage",
+     "label": "In coverage",
+     "offenceUnit": "Receivers",
+     "defenceUnit": "Linebackers and secondary",
+     "offencePts": 0.77,
+     "defencePts": -1.03,
+     "carriedPts": -0.4,
+     "pts": -0.65,
+     "measures": [
+      {
+       "key": "completion_rate",
+       "label": "Completion",
+       "unit": "pct",
+       "offence": 0.692,
+       "defence": 0.633,
+       "matchup": 0.668,
+       "league": 0.647,
+       "offenceWantsHigher": true
+      },
+      {
+       "key": "yac_per_catch",
+       "label": "Yards after catch",
+       "unit": "yds",
+       "offence": 4.58,
+       "defence": 4.85,
+       "matchup": 4.05,
+       "league": 5.26,
+       "offenceWantsHigher": true
+      },
+      {
+       "key": "explosive_pass_rate",
+       "label": "20+ yard passes",
+       "unit": "pct",
+       "offence": 0.087,
+       "defence": 0.086,
+       "matchup": 0.085,
+       "league": 0.091,
+       "offenceWantsHigher": true
+      }
+     ],
+     "untracked": 0.092
+    }
+   ],
+   "lines": [
+    "At the line, New Orleans' protection usually allows 29.5% pressure and Atlanta's rush usually gets 31.1% (league 29.8%), so pressure should run near 30.7%.",
+    "In the run game, New Orleans' run game sits below the league: about 0.9 points under an average matchup, with 10+ yard runs near 8.6% (league 10.1%).",
+    "New Orleans' losses at the line carry into coverage: about 0.4 points fewer there."
+   ]
+  },
+  {
+   "offence": "ATL",
+   "defence": "NO",
+   "totalPts": 0.51,
+   "rings": [
+    {
+     "ring": "line",
+     "label": "At the line",
+     "offenceUnit": "Offensive line",
+     "defenceUnit": "Pass rush and front",
+     "offencePts": 0.11,
+     "defencePts": 0.12,
+     "carriedPts": 0.0,
+     "pts": 0.23,
+     "measures": [
+      {
+       "key": "pressure_rate",
+       "label": "Pressure",
+       "unit": "pct",
+       "offence": 0.276,
+       "defence": 0.28,
+       "matchup": 0.258,
+       "league": 0.298,
+       "offenceWantsHigher": false
+      },
+      {
+       "key": "qb_hit_rate",
+       "label": "QB hits",
+       "unit": "pct",
+       "offence": 0.133,
+       "defence": 0.131,
+       "matchup": 0.12,
+       "league": 0.143,
+       "offenceWantsHigher": false
+      },
+      {
+       "key": "stuff_rate",
+       "label": "Runs stuffed",
+       "unit": "pct",
+       "offence": 0.178,
+       "defence": 0.18,
+       "matchup": 0.169,
+       "league": 0.189,
+       "offenceWantsHigher": false
+      }
+     ],
+     "untracked": 0.008
+    },
+    {
+     "ring": "run",
+     "label": "Run game",
+     "offenceUnit": "Running backs and run blocking",
+     "defenceUnit": "Front and linebackers",
+     "offencePts": 0.51,
+     "defencePts": 0.13,
+     "carriedPts": 0.27,
+     "pts": 0.91,
+     "measures": [
+      {
+       "key": "run_success",
+       "label": "Run success",
+       "unit": "pct",
+       "offence": 0.407,
+       "defence": 0.406,
+       "matchup": 0.428,
+       "league": 0.4,
+       "offenceWantsHigher": true
+      },
+      {
+       "key": "yards_per_carry",
+       "label": "Yards per carry",
+       "unit": "yds",
+       "offence": 4.29,
+       "defence": 4.0,
+       "matchup": 4.5,
+       "league": 3.93,
+       "offenceWantsHigher": true
+      },
+      {
+       "key": "explosive_run_rate",
+       "label": "10+ yard runs",
+       "unit": "pct",
+       "offence": 0.117,
+       "defence": 0.101,
+       "matchup": 0.121,
+       "league": 0.101,
+       "offenceWantsHigher": true
+      }
+     ],
+     "untracked": 0.0
+    },
+    {
+     "ring": "pocket",
+     "label": "In the pocket",
+     "offenceUnit": "Quarterback",
+     "defenceUnit": "Pass rush",
+     "offencePts": 0.54,
+     "defencePts": 0.14,
+     "carriedPts": 0.27,
+     "pts": 0.95,
+     "measures": [
+      {
+       "key": "time_to_throw",
+       "label": "Time to throw",
+       "unit": "sec",
+       "offence": 2.54,
+       "defence": 2.69,
+       "matchup": 2.53,
+       "league": 2.68,
+       "offenceWantsHigher": true
+      },
+      {
+       "key": "sack_rate",
+       "label": "Sack rate",
+       "unit": "pct",
+       "offence": 0.056,
+       "defence": 0.065,
+       "matchup": 0.048,
+       "league": 0.066,
+       "offenceWantsHigher": false
+      },
+      {
+       "key": "air_yards_per_attempt",
+       "label": "Air yards per attempt",
+       "unit": "yds",
+       "offence": 8.0,
+       "defence": 7.94,
+       "matchup": 8.17,
+       "league": 7.76,
+       "offenceWantsHigher": true
+      }
+     ],
+     "untracked": 0.0
+    },
+    {
+     "ring": "coverage",
+     "label": "In coverage",
+     "offenceUnit": "Receivers",
+     "defenceUnit": "Linebackers and secondary",
+     "offencePts": -0.22,
+     "defencePts": -1.85,
+     "carriedPts": 0.49,
+     "pts": -1.58,
+     "measures": [
+      {
+       "key": "completion_rate",
+       "label": "Completion",
+       "unit": "pct",
+       "offence": 0.644,
+       "defence": 0.609,
+       "matchup": 0.617,
+       "league": 0.647,
+       "offenceWantsHigher": true
+      },
+      {
+       "key": "yac_per_catch",
+       "label": "Yards after catch",
+       "unit": "yds",
+       "offence": 5.38,
+       "defence": 5.08,
+       "matchup": 5.22,
+       "league": 5.26,
+       "offenceWantsHigher": true
+      },
+      {
+       "key": "explosive_pass_rate",
+       "label": "20+ yard passes",
+       "unit": "pct",
+       "offence": 0.084,
+       "defence": 0.08,
+       "matchup": 0.077,
+       "league": 0.091,
+       "offenceWantsHigher": true
+      }
+     ],
+     "untracked": 0.019
+    }
+   ],
+   "lines": [
+    "At the line, Atlanta's protection usually allows 27.6% pressure and New Orleans' rush usually gets 28.0% (league 29.8%), so pressure should run near 25.8%.",
+    "In the pocket, Atlanta's quarterback is the edge: about 0.9 points over an average matchup, with sack rate near 4.8% (league 6.6%).",
+    "In coverage, New Orleans' coverage pushes back: about 1.6 points off Atlanta, with 20+ yard passes near 7.7% (league 9.1%).",
+    "Atlanta's gains at the line carry into coverage: about 0.5 points more there."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2469 @@
+{
+  "verifiedAt": "2026-09-22T06:06:23.822312+00:00",
+  "deployment": "held at user request; local verification only",
+  "typographyTests": 34,
+  "integrationTests": 28,
+  "namedRoles": 33,
+  "resolvedStyles": 198,
+  "materialSlots": 15,
+  "browserChecks": {
+    "chromium": [
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/games?game=2026_01_DEN_KC",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/what-if",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/what-happened",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/guild",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/support",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/model",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/sign-in",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/account",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/games?game=2026_01_DEN_KC",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/what-if",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/what-happened",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/guild",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/support",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/model",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/sign-in",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/account",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "light",
+        "route": "/games?game=2026_01_DEN_KC",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "light",
+        "route": "/what-if",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "light",
+        "route": "/what-happened",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "light",
+        "route": "/guild",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "light",
+        "route": "/support",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "light",
+        "route": "/model",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "light",
+        "route": "/sign-in",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "light",
+        "route": "/account",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "light",
+        "route": "/",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "dark",
+        "route": "/games?game=2026_01_DEN_KC",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "dark",
+        "route": "/what-if",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "dark",
+        "route": "/what-happened",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "dark",
+        "route": "/guild",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "dark",
+        "route": "/support",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "dark",
+        "route": "/model",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "dark",
+        "route": "/sign-in",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "dark",
+        "route": "/account",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "dark",
+        "route": "/",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "route": "/games?game=2026_01_DEN_KC",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "route": "/what-if",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "route": "/what-happened",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "route": "/guild",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "route": "/support",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "route": "/model",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "route": "/sign-in",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "route": "/account",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "route": "/",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "dark",
+        "route": "/games?game=2026_01_DEN_KC",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "dark",
+        "route": "/what-if",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "dark",
+        "route": "/what-happened",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "dark",
+        "route": "/guild",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "dark",
+        "route": "/support",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "dark",
+        "route": "/model",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "dark",
+        "route": "/sign-in",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "dark",
+        "route": "/account",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "dark",
+        "route": "/",
+        "status": "PASS",
+        "documentUnchanged": true
+      }
+    ],
+    "webkit": [
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/games?game=2026_01_DEN_KC",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/what-if",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/what-happened",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/guild",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/support",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/model",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/sign-in",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/account",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/games?game=2026_01_DEN_KC",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/what-if",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/what-happened",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/guild",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/support",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/model",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/sign-in",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/account",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/",
+        "status": "PASS",
+        "documentUnchanged": true
+      }
+    ],
+    "html": [
+      {
+        "engine": "chromium",
+        "width": 390,
+        "errors": [],
+        "hostFont": "Archivo",
+        "hostSize": "13px",
+        "labelFont": "Archivo",
+        "labelSize": "13.5px",
+        "labelWeight": "600",
+        "features": "lining-nums tabular-nums",
+        "loaded": [
+          [
+            {
+              "family": "Archivo",
+              "status": "loaded",
+              "weight": "100 900"
+            }
+          ],
+          [
+            {
+              "family": "Archivo",
+              "status": "loaded",
+              "weight": "100 900"
+            }
+          ],
+          [
+            {
+              "family": "Newsreader",
+              "status": "loaded",
+              "weight": "200 800"
+            }
+          ],
+          [
+            {
+              "family": "QuantlayMono",
+              "status": "loaded",
+              "weight": "600"
+            }
+          ]
+        ]
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "errors": [],
+        "hostFont": "Archivo",
+        "hostSize": "13px",
+        "labelFont": "Archivo",
+        "labelSize": "13.5px",
+        "labelWeight": "600",
+        "features": "lining-nums tabular-nums",
+        "loaded": [
+          [
+            {
+              "family": "Archivo",
+              "status": "loaded",
+              "weight": "100 900"
+            }
+          ],
+          [
+            {
+              "family": "Archivo",
+              "status": "loaded",
+              "weight": "100 900"
+            }
+          ],
+          [
+            {
+              "family": "Newsreader",
+              "status": "loaded",
+              "weight": "200 800"
+            }
+          ],
+          [
+            {
+              "family": "QuantlayMono",
+              "status": "loaded",
+              "weight": "600"
+            }
+          ]
+        ]
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "errors": [],
+        "hostFont": "Archivo",
+        "hostSize": "13px",
+        "labelFont": "Archivo",
+        "labelSize": "13.5px",
+        "labelWeight": "600",
+        "features": "lining-nums tabular-nums",
+        "loaded": [
+          [
+            {
+              "family": "Archivo",
+              "status": "loaded",
+              "weight": "100 900"
+            }
+          ],
+          [
+            {
+              "family": "Archivo",
+              "status": "loaded",
+              "weight": "100 900"
+            }
+          ],
+          [
+            {
+              "family": "Newsreader",
+              "status": "loaded",
+              "weight": "200 800"
+            }
+          ],
+          [
+            {
+              "family": "QuantlayMono",
+              "status": "loaded",
+              "weight": "600"
+            }
+          ]
+        ]
+      },
+      {
+        "engine": "webkit",
+        "width": 1440,
+        "errors": [],
+        "hostFont": "Archivo",
+        "hostSize": "13px",
+        "labelFont": "Archivo",
+        "labelSize": "13.5px",
+        "labelWeight": "600",
+        "features": "lining-nums tabular-nums",
+        "loaded": [
+          [
+            {
+              "family": "Archivo",
+              "status": "loaded",
+              "weight": "100 900"
+            }
+          ],
+          [
+            {
+              "family": "Archivo",
+              "status": "loaded",
+              "weight": "100 900"
+            }
+          ],
+          [
+            {
+              "family": "Newsreader",
+              "status": "loaded",
+              "weight": "200 800"
+            }
+          ],
+          [
+            {
+              "family": "QuantlayMono",
+              "status": "loaded",
+              "weight": "600"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "physicalIPhoneTested": false,
+  "inputDigest": "0ca0bbd5027467a3dada191c3e1067695949875816ff4a218d55e11d894a4887",
+  "inputs": [
+    {
+      "path": "lib/data.dart",
+      "sha256": "b294f4948fb7b90c677000adb35bb41d6c5380e0b7aac25526234060f8f61df8"
+    },
+    {
+      "path": "lib/design_system.dart",
+      "sha256": "2c130660f8e6a7ecb572e964a21c0f92a499b23a457f3b0f60f9b006eda9b4c3"
+    },
+    {
+      "path": "lib/dev/account_preview.dart",
+      "sha256": "0b26c5d988aad27de095dfbd5281bc5eea32696e14a6927b10d24c511a31e796"
+    },
+    {
+      "path": "lib/dev/live_feed_preview.dart",
+      "sha256": "6f7af0de2f83cc8fda40373cee72793b811261cc640c8e2f28cb77177b81cbf4"
+    },
+    {
+      "path": "lib/dev/matchup_rail_preview.dart",
+      "sha256": "7853d7de5412e6684bcf44a819d8c5632b1f5fe6afc3c631027a3298e58b1675"
+    },
+    {
+      "path": "lib/dev/matchup_shape_preview.dart",
+      "sha256": "a0d8eede9348380b7e25e9be25a51c8f359fd0aaafb5c66d69c2acfd41ebf3c8"
+    },
+    {
+      "path": "lib/dev/matchup_signature_fixture.dart",
+      "sha256": "12eba3c1f264a35c753903f9ae99e0fa5cd86c88246b4b73e6371fe5711d0855"
+    },
+    {
+      "path": "lib/dev/pigment_game_preview.dart",
+      "sha256": "96903686343747802b38b06a0f25016725820eac2d114ef07cd49b4a218436dd"
+    },
+    {
+      "path": "lib/dev/visual_system.dart",
+      "sha256": "68750151212e30151e55c509be932ab4b35195ceef8caefc32d2d7c3078da217"
+    },
+    {
+      "path": "lib/features/account/account_controller.dart",
+      "sha256": "91779768c66d5ff03a7ea13a126f50f529bec42736ad0c4b2264a750d8c0bb5b"
+    },
+    {
+      "path": "lib/features/account/account_entry.dart",
+      "sha256": "e405903026ba1201b948a402de7021416d1d81c035af7a9ac6534e9529836ad9"
+    },
+    {
+      "path": "lib/features/account/account_flow.dart",
+      "sha256": "ae486af43f7f183d794760bc3517e40a3c633667b6a8895310b574ec0a7daa98"
+    },
+    {
+      "path": "lib/features/account/account_intent.dart",
+      "sha256": "8b7696c1e41b6cec2bf1ef17e6676b7bbc06d356fafad51fcb506e4323818a7b"
+    },
+    {
+      "path": "lib/features/account/account_page.dart",
+      "sha256": "7393e4f9e81a09f336a39d4bcfc97da36bef3f8a59f1cfe0ee4ad564d5b470d2"
+    },
+    {
+      "path": "lib/features/account/account_preferences_panel.dart",
+      "sha256": "7b75a57588c4c4b45b49a2eb2e350975385e40f3c2e857c308cca2dec15b6f19"
+    },
+    {
+      "path": "lib/features/account/account_provider.dart",
+      "sha256": "38d07eb4fd28a0dbc5e6dbbec5f82b69a7a94faf3c7dff6806643552259bc110"
+    },
+    {
+      "path": "lib/features/account/account_reading.dart",
+      "sha256": "f738102250662fa942bc5d40c6b68f6db74e887c37b5dc806427542d3458f968"
+    },
+    {
+      "path": "lib/features/account/account_scope.dart",
+      "sha256": "c33b57e8dc82b4f1b5d536296137a072668670847328b25016f90151116dd4d8"
+    },
+    {
+      "path": "lib/features/account/account_widgets.dart",
+      "sha256": "09e6d45aa4eccaf4b6a728f1d389ca50cec866c818abaadd78a859d7521646ac"
+    },
+    {
+      "path": "lib/features/account/password_account_provider.dart",
+      "sha256": "0a7a0b48adadfe10c40d1ede80cd230a09430635264f3c6c6137422a9ea764c9"
+    },
+    {
+      "path": "lib/features/account/reader_preferences.dart",
+      "sha256": "df076c592a80738c5bd5613cb06c789213ac7fcea997fae290f2c9e6263abc57"
+    },
+    {
+      "path": "lib/features/account/sign_in_page.dart",
+      "sha256": "2014aa262316809660cd9b3d3a845f5cf1109062e789332eea9c85480edcb72c"
+    },
+    {
+      "path": "lib/features/briefing/briefing_card.dart",
+      "sha256": "8728c5b79f648e7fb12e429a1fc1168cf9cbdb4e834ccda1837c844e9f70884c"
+    },
+    {
+      "path": "lib/features/briefing/briefing_item.dart",
+      "sha256": "93a9e99a9062c5678e0d7462421a6a938cb5794d7f179fb2f20d89fd6844de9c"
+    },
+    {
+      "path": "lib/features/builds/build_controller.dart",
+      "sha256": "6519226327554fce3ea706d0a367ad92510168a8d8e13a11fa698709b7b7dece"
+    },
+    {
+      "path": "lib/features/builds/build_evaluation.dart",
+      "sha256": "6bf88acc87395705a4254559325bac598c1491d824e8d7066d4df3699ffe8f97"
+    },
+    {
+      "path": "lib/features/builds/build_readout.dart",
+      "sha256": "0bd7bdce021a2186607cb1ae36c97d12f371d69362d6e47d4d61fba0c251cf13"
+    },
+    {
+      "path": "lib/features/builds/build_scope.dart",
+      "sha256": "a85cfc0949ac139bff72a5de30812cacaa8652f7993d81a732e960f1e9d2b7fd"
+    },
+    {
+      "path": "lib/features/builds/build_sheet.dart",
+      "sha256": "bbab79140e833414918cde17a285af9dd7c9a457004fc6240a2781f0cf178f9c"
+    },
+    {
+      "path": "lib/features/builds/build_sheet_transition.dart",
+      "sha256": "ff728e04974c41f6c443a3bea6f84f852cd2f141640eed138c7d9a2091571d37"
+    },
+    {
+      "path": "lib/features/builds/build_tools.dart",
+      "sha256": "c32071f1a3f32470bb0d06ee66ed7a3afc90269283d0d145bfd06e0eaab94b6d"
+    },
+    {
+      "path": "lib/features/builds/research_build.dart",
+      "sha256": "cd3fcc3c22febdb812aab96017ac37190b879c964a79bd3ec13adc2b977017e6"
+    },
+    {
+      "path": "lib/features/calculations/forecast_calculator.dart",
+      "sha256": "75a373c467666e72739ae0702df055c98feea1f2848e90999e461ce8d8f8c1ce"
+    },
+    {
+      "path": "lib/features/calculations/forecast_kernel.dart",
+      "sha256": "c9b31d4711020d3511dd5154175af7b28bbbe26c2424511f5d06ba83634aa58f"
+    },
+    {
+      "path": "lib/features/calculations/forecast_population.dart",
+      "sha256": "fe06d41a70505dead50c4d718e9905051c233269d0542d56d16a2e14abafe8ce"
+    },
+    {
+      "path": "lib/features/calculations/forecast_transport_native.dart",
+      "sha256": "f10f9da00da2c615177e72449bc0bd8b65c0ce6fa5acfe718bd2cd3cee58c995"
+    },
+    {
+      "path": "lib/features/calculations/forecast_transport_web.dart",
+      "sha256": "1d6f355079d22d100288eb4d15611ed9de7032389ede40987c563940371c8723"
+    },
+    {
+      "path": "lib/features/calculations/forecast_worker_entry.dart",
+      "sha256": "15966845aaa5c44ee41da020f2e7f04653d65b47978ca1d4e8ec973b17e01521"
+    },
+    {
+      "path": "lib/features/conversation/response_grid.dart",
+      "sha256": "d3c562b68069ea0590aa21d9ed5d44a9969b10dfbd8392cc5d5f5ca2a3f31e6b"
+    },
+    {
+      "path": "lib/features/conversation/tool_surface.dart",
+      "sha256": "0516181c1ee68ff7c9b52395bd08a19cf74c262605eaa867103f2fb3f70a53e9"
+    },
+    {
+      "path": "lib/features/conversation/tool_surface_stub.dart",
+      "sha256": "8b59626c2773a0e94e928e73296d5c9ec9468e6b24ddacf615175b14a89cab1a"
+    },
+    {
+      "path": "lib/features/conversation/tool_surface_web.dart",
+      "sha256": "25eba1ea0906fd84fb9f374c98f3714c4af10110765d835cb90b8f03dc4f4016"
+    },
+    {
+      "path": "lib/features/explorer/checkpoint_detail.dart",
+      "sha256": "18d2151b33e0cf2fc04fdd87bd6db709ff27c536de9958d25504e2c10f16f6ef"
+    },
+    {
+      "path": "lib/features/explorer/compact_game_scene.dart",
+      "sha256": "72d93d8b15c1e238e1e6cbe5d54339f840b851b71c40035036acc0184f4178f3"
+    },
+    {
+      "path": "lib/features/explorer/explorer_bundle.dart",
+      "sha256": "409bcc97533c2f4d67f6b257d2020f5cb66b5d4e7724f41fd0185c89b61c01f7"
+    },
+    {
+      "path": "lib/features/explorer/explorer_card.dart",
+      "sha256": "96ca06f2f4a36a5f24c4bd6ab9bc29d1281dbee52f723eb774a8076dc91319ec"
+    },
+    {
+      "path": "lib/features/explorer/explorer_carousel.dart",
+      "sha256": "c69b4c1619d66104b01dbd93c7041202334278a36443f1d8ff0c6eb766326c30"
+    },
+    {
+      "path": "lib/features/explorer/explorer_companions.dart",
+      "sha256": "06f626dc02bf049ebbc735c86f2def924d3d0c9b5cba2bc643c69cc3ec6cc527"
+    },
+    {
+      "path": "lib/features/explorer/explorer_controller.dart",
+      "sha256": "f3afd1867f5ffdae9e9e9e9fbcba3bb63545e4a8b76effe144976dc0cee0eff9"
+    },
+    {
+      "path": "lib/features/explorer/explorer_controls.dart",
+      "sha256": "d96e5407a6e941ddc2b9f90034b9e530184324f5469da31014cf30319d8df4d3"
+    },
+    {
+      "path": "lib/features/explorer/explorer_motion.dart",
+      "sha256": "8ee9dff77e76d9a038354723faf719bbc4ff36fe1e0e74e2fb8759d9fb9a2630"
+    },
+    {
+      "path": "lib/features/explorer/explorer_page.dart",
+      "sha256": "47972b992567188a0d23d5dbd43f00a682cca5aab7534ae8e26d9c2a5305af87"
+    },
+    {
+      "path": "lib/features/explorer/explorer_repository.dart",
+      "sha256": "ad1d1b92c695fe5485dec657b81fe41c9e3ad9b2cfc0a7e57d4937df115c38de"
+    },
+    {
+      "path": "lib/features/explorer/finding_threshold_ladder.dart",
+      "sha256": "9d2850441ca6fe5d01042aa0ec1ddc595cac55f3214d6daed99e8c44e58bcb73"
+    },
+    {
+      "path": "lib/features/explorer/game_context_header.dart",
+      "sha256": "4297db730524fccef1c11a1a02ee37cb9694e79bee91402a821438aefa902247"
+    },
+    {
+      "path": "lib/features/explorer/game_finding.dart",
+      "sha256": "cda8bef75723f34689ffb85f9a03da0b066ad3dbe280ead7a16e640a606bb215"
+    },
+    {
+      "path": "lib/features/explorer/game_outcome_explorer.dart",
+      "sha256": "ea3e82f739bbdafa3e4352401bc1cc44d5916e15d9b7bfd9e1dee5a8c605bdb4"
+    },
+    {
+      "path": "lib/features/explorer/game_outcome_model.dart",
+      "sha256": "df09d1af4843922b5961af4ec613ce54c778dab4b490d2e34ab8cdbf61c81423"
+    },
+    {
+      "path": "lib/features/explorer/game_question_controls.dart",
+      "sha256": "5b073365b69780fba122e2371f810cc3ec64d91d9041467e83d5d182678f3dad"
+    },
+    {
+      "path": "lib/features/explorer/game_shape_comparison.dart",
+      "sha256": "c6971e27898a85eede6bc0b53b0ea524d1944fc032631d8278534d66b15951fd"
+    },
+    {
+      "path": "lib/features/explorer/game_switcher.dart",
+      "sha256": "f9d350d448bf61831d61893513f5cdca07879c2e17786642063f77e084c571cf"
+    },
+    {
+      "path": "lib/features/explorer/game_view.dart",
+      "sha256": "b46b41698ee3b392b8ed33e48938266fe55ae1995c2fc64c7b33be958a471843"
+    },
+    {
+      "path": "lib/features/explorer/game_view_builder.dart",
+      "sha256": "8315921e9fbd82b3c46b41b19ef730acfec0ee40788aed966620da0ff807d574"
+    },
+    {
+      "path": "lib/features/explorer/inner_games_bar.dart",
+      "sha256": "24134845cef6fddfae1414a79161dbf1d116055658035fe83156104830ec59b6"
+    },
+    {
+      "path": "lib/features/explorer/odds.dart",
+      "sha256": "7309aef47d0360a595ed20bbc38d392aed4afdadf552564e08564aabb9cfe356"
+    },
+    {
+      "path": "lib/features/explorer/outcome_distribution.dart",
+      "sha256": "0b79e7f816d847d8ea0977290f14d404ca392fc87fff29d6cbfb8837fdd1ae43"
+    },
+    {
+      "path": "lib/features/explorer/outcome_distribution_model.dart",
+      "sha256": "4858ca060d9662f860c6918f0b6dfe1b75dfb2fc8eec0884855fc86ee3bc3e86"
+    },
+    {
+      "path": "lib/features/explorer/path_detail.dart",
+      "sha256": "9f33fc200bbaa8274df77d26150d4eabec87d8d14ec70071c242f52c8c8f930a"
+    },
+    {
+      "path": "lib/features/explorer/path_draw.dart",
+      "sha256": "af65ac91e812f80567457ec10e7285b24a2fd5f5d0e5b8f2c404c2e50cd480e2"
+    },
+    {
+      "path": "lib/features/explorer/path_window.dart",
+      "sha256": "5415494e12a8b2fa8d5003467f2a954ada5472f5356a9b0b19a01c58865dc75a"
+    },
+    {
+      "path": "lib/features/explorer/path_window_layer.dart",
+      "sha256": "3d81be16403893b7b0b21a267baea6a520aa50ba40849028c4aea539406e4da1"
+    },
+    {
+      "path": "lib/features/explorer/recorded_path_field.dart",
+      "sha256": "c269c8862ad4f507b13af71c46dff864c6a4d22b343f58c30f54c7c55a6695c1"
+    },
+    {
+      "path": "lib/features/explorer/recorded_path_population.dart",
+      "sha256": "3437d935780e0c0b4f84e6399850ff0abc2db2c3051ed30f9b3fcfdac0f4c943"
+    },
+    {
+      "path": "lib/features/explorer/score_distribution.dart",
+      "sha256": "8bd7b63a7c0304ad8daaf253fb0d2142b8fd5441b48f299adad00064a7e57902"
+    },
+    {
+      "path": "lib/features/explorer/side_paths.dart",
+      "sha256": "e22ba6a03694073d501754c4b97075b404c2077f4c59e93fd5bf627aee5509b4"
+    },
+    {
+      "path": "lib/features/explorer/snapshot_info.dart",
+      "sha256": "fcaa348fb58395bc385ed35b6179cf96e11e094428c818037355f41f9322ce8b"
+    },
+    {
+      "path": "lib/features/explorer/trajectory_spec.dart",
+      "sha256": "4fba08dfa22a596454708b671ec77c4802b5e7ea7af1a38aa4630efd2a0a626f"
+    },
+    {
+      "path": "lib/features/explorer/trajectory_surface.dart",
+      "sha256": "31a36143cd5bb27ea6596c31268b9983edf291f6597ff6974906a89c17ca1b46"
+    },
+    {
+      "path": "lib/features/explorer/trajectory_surface_stub.dart",
+      "sha256": "3eb83971cdbd3341bfd4a01217ba48c6b53632c81ac7287212013668bd5f3a98"
+    },
+    {
+      "path": "lib/features/explorer/trajectory_surface_web.dart",
+      "sha256": "c86c8bfb0bbdb477b05c2e795bfa06bf80f2689391fdec77c02e11d2af93fa3a"
+    },
+    {
+      "path": "lib/features/explorer/trajectory_view.dart",
+      "sha256": "b8c2145826fe5c89651581183da7d61a1f6cc609569fb7c28759b7536c41a829"
+    },
+    {
+      "path": "lib/features/game/game_fixture.dart",
+      "sha256": "37fa0b0b67b6d69d960e180bfb55b76bdff030aa02c93ba5543889fcea741ebe"
+    },
+    {
+      "path": "lib/features/game/game_reference.dart",
+      "sha256": "78d0229e536b9d1494cc9a37c394e2d11789be85c53d47270fd8a613e920555a"
+    },
+    {
+      "path": "lib/features/game/game_world.dart",
+      "sha256": "43f42638b164fd2524eac27bae5febc7b5f5e78e851469ff948a265dc0c0078c"
+    },
+    {
+      "path": "lib/features/guild/guild_content.dart",
+      "sha256": "887b365604b9b30c9618512f671e8f647401c2811c1bf241d0f5e627aa4a2115"
+    },
+    {
+      "path": "lib/features/guild/guild_controller.dart",
+      "sha256": "48f9a2e75a429c8c3e433183d113f0bcc5d5e665ee9518ea517556c2a80e86ab"
+    },
+    {
+      "path": "lib/features/guild/guild_detail.dart",
+      "sha256": "14d8c2a4f67db0e1f7663180da9056bba450aca9a38a4aac67b492a28d95528e"
+    },
+    {
+      "path": "lib/features/guild/guild_page.dart",
+      "sha256": "fc4b0e4c9f980dcdf9a141f080aa9ead5eb8e6348f83f0b564fd6f6728a52d63"
+    },
+    {
+      "path": "lib/features/guild/guild_reading_pages.dart",
+      "sha256": "7893b1968bb1b95f7093a8f8e776a88018478d95ffd59f823787d89fea4ad277"
+    },
+    {
+      "path": "lib/features/guild/guild_widgets.dart",
+      "sha256": "e7038fe9eff9a0233b05bab510ddfef28ea5a9af8ae765220da86c859fcc9c2e"
+    },
+    {
+      "path": "lib/features/highlights/highlight_cards.dart",
+      "sha256": "b2fd7a26a0df5ed14b6d22796777763ad62b6a2c92a027a74e9026706e094d0d"
+    },
+    {
+      "path": "lib/features/highlights/highlight_charts.dart",
+      "sha256": "64e32b9874ff351133964e68135856289d7805e57e367e8afedb3dd091f0f352"
+    },
+    {
+      "path": "lib/features/highlights/highlight_shapes.dart",
+      "sha256": "a5cc7c3f8a82d66aa9888049a57cc5124865c662414aadf4dbb05b84823f7637"
+    },
+    {
+      "path": "lib/features/homepage/analysis_detail.dart",
+      "sha256": "cc90d497aca75edd2184ba517cbece66405803faeefe155424f79e4187f2a8d6"
+    },
+    {
+      "path": "lib/features/homepage/calibrated_gap.dart",
+      "sha256": "d4b73b785d62599e9466f199ea1bd609dd22cea5fa6ba0450e0e37bd33a4de5f"
+    },
+    {
+      "path": "lib/features/homepage/featured_game.dart",
+      "sha256": "4f01d02898fceb96c2f5c39e60d86ff4b5915f514ab0348911992f1f44d555a6"
+    },
+    {
+      "path": "lib/features/homepage/featured_game_header.dart",
+      "sha256": "e1527a41244cb798e21d4af22b50b93ee5b3c2214654153c34937bb25b042111"
+    },
+    {
+      "path": "lib/features/homepage/featured_game_hero.dart",
+      "sha256": "16094ab18c11ad16fceba488fd6aa60fc460bec11c421d0afa99afb66ad1ea23"
+    },
+    {
+      "path": "lib/features/homepage/featured_game_type.dart",
+      "sha256": "2800cb1de540cbacd8a64c481f4f803c2b3f5196f381c8ea550f58c592db3a43"
+    },
+    {
+      "path": "lib/features/homepage/featured_layout.dart",
+      "sha256": "4e7d73576bf23a40e7ea6a60c29ec5a5f877e69959f100d9926d8bbfe835d83b"
+    },
+    {
+      "path": "lib/features/homepage/featured_score_range.dart",
+      "sha256": "443fae5cdb88068f73db0d4619fd5ccf6e882340d01c95667839743beac705c6"
+    },
+    {
+      "path": "lib/features/homepage/featured_selection.dart",
+      "sha256": "d3115fef7a6d3223811db7e94a130ae45b44e4c06c413089eaca0c296623f6b3"
+    },
+    {
+      "path": "lib/features/homepage/featured_weather_player.dart",
+      "sha256": "13657c7f438b10eb18c9987d44262dbd5c447ebab7572a2c4b9e031f604b7497"
+    },
+    {
+      "path": "lib/features/homepage/featured_weather_stages.dart",
+      "sha256": "612b7b18b197519ac9823e0a355a4ee08a0f910dd7114e677bef3c3bb299e3ac"
+    },
+    {
+      "path": "lib/features/homepage/home_analysis.dart",
+      "sha256": "720942f250e0711277258dd7434552bd85c87390d4c1a163a212a06dc2cb4081"
+    },
+    {
+      "path": "lib/features/homepage/homepage_preference.dart",
+      "sha256": "b92a1c70e84523dfe30dba8880605133585eaf3e79c05f89a981e13e602fdc39"
+    },
+    {
+      "path": "lib/features/homepage/players_in_view.dart",
+      "sha256": "069319d0c1437ff1848010b8b7ec9420f203658f11cd03c55ac223caf551252a"
+    },
+    {
+      "path": "lib/features/homepage/returning_home.dart",
+      "sha256": "6afd0b63b14108f277c7bbf0a3d753df7b90e181db2209f739f3c884664797cd"
+    },
+    {
+      "path": "lib/features/homepage/slate_schedule.dart",
+      "sha256": "0abb1d77b9296acab24d416ed32bb1fc1fa0e29fe75e9d3e7225e7e3b5d3a90d"
+    },
+    {
+      "path": "lib/features/homepage/week_games.dart",
+      "sha256": "f15aabe034cf5a3a269e37386d8ffce139ab273809435d9046d2464915263f3c"
+    },
+    {
+      "path": "lib/features/homepage/week_result.dart",
+      "sha256": "6ed8172249d55d06dbe43d6c1800c9cae11d6c2ceaf936d3f9b46acc3ddbbb63"
+    },
+    {
+      "path": "lib/features/homepage/why_this_game.dart",
+      "sha256": "f2dd3c6654ce29a7a77c6267b300d2ba013263502ec599bb6cad263f81802705"
+    },
+    {
+      "path": "lib/features/introduction/introduction_controller.dart",
+      "sha256": "7e4226116e5129833c87302a0527e0871f3922e4968f6c0a851dc753b6f53991"
+    },
+    {
+      "path": "lib/features/live/feed_carousel.dart",
+      "sha256": "093d5b2920fdd3bfd26f47e521306fc673314c8a694177ea2364193cdd63eb60"
+    },
+    {
+      "path": "lib/features/live/forecast_cadence.dart",
+      "sha256": "3f5a0984ea6213db5b8e79b05dd1090d5daf71dd0d73cf1cb2843b5078376538"
+    },
+    {
+      "path": "lib/features/live/forecast_run.dart",
+      "sha256": "c253673000fd2fe086d35994f37468b36c17a6e7fb258b68cd0b4524ec323294"
+    },
+    {
+      "path": "lib/features/live/forecast_run_indicator.dart",
+      "sha256": "719e5db8b4edceaf2ada85d9617f641298ac9920ddb0c1491f3222fd53867861"
+    },
+    {
+      "path": "lib/features/live/live_feed.dart",
+      "sha256": "7c150963fabe40e4f2a27817c782fb46a713e9c3b96cb546376c42867ae4a4b9"
+    },
+    {
+      "path": "lib/features/live/live_feed_widgets.dart",
+      "sha256": "331c75a51298745304a61666f2a2b453645cd8c053ec878557bb5d2b257ead61"
+    },
+    {
+      "path": "lib/features/live/news_carousel.dart",
+      "sha256": "d7a8995da213fe27f34509fef85d6f29c6e8f73d5f90f3b53920caf32787ba19"
+    },
+    {
+      "path": "lib/features/live/sample_reports.dart",
+      "sha256": "9c1a824bc9ca94eda1dc91c5a4710049cb48f54c0b3c8bdf8ea212a64cc5d300"
+    },
+    {
+      "path": "lib/features/loading/deferred_section.dart",
+      "sha256": "dd0598ebb88758fcf88baa7035f3c1c1b26556ef118cda6c5907600391807892"
+    },
+    {
+      "path": "lib/features/loading/loading_surface.dart",
+      "sha256": "213b1e6f6e9ba5339b982b3f2ee00640614c59f61d8186a35592c4a96538b160"
+    },
+    {
+      "path": "lib/features/loading/saved_asset_bundle.dart",
+      "sha256": "7c2f3eec1cfd6f4e27af9bc26955ccc6f7e299514646c94957c1af1b7ae64fb7"
+    },
+    {
+      "path": "lib/features/markets/conditional_market_readings.dart",
+      "sha256": "626015b7cc0f855abb4fa609ba69544c2f1f989c3d9c74f1d4594f3355a3a57e"
+    },
+    {
+      "path": "lib/features/markets/game_market_carousel.dart",
+      "sha256": "b776496a135d97e579b62c4b95070672a9047d786bcab6d527f362d3933e0636"
+    },
+    {
+      "path": "lib/features/markets/game_market_rail.dart",
+      "sha256": "f9eb0f3fda9609639d9f9a3d7ffa54c1f011846acae1fff333842f1dd2a6b7d0"
+    },
+    {
+      "path": "lib/features/markets/game_market_rows.dart",
+      "sha256": "2b5efb870500ddff8bc3111b959a6a75a1242ec51d9b2d8ca211de45e60ea7f4"
+    },
+    {
+      "path": "lib/features/markets/market_chart_spec.dart",
+      "sha256": "8d36dcbac3a618be9b484ab9556ce8cc46b2acbdb033b870125f346c88331127"
+    },
+    {
+      "path": "lib/features/markets/market_chart_surface.dart",
+      "sha256": "85ece9f2a4239e8a350fc78ae64a9861a719536240d821f6511baa2b548fe99f"
+    },
+    {
+      "path": "lib/features/markets/market_chart_surface_stub.dart",
+      "sha256": "0b4f81957b7cfd966dc8b30bb572f553912cf21bb9ccf73adafdaa3b76f7b3fa"
+    },
+    {
+      "path": "lib/features/markets/market_chart_surface_web.dart",
+      "sha256": "75c36930142dc1303855f91b4f1df71c52d2ebc2c994216254305d5d3c950baf"
+    },
+    {
+      "path": "lib/features/markets/market_contract.dart",
+      "sha256": "930c12751dc89ade45f90292c592ec4bb335836c174525b4c2aaad56ec7accf6"
+    },
+    {
+      "path": "lib/features/markets/market_controller.dart",
+      "sha256": "3b4a40a8fa532dda451d00fce501aaa0a7855a4454e0e2d4cbe9a6099337d497"
+    },
+    {
+      "path": "lib/features/markets/market_filter_controls.dart",
+      "sha256": "265fd9118d4e3a8b03d77f54be3e39a29bdb6e33f09aeafadb4d3725aa00434a"
+    },
+    {
+      "path": "lib/features/markets/market_population.dart",
+      "sha256": "8a09bd8cf7ad4d3a160def32cde7d8d0cd56ee4a3fd91f4c700359ab90a66f3d"
+    },
+    {
+      "path": "lib/features/markets/market_probability.dart",
+      "sha256": "3703d462e52b1f00a74846e469c50fcb06fc3928932b67418c54a39d9301adce"
+    },
+    {
+      "path": "lib/features/markets/market_question_label.dart",
+      "sha256": "f296330e41c962f1fcb068a2485367e017b10acf04aecadd2c9f1e3613206183"
+    },
+    {
+      "path": "lib/features/markets/market_rail_curve.dart",
+      "sha256": "3665c062e494825b905c388f7001db419507f411adfb2d75e071ce97bf29af35"
+    },
+    {
+      "path": "lib/features/markets/market_rail_expansion.dart",
+      "sha256": "ff4f0dfd6f24daa56969ab50bba932e0b2aabe6df58a971eb287b068e0db83a4"
+    },
+    {
+      "path": "lib/features/markets/market_readout.dart",
+      "sha256": "aeb4efc91833e581e5bdf6e4020b058aef5fddb31a64b245a6c19ce27edeed46"
+    },
+    {
+      "path": "lib/features/markets/market_result.dart",
+      "sha256": "fac702b9f9e34e4119be048a67dd13d04eb43d2e13cd05c4eecbb23a12575a61"
+    },
+    {
+      "path": "lib/features/markets/market_threshold_ladder.dart",
+      "sha256": "0e02bd63e570fe4c774b7fbcb91ea5143f7339652658e6da8daefd8c8905715a"
+    },
+    {
+      "path": "lib/features/markets/mobile_question_panel.dart",
+      "sha256": "90f2f4caaa347270b22e65bae2e0d41e8a56ddfee4e74744eb3cfd5dba19ada7"
+    },
+    {
+      "path": "lib/features/markets/recorded_threshold.dart",
+      "sha256": "50166c6fe8f62e13d55fa847037ae925623d6bdea641fe1209d0820ebf230d08"
+    },
+    {
+      "path": "lib/features/matchup_signature/matchup_brief.dart",
+      "sha256": "354ce21388446ea9523b55f759118b6b83bdd919b66d5b2fa6c7d870972a38f5"
+    },
+    {
+      "path": "lib/features/matchup_signature/matchup_controls.dart",
+      "sha256": "2cc5d9d9ce8b228518e239144fb68fffe53be8f4b06f5c42cf5e41d405b8cb4f"
+    },
+    {
+      "path": "lib/features/matchup_signature/matchup_experience.dart",
+      "sha256": "81fcfbfa9708ad10307bfa6bc1e2e56453397eb962a1be215d635e5645391440"
+    },
+    {
+      "path": "lib/features/matchup_signature/matchup_signature.dart",
+      "sha256": "6a764c4179e0cd0245ae07532b19298c31c1ed06aced6f21d0436000e611820f"
+    },
+    {
+      "path": "lib/features/matchup_signature/matchup_story_preview.dart",
+      "sha256": "b24ff4ef75a5f253eece81801492279465692e351ea95f83b7f2e8115e21485e"
+    },
+    {
+      "path": "lib/features/matchup_signature/matchup_view.dart",
+      "sha256": "1f5fed82575c8c7a0f770cf4663c52ef5f08fd878b6108b722edba3f586cad77"
+    },
+    {
+      "path": "lib/features/model/model_charts.dart",
+      "sha256": "974b63c0d69ccf68e2bcea4d21d658ee4d157d99c5a992db2e764a54c7afd346"
+    },
+    {
+      "path": "lib/features/model/model_page.dart",
+      "sha256": "ed782b5b3151c231305333dde9937f1f1c0f7347bd7106eb75ca9872549a5ac2"
+    },
+    {
+      "path": "lib/features/model/model_reading.dart",
+      "sha256": "eb28a635c44c3a3d5cf91091d4da9a7393602f6ddf5faa3bfdcbde8cfd87930c"
+    },
+    {
+      "path": "lib/features/model/model_repository.dart",
+      "sha256": "fce3d3f0890a9bdc8539eb6030a021cb0a33eb234d914b7ed878bfce43782fff"
+    },
+    {
+      "path": "lib/features/model/model_widgets.dart",
+      "sha256": "a6ff204eb87cc825a7e3f048693e04ef53f2758bf14bfab6180aa4654b4a389f"
+    },
+    {
+      "path": "lib/features/navigation/section_router.dart",
+      "sha256": "0b07c8ad51f6a760a6a16f84e69ec2f6873bd16ad2346dbe903b4990c323f0ef"
+    },
+    {
+      "path": "lib/features/players/player_brief.dart",
+      "sha256": "a3a9c68e08c3b63f44d2d69901a3792af57d3dd477abdd5801fb9a69baafba52"
+    },
+    {
+      "path": "lib/features/players/player_controller.dart",
+      "sha256": "204707c1de89f38363eb03d2294f585ef52daa1385029d7b46e62b2481879498"
+    },
+    {
+      "path": "lib/features/players/player_directory_data.dart",
+      "sha256": "434ca04b336be156ed7bc1b09c567ab7386a4ee0f3f6e9dc6b3c890dd60ca534"
+    },
+    {
+      "path": "lib/features/players/player_directory_list.dart",
+      "sha256": "c1a95a9e649abf08f9f2f34a713c0902a192e35e7ea6f6ae58d56bcfadd4593b"
+    },
+    {
+      "path": "lib/features/players/player_evidence.dart",
+      "sha256": "045726744d9ae9e5d3c95b535c3b00458cc5c1e6da5737567af2b1a6a58dd7fa"
+    },
+    {
+      "path": "lib/features/players/player_market_dossier.dart",
+      "sha256": "137cb0ea7a98711621b38b64d63353a17367d742aa0ff157cfafbcbd12c2fbf0"
+    },
+    {
+      "path": "lib/features/players/player_portrait_reading.dart",
+      "sha256": "5642feb65d1344a5b57e16af9f78c0f41b3b152869a3e799391dd1f0ead6a818"
+    },
+    {
+      "path": "lib/features/players/player_reading_labels.dart",
+      "sha256": "5c2b0fc8c0a6555d400df37e777343bccb6a4399d9b0a5e3b99e4928a4bfe18a"
+    },
+    {
+      "path": "lib/features/review/forecast_record.dart",
+      "sha256": "8814233773130ab52873e7fe47e6f38aca78374a86a587564d7cf8932ab4a193"
+    },
+    {
+      "path": "lib/features/review/forecast_record_widgets.dart",
+      "sha256": "11472982dfc786652b5c4871a36da18564803c8bd96035ff4cb2f9c94936b4aa"
+    },
+    {
+      "path": "lib/features/review/review_charts.dart",
+      "sha256": "19e3b118c1d4607f60429318fa24621bf54a22aa78d2537ad1d1aad54e88e9f5"
+    },
+    {
+      "path": "lib/features/review/review_data.dart",
+      "sha256": "9214782136e5b381abe2e5bddc2debe4f979d167cbdcabdd2dae455379569a43"
+    },
+    {
+      "path": "lib/features/review/review_page.dart",
+      "sha256": "c73db2fd4b073d4e2662bc92c7feb9f166d6281ffd48ef33ee34c79a23428921"
+    },
+    {
+      "path": "lib/features/review/review_preferences.dart",
+      "sha256": "480b6e33bfc4bb945587f8d3e90ed900c139b8767eb43ef9ce77691e047716b8"
+    },
+    {
+      "path": "lib/features/review/review_repository.dart",
+      "sha256": "be9de4fca6eee423f1a85f1ca341e541d70c38f11566f3caf17262b04ec5b88c"
+    },
+    {
+      "path": "lib/features/review/review_settlements.dart",
+      "sha256": "268bea32bb4db421c058537af52c4f59662a33687cc7d3d3d4acf26a8f9e6e32"
+    },
+    {
+      "path": "lib/features/venue/game_horizon.dart",
+      "sha256": "1a704a79e0e81bca22661f9c866d9e9788fbe25d4e373c200c56c7b69c6c6275"
+    },
+    {
+      "path": "lib/features/venue/game_weather_source.dart",
+      "sha256": "13549f46e521a7c9ec97d79bee1f3cf20ba471a4d58304ea99ccbeac404f4890"
+    },
+    {
+      "path": "lib/features/venue/geo_map.dart",
+      "sha256": "f6063fc3d49651ad0da469133f4c5172d15192d88a51c3201bcf073dbe06a0b6"
+    },
+    {
+      "path": "lib/features/venue/kickoff_weather.dart",
+      "sha256": "1b170dd95b74d0e8820f95c427f0554401fb8510f2989a45420d81ce7d3fd2a0"
+    },
+    {
+      "path": "lib/features/venue/map_surface.dart",
+      "sha256": "a5134f5bd29eb45c6f182ad7b93f0e8fa047fe635df9496e8b895a9b0fdd734e"
+    },
+    {
+      "path": "lib/features/venue/map_surface_stub.dart",
+      "sha256": "b2c1f1340e1b025bfa2f7522d6b99860c859967d66ed2d4840479761ae431ef1"
+    },
+    {
+      "path": "lib/features/venue/map_surface_web.dart",
+      "sha256": "7c965cfd724af4267793a867b51267af60a9b119c5fc1560780754b22aa84c78"
+    },
+    {
+      "path": "lib/features/venue/open_meteo.dart",
+      "sha256": "ae739a35a53d3b6c3ccbe9c80eee838f8dc036103ffbc781a20a05ef3bde974c"
+    },
+    {
+      "path": "lib/features/venue/stadium_map.dart",
+      "sha256": "34f2d861d8b83caf1566f7917f9e8a7e23e07868aa28d604017d28d7fe1c3e25"
+    },
+    {
+      "path": "lib/features/venue/venue.dart",
+      "sha256": "5044303cba3a8cdaa67a8c0922574d8d639a48d9bdc4d7f1342d935dffa205d5"
+    },
+    {
+      "path": "lib/features/venue/weather_motion.dart",
+      "sha256": "7fe8c048fa78f69d9de9d0049ad1e9a35bcca3096088f4d96eb595b015ef5a35"
+    },
+    {
+      "path": "lib/features/venue/weather_scene_size.dart",
+      "sha256": "8b22c0d54df9ae9ad1e2cac59d70c645ff3e09cd03482d8fccf4b71305902356"
+    },
+    {
+      "path": "lib/features/venue/weather_seam.dart",
+      "sha256": "68296310609ed7ecce1b199f3eb70219eef387dfe01996a7043063f76b066626"
+    },
+    {
+      "path": "lib/features/venue/weather_stage_axis.dart",
+      "sha256": "29edfb44509de6105bc7c785572bbf65bac903bd8b7c6d5f15b3e9f77a9d01a6"
+    },
+    {
+      "path": "lib/features/venue/weather_surface.dart",
+      "sha256": "f9ec0ed6f005bc21d7c26020bde99f9650ebcc2d8fea359485d110e04ffcd671"
+    },
+    {
+      "path": "lib/features/venue/weather_surface_stub.dart",
+      "sha256": "e55fbf98c9004ab0bb71746f116df218763ceabd924e6e1fccd22fef58c0daa9"
+    },
+    {
+      "path": "lib/features/venue/weather_surface_web.dart",
+      "sha256": "c27998309dc7dc909e3f3f1e826bbc749cb8c79eb4f78872c308b200fbee0dca"
+    },
+    {
+      "path": "lib/features/venue/weather_timeline.dart",
+      "sha256": "2898aab798f6b360a0ba95087b2f9ad31b8e18ccbb936d34b45c41f2011fc28b"
+    },
+    {
+      "path": "lib/features/venue/weather_walkthrough.dart",
+      "sha256": "f0fd5373651703986884570ec22673d44c6834d78b8595771dc41d170e7855d2"
+    },
+    {
+      "path": "lib/features/venue/weather_widget.dart",
+      "sha256": "4317443a97b59625a076c84c99b540af9529913e3b1c63288d852381b43ce9ea"
+    },
+    {
+      "path": "lib/features/walkthrough/focus_tooltips.dart",
+      "sha256": "7fd7c611a397549a0a64a651799c4cc559fedabac5745b3edc54d07afabf22e5"
+    },
+    {
+      "path": "lib/features/walkthrough/pointer_guard.dart",
+      "sha256": "8befbd063e7c27634b60c412c1b40509ee3f8c017929e6c58b459caf72226762"
+    },
+    {
+      "path": "lib/features/walkthrough/pointer_guard_stub.dart",
+      "sha256": "c3eca9f696ff3f60c6f66171783b46d4ba9f61b6d51fa602c24109dc12c9f390"
+    },
+    {
+      "path": "lib/features/walkthrough/pointer_guard_web.dart",
+      "sha256": "54e67e381622534d505bdcf4edccb1b99aad2f3cb63886c595f0ef8331698f71"
+    },
+    {
+      "path": "lib/features/walkthrough/reading_guide.dart",
+      "sha256": "fd16200ed8c1faaa3bdfd6b462fa483b8ae244ad3d42c0fa532ff0ecdc367da1"
+    },
+    {
+      "path": "lib/features/walkthrough/reading_topics.dart",
+      "sha256": "3afaa5faa0902c1133856d6c73711ca191216d2501766f2908b56efb6121d6d9"
+    },
+    {
+      "path": "lib/features/walkthrough/tooltip_placement.dart",
+      "sha256": "27922ac710bce7dd73655585308b8cd7084bfcfa5547e379b50bc729873e9d00"
+    },
+    {
+      "path": "lib/features/walkthrough/walkthrough_controller.dart",
+      "sha256": "61622bfffa2117cc3a138514388507fbf639c67e0250f3440a946f71c95eaab6"
+    },
+    {
+      "path": "lib/features/walkthrough/walkthrough_host.dart",
+      "sha256": "0d9d36b0b19486bc69bd9f5d9c26e952a49d884d63da4fdea5d8c4a28d948dff"
+    },
+    {
+      "path": "lib/features/what_if/byod_panel.dart",
+      "sha256": "670b31c331d6f21727ffa53420c273a7fd0e387b2e0d5e5824a02f17ae236f04"
+    },
+    {
+      "path": "lib/features/what_if/conditioned_view.dart",
+      "sha256": "bcc969d40443bbf26ef4cae92266baf91f43925557fc26f35e4c16defc02a8ef"
+    },
+    {
+      "path": "lib/features/what_if/draft_card.dart",
+      "sha256": "cd8c9533eb9c5a4a485f39d122fc97e0c6b9f2833736aca9089350a2bee9d872"
+    },
+    {
+      "path": "lib/features/what_if/input_proposal_editor.dart",
+      "sha256": "c327ac78909340a2b4a683cc428e60b0b6bb2688fe62ee6a6a74818ab710b365"
+    },
+    {
+      "path": "lib/features/what_if/result_response.dart",
+      "sha256": "bae60cb691c31302685df470a5a14c8622a73a7d7a38476fbb430425c3b1bb73"
+    },
+    {
+      "path": "lib/features/what_if/run_proposal.dart",
+      "sha256": "94f6e1255c349630c7661405f53f28df9ddbbb435c57dfe27483d07545957eb4"
+    },
+    {
+      "path": "lib/features/what_if/user_dataset.dart",
+      "sha256": "cc75b5bfbf2214b1756f613dd24ef71a4d82ea0e56157a33f403288a163892d5"
+    },
+    {
+      "path": "lib/features/what_if/view_store.dart",
+      "sha256": "4c6c71ac04803164f38751f631b91a1926710d6ff8f0ced8003613f26f7d9194"
+    },
+    {
+      "path": "lib/features/what_if/what_if_controller.dart",
+      "sha256": "07d46df59a75d00192ac9808ded6554456b5f20cfd51a8bee7c023c24e995c9d"
+    },
+    {
+      "path": "lib/features/what_if/what_if_page.dart",
+      "sha256": "debf4af0f4adbb24f4eb79a27b4393c349f06b7a330797c51a948c516f98c1ec"
+    },
+    {
+      "path": "lib/features/what_if/what_if_workspace.dart",
+      "sha256": "e7642e20798d16332a78f06f961270266cc3be14f3cf3c44cdd08a96d5c0a3ed"
+    },
+    {
+      "path": "lib/features/workspace/aligned_workspace_row.dart",
+      "sha256": "688fad5cee15a342f8cd611d8fc0a517f07a1567bfcf2c057ce9ef4b64c9c10b"
+    },
+    {
+      "path": "lib/features/workspace/analyst_controller.dart",
+      "sha256": "aa8812ad2d7e132cf113ca1cc5db895cbd2c6fbf1177a0300cbde61dee86bbea"
+    },
+    {
+      "path": "lib/features/workspace/analyst_panel.dart",
+      "sha256": "723873bd39167e6eff3ebbe908a34e4a558e2463132683d8d85f5dceef75147a"
+    },
+    {
+      "path": "lib/features/workspace/attack_brief.dart",
+      "sha256": "4be39449899fe70419c4d0ce7d0bc65bf845dbbd1c6b18d90bc1eda94459f1a6"
+    },
+    {
+      "path": "lib/features/workspace/attack_charts.dart",
+      "sha256": "948c0de3bb0e1e5c4a5d49e4b8acad3003c2871e3cc10f08df80a400bf6f6295"
+    },
+    {
+      "path": "lib/features/workspace/attack_evidence.dart",
+      "sha256": "3e2ae4c83187112ef69142c3dee1b597c6fe39d575bcc438ad412941319f953d"
+    },
+    {
+      "path": "lib/features/workspace/attack_matchup_panel.dart",
+      "sha256": "eba9a9553595d4f6940843bf9856ace750f326a1a0da9478e3cfc45af3d050a9"
+    },
+    {
+      "path": "lib/features/workspace/attack_read.dart",
+      "sha256": "dbc5569c3e0624efd2f42cdd7747bca8f7abba6d4497b201ba2d9e49a7c10735"
+    },
+    {
+      "path": "lib/features/workspace/game_brief.dart",
+      "sha256": "29443189dfca1381f1e5978dc7897af85abd3ac6726bd8f8f665de0149185326"
+    },
+    {
+      "path": "lib/features/workspace/game_chat_sheet.dart",
+      "sha256": "2dbba0fbde1931d07461a34ff97ceb925e892a909b26ee53ce6cc46dab61f8c7"
+    },
+    {
+      "path": "lib/features/workspace/game_support_row.dart",
+      "sha256": "4a56391a7ff52e4a1ea158335d403a6a11b28dd746b0d109b77b340fe512fd69"
+    },
+    {
+      "path": "lib/features/workspace/market_model_panel.dart",
+      "sha256": "ae9790886576288d2dbabc0207fe3d88e533ad826e0225fe454f13be0ca82f3f"
+    },
+    {
+      "path": "lib/features/workspace/mechanical_space.dart",
+      "sha256": "607835711b063920f29d5955ee6e84f48d7c1415bee9b217ca22d5c5cf3de56d"
+    },
+    {
+      "path": "lib/features/workspace/mechanical_space_data.dart",
+      "sha256": "ba8725f1f96227c35a4e8049249dab88ee66148430f9c6a9d2a21fc141ff2758"
+    },
+    {
+      "path": "lib/features/workspace/passing_sample.dart",
+      "sha256": "2b7c0c6ac428a328dc606248ff3f338638bc1eeba9fe7857d5facfc9c62aa282"
+    },
+    {
+      "path": "lib/features/workspace/player_detail_sheet.dart",
+      "sha256": "c10f442a640e4cae7e369e2bcbe63e01a483f36cdeab5b28c2322a6bcc4ee869"
+    },
+    {
+      "path": "lib/features/workspace/players_panel.dart",
+      "sha256": "2263951a663242792efaaae231f989b500c590d5f766498d1f494a468906ab65"
+    },
+    {
+      "path": "lib/features/workspace/workspace_chat_dock.dart",
+      "sha256": "d61a305c14cf8ad39d713c5ee403ef8c51ff4636d3b5843d943892cee683ef3b"
+    },
+    {
+      "path": "lib/features/workspace/workspace_data.dart",
+      "sha256": "3a0e986cb03e92451f39256964eec6363cc23424ab140fbdb7b7ddfa0405f63f"
+    },
+    {
+      "path": "lib/features/workspace/workspace_panel.dart",
+      "sha256": "c0344d69baf506e9acc2208de7846e28bf629087f8a5d159de2611251c7e737e"
+    },
+    {
+      "path": "lib/features/workspace/workspace_panels.dart",
+      "sha256": "f96e51b17f4ebf75eca7e3c2fdc438b5dc9981d287903c153a8ca618c71c420a"
+    },
+    {
+      "path": "lib/layout/adaptation.dart",
+      "sha256": "726b7cd3128e1d5da3a41ff2fba2280dd2f6e399b8c77e16298c97ea43a93c3a"
+    },
+    {
+      "path": "lib/layout/compact_layout.dart",
+      "sha256": "632111869fefefb44e91376f4a0fa7792703b32a3069b4e131f818e8a1b626cf"
+    },
+    {
+      "path": "lib/layout/game_fan_layout.dart",
+      "sha256": "c60319dee0b1afde06deb1822ce115a9cd85bb97725447614ae6fe6d1633696b"
+    },
+    {
+      "path": "lib/layout/page_format.dart",
+      "sha256": "b916eb2824d2a81ed33875820e45b8c1be147bc8ab6a440bf7d1223a22a2719f"
+    },
+    {
+      "path": "lib/layout/spacing.dart",
+      "sha256": "328fb0f6311232633c5c048d8ee715deb754986ffe155381978b9ea57cfa7c5f"
+    },
+    {
+      "path": "lib/layout/visible_chart.dart",
+      "sha256": "e64f5dcbd62bf01acd091b6f23a49ccc0f65b82ee6893d6340e15a7713a62d13"
+    },
+    {
+      "path": "lib/main.dart",
+      "sha256": "e7dd54c670f8f0b1b883d269deb87d9fcac2374ef1a8c361610a8a7cccc39afa"
+    },
+    {
+      "path": "lib/model/game_clock.dart",
+      "sha256": "6028782ce4a11b57ad8c3c00d9c286413dc63504e905fea5c581cdc204473d1d"
+    },
+    {
+      "path": "lib/model/masthead_motion.dart",
+      "sha256": "f92972c3c2a869111245352bf1a2a7b2335c0555af1b5610943937d8e72a743b"
+    },
+    {
+      "path": "lib/model/navigation_destinations.dart",
+      "sha256": "e48f97d7e258f31da302215b3238c6fc408c0c79d6ee24c31c70459078c21a9b"
+    },
+    {
+      "path": "lib/model/team_media.dart",
+      "sha256": "43dc814f1b6e6ea025bf3aaee4f004a8b9e2a4c8c3bac1fb6ee450f34b26bbb4"
+    },
+    {
+      "path": "lib/page.dart",
+      "sha256": "4df16cf9e04846abbbbf1310a16f0049142aa818ad2c4c78feaadd1d1fd7afa6"
+    },
+    {
+      "path": "lib/platform/account_navigation.dart",
+      "sha256": "d6e263fb7e239651207a363a1b515bbcef2a1ede2ed2a80e217c002585c43c07"
+    },
+    {
+      "path": "lib/platform/account_navigation_stub.dart",
+      "sha256": "094bd30cd30f145c227411ee9ba03efdacbc2823338a0e32f1a6b514f1b3b737"
+    },
+    {
+      "path": "lib/platform/account_navigation_web.dart",
+      "sha256": "7d57753b5b0862d284dff47881131000a257c5deb3498585a5a7f35990554338"
+    },
+    {
+      "path": "lib/platform/dev_reload.dart",
+      "sha256": "a7f73aa76af5239cef9f98483672a6f018b32af4dbcc987ab004253b2813b30a"
+    },
+    {
+      "path": "lib/platform/dev_reload_stub.dart",
+      "sha256": "e8562ca59562e8a2c36bb8a6a28ee21780613cc29d9f8a5978924bf2e2ae7418"
+    },
+    {
+      "path": "lib/platform/dev_reload_web.dart",
+      "sha256": "c21ae6794d91f4777a595fcff42750f78f03ba743e46405c9243d7aec05a100b"
+    },
+    {
+      "path": "lib/platform/external_link.dart",
+      "sha256": "22174839d96a1919beb6c1429b58f5736e15504319e9334fdb5cd6b7824e9b51"
+    },
+    {
+      "path": "lib/platform/external_link_stub.dart",
+      "sha256": "b003b2242867142f6c5df84d46c56790f69ee146037aaee3f92c00251cfc4a2d"
+    },
+    {
+      "path": "lib/platform/external_link_web.dart",
+      "sha256": "54ebb2ba368290d787641bacf019acdbaa5578056bc0335adbe4b43be39c8a3d"
+    },
+    {
+      "path": "lib/platform/local_preferences.dart",
+      "sha256": "93aad3dd54f24a13397a0560cfcf67460e3a4b8135da7bdbc126a3e0be3cbaa5"
+    },
+    {
+      "path": "lib/platform/local_preferences_stub.dart",
+      "sha256": "20d8adb8b2e871a35b4dc913d7f3d6401e755069c62ccd59453a417f595fad6d"
+    },
+    {
+      "path": "lib/platform/local_preferences_web.dart",
+      "sha256": "6a280ba1d2b1f7ad9744ed79225e18ffa9c4734bc9c689e8d5a218020d7fbe53"
+    },
+    {
+      "path": "lib/platform/performance_trace.dart",
+      "sha256": "a2a0760260543d5bf9ad6d869d60d7436848cf60d5f2faab47bb4efc196d17f5"
+    },
+    {
+      "path": "lib/platform/performance_trace_stub.dart",
+      "sha256": "c3c94effbe5ba343302a03d4b6c84b37089cbdfb86af5e39d6cf463b5cb1074d"
+    },
+    {
+      "path": "lib/platform/performance_trace_web.dart",
+      "sha256": "0a9f505977c269b6edce5a4a769d161a7a44d944ac1fe468163056331ee4e4ac"
+    },
+    {
+      "path": "lib/platform/pick_dataset.dart",
+      "sha256": "28f5883c395b0079f513be9d62355b00ec6e0534f807cb7bc083bd63c9d02c31"
+    },
+    {
+      "path": "lib/platform/pick_dataset_stub.dart",
+      "sha256": "fce9a48a826c297209cda1053b7e0f0493de3cacdd81f1736057923fc49a7dc7"
+    },
+    {
+      "path": "lib/platform/pick_dataset_web.dart",
+      "sha256": "9cfa5169a56d20cba12f7f1ea01cc05bc4b95eb5e9fefeb165b8b44a9ad94130"
+    },
+    {
+      "path": "lib/platform/stateblock_view.dart",
+      "sha256": "8728c57466be7512eab498c1cb0960c31dd75b446b8ea7f5077d1e3b5d4d3ade"
+    },
+    {
+      "path": "lib/theme/quantlay_action_tokens.dart",
+      "sha256": "f99d4d93fdfc1382e81ca0715ff5b92078efe3f03ba59f4161be395c8b01af6b"
+    },
+    {
+      "path": "lib/theme/quantlay_arrival.dart",
+      "sha256": "583cb5460949324a06612d417d4f60114bdf75d297bc7e6d165ca64d22873a58"
+    },
+    {
+      "path": "lib/theme/quantlay_carousel_theme.dart",
+      "sha256": "de9685314a56405789023a7ccf497d2bf036ed7a8371c8e03bf364be2457a3eb"
+    },
+    {
+      "path": "lib/theme/quantlay_chart_theme.dart",
+      "sha256": "6c5cf8946f0e2f365e1945d1ecded906567a9813e4d4c2b253f91e0bf8c74d50"
+    },
+    {
+      "path": "lib/theme/quantlay_chat_theme.dart",
+      "sha256": "ba8b07c3861ab994486ec4bb4ecc9eb797f4b59bdd7e4e8c313a980dd411dd9f"
+    },
+    {
+      "path": "lib/theme/quantlay_colors.dart",
+      "sha256": "d114e71bce71e98583cc058686c083adf3c672f39d0c0a08d456edee4bbf301b"
+    },
+    {
+      "path": "lib/theme/quantlay_component_themes.dart",
+      "sha256": "8de005d0ec38762e846b9adf3fc956d80ec9e0dcb615f922d510ed3ec892752c"
+    },
+    {
+      "path": "lib/theme/quantlay_extensions.dart",
+      "sha256": "7764467b6ab93c95469f4d13786800f416c0f2707d7139abd0e1464ae9eefe0d"
+    },
+    {
+      "path": "lib/theme/quantlay_guidance.dart",
+      "sha256": "4814675f1b14c86e9d727bfd70f597624d76d2f3d62f7911fc0c1073e13faea9"
+    },
+    {
+      "path": "lib/theme/quantlay_hero_header_theme.dart",
+      "sha256": "a9c2f6efcbdfa893c147da8a975586917cab77a536af9a8dcdc9f61b3f66357f"
+    },
+    {
+      "path": "lib/theme/quantlay_matchup_shapes.dart",
+      "sha256": "284c160512c37291f6d185ba256f9e12d77353953a8469d8dc60e50a94fbff71"
+    },
+    {
+      "path": "lib/theme/quantlay_motion.dart",
+      "sha256": "85b8408dc218f873d62ebfbd41d2e36a30733c779c5b0222257936f086936a27"
+    },
+    {
+      "path": "lib/theme/quantlay_navigation_colors.dart",
+      "sha256": "65623cd8201c03645ea95eebb1245b6eabd5937f205288e55f9a6eaa2f9bb563"
+    },
+    {
+      "path": "lib/theme/quantlay_population_type.dart",
+      "sha256": "c3b874a5c613edb550c513b6ca57a4dc75b513ce8229f84c4b1a955e1bc08a2a"
+    },
+    {
+      "path": "lib/theme/quantlay_reader_theme.dart",
+      "sha256": "b451a783091800e0421cc69eb4bd5d714f3572a0856aec4367a9d011c0d2a366"
+    },
+    {
+      "path": "lib/theme/quantlay_register_theme.dart",
+      "sha256": "022197f5b51e5d31c38e1d115548ad62428566810820144e4ed6828d391954fd"
+    },
+    {
+      "path": "lib/theme/quantlay_render_palette.dart",
+      "sha256": "a5d5b3e8fae54ec51d69598e7868125c9ec3b84aca1a5360a75888dfacf9fa8a"
+    },
+    {
+      "path": "lib/theme/quantlay_scroll_theme.dart",
+      "sha256": "0f2e1c59aa3af065cb37700877ab470b919fb5d934ddedc8eaf5b232e1f370ba"
+    },
+    {
+      "path": "lib/theme/quantlay_spacing.dart",
+      "sha256": "bf99722f64c0fa95ec1dfa906089f208509cabb662b269253a5515a66a0c0434"
+    },
+    {
+      "path": "lib/theme/quantlay_surface_shapes.dart",
+      "sha256": "ee647b39ff8ea057ab0edb68dd75ce4ea17537bfda5ec1f4038d81137659bc12"
+    },
+    {
+      "path": "lib/theme/quantlay_surfaces.dart",
+      "sha256": "d9990200097322b477ec1fd25bcde5e306c83530d85f01b3d319d2e5a06c9025"
+    },
+    {
+      "path": "lib/theme/quantlay_tactile.dart",
+      "sha256": "5e37c9fbbe31a56d3e24fc53b814aa9ead255ea8a110c5e49230ca91287a9018"
+    },
+    {
+      "path": "lib/theme/quantlay_team_identity.dart",
+      "sha256": "a4707253c4d952e7be91cfbb0920efc8ef266179e6b4488f92174050d9993e76"
+    },
+    {
+      "path": "lib/theme/quantlay_team_plaster.dart",
+      "sha256": "10dc7f6bd833b65649a26bde714311f6ff57f720aeb717d723cae58e3aea506c"
+    },
+    {
+      "path": "lib/theme/quantlay_theme.dart",
+      "sha256": "6cbe44e729c14594438b6db53781ea26501d43823c2e2196c99a5b05367d0bfe"
+    },
+    {
+      "path": "lib/theme/quantlay_theme_mode.dart",
+      "sha256": "89f5ce39a4ecd3b6bb02053f91f117114b0de838c27e703347ecf7c73e4861aa"
+    },
+    {
+      "path": "lib/theme/quantlay_type_tokens.dart",
+      "sha256": "3e32b62bab4ad2f07423ea4b1a329f823e32294b2167345ef6abc8bc7e2da303"
+    },
+    {
+      "path": "lib/theme/quantlay_typography.dart",
+      "sha256": "6b136414d7ccd6ca7056a27f48fa0ba8e976cf3579ba2cd924a6aff861b774f8"
+    },
+    {
+      "path": "lib/theme/quantlay_typography_scope.dart",
+      "sha256": "771d885dda1f24cc139bcaf4f1032a222cbec5d007ba046f49a4e0537ca9f4e0"
+    },
+    {
+      "path": "lib/theme/quantlay_workspace_theme.dart",
+      "sha256": "4ddec70529de46e0c3b07935e374dcbd7ebe1a4de3cac01a7ff33e453d2230ae"
+    },
+    {
+      "path": "lib/theme/tactile_raster_cache.dart",
+      "sha256": "bfbccc301f613f1b17f0a926a9965dab9eb2aa716ca47d83add26725a2aba7ae"
+    },
+    {
+      "path": "lib/theme.dart",
+      "sha256": "f4c78b63423f4660dc83edb48f2ef9ea2efe18aa3dd7d74551203f63d33728a6"
+    },
+    {
+      "path": "lib/widgets/action.dart",
+      "sha256": "c049fd6377fd1fe271d06a2a93a590e06cd86dfc12fb3db54cca0e3b4699ac25"
+    },
+    {
+      "path": "lib/widgets/arrival_reveal.dart",
+      "sha256": "aee678baf45af211ae0f66212c4ffd65c5edcf8954e7097fd0b3a51d7f0667cc"
+    },
+    {
+      "path": "lib/widgets/artwork.dart",
+      "sha256": "a481a12ee4201a560fa1181b0adebc3dbb03fa52cebc9fcf75b4a87923e45bb9"
+    },
+    {
+      "path": "lib/widgets/bounded_hero_header.dart",
+      "sha256": "95eb9ffc4543024af1870a842398ef09cfc71850a2c733a71197e8287845cd6b"
+    },
+    {
+      "path": "lib/widgets/brand_mark.dart",
+      "sha256": "ec5ad13a9b3636dcf8ca8b13d6b8236ec732b3d7478016bbcfba8ad1df6b3ca1"
+    },
+    {
+      "path": "lib/widgets/chart_card.dart",
+      "sha256": "9d499a8574b2a6b94c7e19cffa67345403a3990306d39ebb8aeca2a17b9c2155"
+    },
+    {
+      "path": "lib/widgets/coach_mark.dart",
+      "sha256": "6770abceacbce047518f3b319e0f677c909964097d930a259a7a029746fe3b77"
+    },
+    {
+      "path": "lib/widgets/common.dart",
+      "sha256": "6337dbb7791e3eb8f0d76ab7cb70ffbe3182df1548e4182d48bd9d1e12aa9ccf"
+    },
+    {
+      "path": "lib/widgets/composer.dart",
+      "sha256": "c5dcd45dc94311a55dabcb13c5a5192d0b0348a7ee2420969e1380215366326f"
+    },
+    {
+      "path": "lib/widgets/control_overlay.dart",
+      "sha256": "c02d30ba015850995d6ee391156fe54fea5becf54aea5e2071a82a7a12bcdd28"
+    },
+    {
+      "path": "lib/widgets/conversation_composer.dart",
+      "sha256": "13325e3a254bdc8d6ee18e8af9ed5594ffeda10b98186a4e3c6d3008a5d30e01"
+    },
+    {
+      "path": "lib/widgets/conversation_dock.dart",
+      "sha256": "270e94b427a5470131a59070b0564d3fce0a491049d1c6b4482c455639cb9051"
+    },
+    {
+      "path": "lib/widgets/destination_reader.dart",
+      "sha256": "1541cb1bfbf00b8bfa82460c5ce56a7780d096b46aa1f11874b289f91fd5b041"
+    },
+    {
+      "path": "lib/widgets/distance_field.dart",
+      "sha256": "f7e3ff2b64d71564c3fa05713dd074e5ac84d523d4b1e3f79d05be41a32b1e89"
+    },
+    {
+      "path": "lib/widgets/edge_transition.dart",
+      "sha256": "1f5bacc5dc88956722a98804839453582226f22d906039f840e4f3ad63c2b914"
+    },
+    {
+      "path": "lib/widgets/editorial_pill_headline.dart",
+      "sha256": "f4ef73eef3277656527eeda475afb5a62f2fa460232c682564f08c02dad0e0a0"
+    },
+    {
+      "path": "lib/widgets/editorial_value.dart",
+      "sha256": "e4ec9c430c6c4cfea81ff84cff7f52bd88a15cc4e8d0d9526c9fb6d439fd20c7"
+    },
+    {
+      "path": "lib/widgets/equivalent_odds.dart",
+      "sha256": "8af4f6d55cd89a78746afec9983fb92362ae3bb8b02b235d775cea9acbb0cbdc"
+    },
+    {
+      "path": "lib/widgets/evidence_card.dart",
+      "sha256": "3dfc17acafed490fb286f1faa00ff6ccd1033836c710693297c70a4cf9364483"
+    },
+    {
+      "path": "lib/widgets/game_card.dart",
+      "sha256": "c8ee447da868f5b648ae37c3f0f9ece9dbc0922693e40299428d99bf305581ab"
+    },
+    {
+      "path": "lib/widgets/game_hero_card.dart",
+      "sha256": "96b3451c5e7b263fa24c4fd9d289bd9b1259c4aa88d4e54da3bffbb4bd75c684"
+    },
+    {
+      "path": "lib/widgets/games.dart",
+      "sha256": "b23ce272febf4fb9103f0d8ec923fa60074b034fbc6c073a5a8191911cf32812"
+    },
+    {
+      "path": "lib/widgets/inset_panel.dart",
+      "sha256": "89d9b88e890841f41b6fe83a1c08d444f9bca7604334e366d01e860444992c73"
+    },
+    {
+      "path": "lib/widgets/lateral_view.dart",
+      "sha256": "a1b8a6baec3e608a20cafe9ab1246369c398ce7ff5c903cc1212df7b4e07d7f0"
+    },
+    {
+      "path": "lib/widgets/lean_room.dart",
+      "sha256": "3d0ca1983aeefd22e020703eb5a2362220e75cc81338cadcef46951893576d68"
+    },
+    {
+      "path": "lib/widgets/masthead.dart",
+      "sha256": "18cfafceb558054280bcf0366cb37577ec72353c1c277ae0b93fde2481b788bc"
+    },
+    {
+      "path": "lib/widgets/matchup_geometry.dart",
+      "sha256": "85efbf64c0e4d5e1f4df0c3b893fbc9c6929668709b83583a56125de1f9e2064"
+    },
+    {
+      "path": "lib/widgets/matchup_hero_field.dart",
+      "sha256": "64c9e5488e9fa4f61096d5d7bda5427c1f94802f2f9c4aaa6b5e2e795dacac0c"
+    },
+    {
+      "path": "lib/widgets/matchup_rail.dart",
+      "sha256": "8c9672e52384bb50e83af34090b5a4c8f769e755137d833d1ab557ec1dc8ae71"
+    },
+    {
+      "path": "lib/widgets/matchup_row.dart",
+      "sha256": "e069c734878da742b14fdb93b951ba86702e054067c7b72386704ab9e2cd5708"
+    },
+    {
+      "path": "lib/widgets/matchup_scene.dart",
+      "sha256": "b0b9608fbf50daa7a611d58886f3843fd1c6f475feee6fdcf9d284280d4be014"
+    },
+    {
+      "path": "lib/widgets/navigation.dart",
+      "sha256": "34287c9e56d6d1df14e0e89a74a4eec118115f809e16d5307c8f7c95d3fdc90c"
+    },
+    {
+      "path": "lib/widgets/navigation_rule.dart",
+      "sha256": "4b66d705c831d0c5b0642418ed50994721d2670d590f3a060533d82b3bc799bb"
+    },
+    {
+      "path": "lib/widgets/navigation_shapes.dart",
+      "sha256": "aa2ce2ae26802339785367fbda3fe518366b6937d305dc32ddf31941eec29639"
+    },
+    {
+      "path": "lib/widgets/pigment_game_card.dart",
+      "sha256": "88b4ab8347d80b1695ffe15dc898294f84a12a84dc550e1ed46d574455be9bd1"
+    },
+    {
+      "path": "lib/widgets/pigment_game_row.dart",
+      "sha256": "bdbbea1b1ae822b686ada1c35ae6ddf422541bd1e6baf3ff4e0b9c743c62914a"
+    },
+    {
+      "path": "lib/widgets/player_portrait.dart",
+      "sha256": "f4b3d1eed856ed6e8315a05fe18c6710e4e0b27269dfa4785355b4aafd59f96e"
+    },
+    {
+      "path": "lib/widgets/population_label.dart",
+      "sha256": "31a998c8d54af729524f51d83036781dd62a27bc3aeccdeea2da81874710b1b6"
+    },
+    {
+      "path": "lib/widgets/progress.dart",
+      "sha256": "b627f23b7a58addd7f16ce3068d075ae336da736c136e4a8ded436d535928d8c"
+    },
+    {
+      "path": "lib/widgets/quantlay_carousel.dart",
+      "sha256": "e0452132f1418282b3157814d0b90cc7641af1471519c9e172e2408f9281e92c"
+    },
+    {
+      "path": "lib/widgets/quantlay_footer.dart",
+      "sha256": "6117e98543505ea9a919de2ce82f78e49f4a0cbf28f90c80c1bcba371cb91e25"
+    },
+    {
+      "path": "lib/widgets/quantlay_header.dart",
+      "sha256": "92ff79b3f744ebb139feb36ffcb4b8e5a41f1f4b776171d45dbdb4aaa657fefc"
+    },
+    {
+      "path": "lib/widgets/reveal_expansion.dart",
+      "sha256": "eec95824acc59df7479fa91af20c8f8f936e12d1bca76a1d684cfbf2699b72e0"
+    },
+    {
+      "path": "lib/widgets/scene_motion.dart",
+      "sha256": "c296b9e334ab219d434aa03d09153f2ee917259cc17b02460189748f2551ef4d"
+    },
+    {
+      "path": "lib/widgets/scene_text.dart",
+      "sha256": "984ca986d146cdd847cd55d00dbb1b27bf9f526104318a1974cc8f8d76d046bf"
+    },
+    {
+      "path": "lib/widgets/scroll_field.dart",
+      "sha256": "118d064f4403330ffa5e6fd29483ab4eac20f4ebf606eca17de41c9e06f1468b"
+    },
+    {
+      "path": "lib/widgets/section_header.dart",
+      "sha256": "36c850ea3ee0ecbf32f2c7d5ba6716954f262788bd50e351c3b03ea05cb2804a"
+    },
+    {
+      "path": "lib/widgets/section_tabs.dart",
+      "sha256": "fe75eda656f6e0ec038608c6413c8ba91ad5fbbf1ac0d9e28f28f45e66a1334a"
+    },
+    {
+      "path": "lib/widgets/slate_rail.dart",
+      "sha256": "e8d640ba2b37178b95bba69f034e5794c619c90bd07c864d5c142273cfbf5664"
+    },
+    {
+      "path": "lib/widgets/state_slot.dart",
+      "sha256": "bb37970163b3cfeaef1b185f5ee2591da1eedb92cd4c34c5eae840ae53ce8dd3"
+    },
+    {
+      "path": "lib/widgets/surface.dart",
+      "sha256": "1301e419225ec5e067aa78f2e1c3024b5ea24c6c81552eea884fd0ed843c8c40"
+    },
+    {
+      "path": "lib/widgets/tactile_finish.dart",
+      "sha256": "41ad349e62577f9d7dc86d73b55496fdc2f69a65d6bd0a2221c865cfe4bbb509"
+    },
+    {
+      "path": "lib/widgets/team_crest.dart",
+      "sha256": "76931445cfda43a579d8e269b6b439a71c1dc06c30d02468ef857cc90d314662"
+    },
+    {
+      "path": "lib/widgets/week_games_section.dart",
+      "sha256": "6557ea405bb0c637cd5cff729fcd528e995143a763729427d220d23ed0a34ad8"
+    },
+    {
+      "path": "lib/widgets/week_results_accordion.dart",
+      "sha256": "379e2d7deeb202697fb71fa6117e051a54652e674b19f69e7d73962e7068e3b0"
+    },
+    {
+      "path": "lib/widgets/wordmark.dart",
+      "sha256": "0867a6b755d608b6d591d4eebd36cbb0f3678b70562ca39e2630b29f56556a58"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/approval-card/_adapter.tsx",
+      "sha256": "5f3d233a943fbed5daf56be93746a347eb048d87beb43a2c5e181a59003fc4b8"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/approval-card/approval-card.tsx",
+      "sha256": "8296c5d067175d680f030977427ad0c82e10a675fc5082badd29adcd2e43d843"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/approval-card/index.tsx",
+      "sha256": "c538fb0912b65d8175e7e3cbf72807c5ca1c5ad98ce12616c8f1eb49c158f4fc"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/approval-card/schema.ts",
+      "sha256": "24bbd43864838ef518ea8b2ef27f06d0d955551e9fe884356b7685e4a6317fa7"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/data-table/_adapter.tsx",
+      "sha256": "882f72afbb82742f6d2b654a6a3e07a202453893334e5e414e1c3cb50eac972d"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/data-table/data-table.tsx",
+      "sha256": "1bc6261fc49dc99656a61277d96cd57ba1f81c022978c8fc503179a2b8798663"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/data-table/formatters.tsx",
+      "sha256": "598098b373f1bf27b5e210751bbb7815900d768391ae26857c6c75a4cc30b03e"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/data-table/index.tsx",
+      "sha256": "de5a85ca50263ff41176d994065b11d45c9243a6e8c6909f3b2991ba6b9f7902"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/data-table/schema.ts",
+      "sha256": "7787ccf2481706fa3d0e362eab67cfdc23db5af8a50864ffd4654adae8d6c3c4"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/data-table/types.ts",
+      "sha256": "bb01523d66506df1777c96bc92b864124a4fae090b3ee3e2cc7818e8f59f2a93"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/data-table/utilities.ts",
+      "sha256": "cbc9293194d15801e0ef7404e14398db4bcd44cace50f51330a9ef30431fb45e"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/option-list/_adapter.tsx",
+      "sha256": "aa785504dd77836a4f8fc45caafc7c2c5b06428dddfe22f41c90fba2edef9e40"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/option-list/index.tsx",
+      "sha256": "51cdfa66c787f85a1a7d032a06ab2ed61d54b1004f4ff571d693a909c8f1b108"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/option-list/option-list.tsx",
+      "sha256": "d3b9ad8f8f3f130a6df39856f2f18a6451d9e2177295388fe8021a76bc27ae87"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/option-list/schema.ts",
+      "sha256": "1e468a9b034b8415580cb63e8c34b6734b4b064ec123ab0586375a92e06212aa"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/option-list/selection.ts",
+      "sha256": "1b24350a337692c441562490b9d2e76c19844ccb822ac37abc8a65a537a72878"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/shared/_adapter.tsx",
+      "sha256": "9cb3994eb838db5351b994e3b2d08b379e59311ca032a3f1faff85629b844016"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/shared/action-buttons.tsx",
+      "sha256": "5e837e96082d8a9982063c45a59502d2bd4c5d07eb703f252f85a5f06938b505"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/shared/actions-config.ts",
+      "sha256": "fc3f34e25e328cc2e39f4808fe5fc0c7ca7cc3571c850081983426310f1baad6"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/shared/contract.ts",
+      "sha256": "549d3572e17e5f42666a513db344f3e46e5118fb31ae8b09c829fe66c9fe1650"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/shared/embedded-actions.ts",
+      "sha256": "8fdb2b5f7a304d3fcb8b3d16955902c08d3e7755d458ad3c826a790b20e79cf8"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/shared/media/aspect-ratio.ts",
+      "sha256": "5d519f493410ffedc7cac593a5b635025e5fd3055f04e7dac975c39465be2d57"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/shared/media/format-utils.ts",
+      "sha256": "906ff69ceb0e601ab4b0b4fe07607015f2a133648fa2546641435457ce810830"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/shared/media/index.ts",
+      "sha256": "926e82868dbc2579af1bcd199fe33bad664c5c613c544a52b0d2aa701fa6adb5"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/shared/media/overlay-gradient.ts",
+      "sha256": "156e742405432fad3dc22c17a8325ba0dcf733a870b3248222df2024e0277220"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/shared/media/safe-navigation.ts",
+      "sha256": "e9ea169130c03dc47a18b7fc368a24e2876d8413cc3ebf5a90e173a1c4b4c1d0"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/shared/media/sanitize-href.ts",
+      "sha256": "2daabd7d79b867673fc04c81ce88f9118309d8ec2a785abbc3c5dda3406b1f19"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/shared/parse.ts",
+      "sha256": "8839af540bebc2bf95da3dcbf30500f13a2c53e701b98d7ac285c6a64845c9b0"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/shared/schema.ts",
+      "sha256": "aaa77e580338b90059a6bfc9a6c1a810913f4f13a958a97f5cd4ddb362f38e7d"
+    },
+    {
+      "path": "renderer/conversation-ui/components/tool-ui/shared/use-action-buttons.tsx",
+      "sha256": "e94961a388927a016fa6c4c1bb095c5330c850995dbdc4e7e0704349ce45013a"
+    },
+    {
+      "path": "renderer/conversation-ui/components/ui/accordion.tsx",
+      "sha256": "00dd6eef660f08ce85154106fa0fa4d943ed699c5ca7b06bb08732978bcebb49"
+    },
+    {
+      "path": "renderer/conversation-ui/components/ui/badge.tsx",
+      "sha256": "dab689d836ad3292b41e7f4986b4e68e5d45c6903e4aeaae8972a82d4aebec29"
+    },
+    {
+      "path": "renderer/conversation-ui/components/ui/button.tsx",
+      "sha256": "c2b999a96781e6c932632bd089095368e973bf5602e1b1a62156b7d2b43f1e84"
+    },
+    {
+      "path": "renderer/conversation-ui/components/ui/dropdown-menu.tsx",
+      "sha256": "dc109123ecd59af01d07aa9f3a8e8a7085bd3f337388c5369799ab1ce6c2d45f"
+    },
+    {
+      "path": "renderer/conversation-ui/components/ui/separator.tsx",
+      "sha256": "995c54f1c5c688f712a675fe35d55bcada2b31dba561dcc71553a1ad601e59ec"
+    },
+    {
+      "path": "renderer/conversation-ui/components/ui/table.tsx",
+      "sha256": "a4a6972c2d47d465d7f02c1dc4a6cbfeda7a97e46479c1b0cebdaf26bf9b497a"
+    },
+    {
+      "path": "renderer/conversation-ui/components/ui/tooltip.tsx",
+      "sha256": "ce6afa34fb9dae51053a863b4c3f7c6e55f3da23b00149f31a8e4402bc963be0"
+    },
+    {
+      "path": "renderer/conversation.css",
+      "sha256": "a3e57536c7b275785d29bfc3faf57b545be8ce0a17ad93fc2bde96c5ac62e668"
+    },
+    {
+      "path": "renderer/conversation.generated.css",
+      "sha256": "3b526dc8a82c1ea8330eae61fb8a8bfe7010cd4ba9a5c4264af2dac17b2f0ccd"
+    },
+    {
+      "path": "renderer/conversation_bridge.tsx",
+      "sha256": "188100c04ec3279dae47bd189112132464f57a2caa86616d4804cbba0ad62ee3"
+    },
+    {
+      "path": "renderer/explorer.js",
+      "sha256": "7bfac33a926a85efa737eef73ea64463e940880a2efa587a702384bf4d0de34d"
+    },
+    {
+      "path": "renderer/market_charts.js",
+      "sha256": "5f47d9eb415ebddbcf98efec6347ecba6cac807f55ca398fa9c5f25505b7621f"
+    },
+    {
+      "path": "renderer/source/lib/det.js",
+      "sha256": "ee216b3e2216666019cd9c48a7d1a1d886fb552441044744fe5b4f3a1b51dc9e"
+    },
+    {
+      "path": "renderer/source/render/fan.js",
+      "sha256": "33b9bc649f0cde7c166fd776b1e447b37b6ae666e0af4f81797c6865a5d012d1"
+    },
+    {
+      "path": "renderer/tool-ui/utils.ts",
+      "sha256": "b84cfc3e68e0a43bdbb3119a6e396ae27b3d9c9c0dabf10a3ad245598e528a91"
+    },
+    {
+      "path": "renderer/tool-ui/weather-widget/generated/weather-runtime-core.generated.ts",
+      "sha256": "98007d505f18a1623b475844659467d5dcd0a6b93fb877e14d3c6350aa0301bc"
+    },
+    {
+      "path": "renderer/tool-ui/weather-widget/runtime.ts",
+      "sha256": "3539c55d801b09f5e2a88041acecdf488156df698c9c18c972705304ae01218b"
+    },
+    {
+      "path": "renderer/tool-ui/weather-widget/schema-runtime.ts",
+      "sha256": "689d3de0bfd9ef4c13bd34333dbdbcae59f57d2aab60563ac0927ac61d12c5c3"
+    },
+    {
+      "path": "renderer/tool-ui/weather-widget/weather-data-overlay.tsx",
+      "sha256": "bc9facd05ab3fb8544f1cf230696fb9ae6e7debc80423d1a7fe7ee3728db1a5b"
+    },
+    {
+      "path": "renderer/tool-ui/weather-widget/weather-widget-container.tsx",
+      "sha256": "4c783a8c768cafdec3ba824504ba85e592804e263b45ff51671b35ffa627ade2"
+    },
+    {
+      "path": "renderer/typography.css",
+      "sha256": "965e261d538dfb391139498985aa3dab242097f2e73a46c65efb68ed44659f5c"
+    },
+    {
+      "path": "renderer/typography_bridge.js",
+      "sha256": "8442cb92365dbcae9646df093244c2fa5729d9dd80e8fcf82b2129e99ed96ade"
+    },
+    {
+      "path": "renderer/venue_map.js",
+      "sha256": "eb3486285e1e3517c1b439a9351a8b011773226037ba03fad0ae929e62884075"
+    },
+    {
+      "path": "renderer/weather.css",
+      "sha256": "17d2ef627facd5c1bec308455c4ec05d33011291149767267742763bf76ce5af"
+    },
+    {
+      "path": "renderer/weather.generated.css",
+      "sha256": "9db6b2845fc168a9e9ed5f5509f2e044c4d38dbac013bea582718ee9ca24e09b"
+    },
+    {
+      "path": "renderer/weather_bridge.tsx",
+      "sha256": "7b927aa132776a87d1b9749114c5d0f86f1a2871e8d67803c28cd8e8834e189c"
+    }
+  ]
+}

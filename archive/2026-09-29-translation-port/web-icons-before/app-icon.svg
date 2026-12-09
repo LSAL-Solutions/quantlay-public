@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+<title>Quantlay</title>
+<rect width="100" height="100" rx="22" fill="#9bd4cf"/>
+<g transform="translate(11 11) scale(.8)" stroke="#242524" stroke-linecap="round">
+<circle cx="42" cy="42" r="34" stroke-width="7"/>
+<path d="M46 46 L90 84" stroke-width="7"/>
+</g>
+</svg>

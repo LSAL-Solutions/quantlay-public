@@ -1,0 +1,540 @@
+{
+ "header": {
+  "competitions": [
+   {
+    "status": {
+     "displayClock": "1:43",
+     "period": 2,
+     "type": {
+      "id": "2",
+      "name": "STATUS_IN_PROGRESS",
+      "state": "in",
+      "completed": false,
+      "description": "In Progress",
+      "detail": "1:43 - 2nd Quarter",
+      "shortDetail": "1:43 - 2nd",
+      "statusPrimary": "1:43",
+      "statusSecondary": "2nd"
+     },
+     "isTBDFlex": false,
+     "displayPeriod": "2nd"
+    },
+    "competitors": [
+     {
+      "homeAway": "home",
+      "score": "14",
+      "possession": false,
+      "team": {
+       "abbreviation": "DEN"
+      },
+      "linescores": [
+       {
+        "displayValue": "0"
+       },
+       {
+        "displayValue": "14"
+       }
+      ]
+     },
+     {
+      "homeAway": "away",
+      "score": "3",
+      "possession": true,
+      "team": {
+       "abbreviation": "SEA"
+      },
+      "linescores": [
+       {
+        "displayValue": "3"
+       },
+       {
+        "displayValue": "0"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "boxscore": {
+  "teams": [
+   {
+    "homeAway": "away",
+    "team": {
+     "abbreviation": "SEA"
+    },
+    "statistics": [
+     {
+      "name": "firstDowns",
+      "label": "1st Downs",
+      "displayValue": "6"
+     },
+     {
+      "name": "firstDownsPassing",
+      "label": "Passing 1st downs",
+      "displayValue": "1"
+     },
+     {
+      "name": "firstDownsRushing",
+      "label": "Rushing 1st downs",
+      "displayValue": "5"
+     },
+     {
+      "name": "firstDownsPenalty",
+      "label": "1st downs from penalties",
+      "displayValue": "0"
+     },
+     {
+      "name": "thirdDownEff",
+      "label": "3rd down efficiency",
+      "displayValue": "2-5"
+     },
+     {
+      "name": "fourthDownEff",
+      "label": "4th down efficiency",
+      "displayValue": "0-0"
+     },
+     {
+      "name": "totalOffensivePlays",
+      "label": "Total Plays",
+      "displayValue": "25"
+     },
+     {
+      "name": "totalYards",
+      "label": "Total Yards",
+      "displayValue": "71"
+     },
+     {
+      "name": "yardsPerPlay",
+      "label": "Yards per Play",
+      "displayValue": "2.8"
+     },
+     {
+      "name": "totalDrives",
+      "label": "Total Drives",
+      "displayValue": "4"
+     },
+     {
+      "name": "netPassingYards",
+      "label": "Passing",
+      "displayValue": "20"
+     },
+     {
+      "name": "completionAttempts",
+      "label": "Comp/Att",
+      "displayValue": "5/10"
+     },
+     {
+      "name": "yardsPerPass",
+      "label": "Yards per pass",
+      "displayValue": "1.7"
+     },
+     {
+      "name": "interceptions",
+      "label": "Interceptions thrown",
+      "displayValue": "0"
+     },
+     {
+      "name": "sacksYardsLost",
+      "label": "Sacks-Yards Lost",
+      "displayValue": "2-12"
+     },
+     {
+      "name": "rushingYards",
+      "label": "Rushing",
+      "displayValue": "51"
+     },
+     {
+      "name": "rushingAttempts",
+      "label": "Rushing Attempts",
+      "displayValue": "13"
+     },
+     {
+      "name": "yardsPerRushAttempt",
+      "label": "Yards per rush",
+      "displayValue": "3.9"
+     },
+     {
+      "name": "redZoneAttempts",
+      "label": "Red Zone (Made-Att)",
+      "displayValue": "0-0"
+     },
+     {
+      "name": "totalPenaltiesYards",
+      "label": "Penalties",
+      "displayValue": "2-35"
+     },
+     {
+      "name": "turnovers",
+      "label": "Turnovers",
+      "displayValue": "1"
+     },
+     {
+      "name": "fumblesLost",
+      "label": "Fumbles lost",
+      "displayValue": "1"
+     },
+     {
+      "name": "interceptions",
+      "label": "Interceptions thrown",
+      "displayValue": "0"
+     },
+     {
+      "name": "defensiveTouchdowns",
+      "label": "Defensive / Special Teams TDs",
+      "displayValue": "0"
+     },
+     {
+      "name": "possessionTime",
+      "label": "Possession",
+      "displayValue": "12:55"
+     }
+    ]
+   },
+   {
+    "homeAway": "home",
+    "team": {
+     "abbreviation": "DEN"
+    },
+    "statistics": [
+     {
+      "name": "firstDowns",
+      "label": "1st Downs",
+      "displayValue": "11"
+     },
+     {
+      "name": "firstDownsPassing",
+      "label": "Passing 1st downs",
+      "displayValue": "4"
+     },
+     {
+      "name": "firstDownsRushing",
+      "label": "Rushing 1st downs",
+      "displayValue": "5"
+     },
+     {
+      "name": "firstDownsPenalty",
+      "label": "1st downs from penalties",
+      "displayValue": "2"
+     },
+     {
+      "name": "thirdDownEff",
+      "label": "3rd down efficiency",
+      "displayValue": "3-7"
+     },
+     {
+      "name": "fourthDownEff",
+      "label": "4th down efficiency",
+      "displayValue": "1-1"
+     },
+     {
+      "name": "totalOffensivePlays",
+      "label": "Total Plays",
+      "displayValue": "31"
+     },
+     {
+      "name": "totalYards",
+      "label": "Total Yards",
+      "displayValue": "129"
+     },
+     {
+      "name": "yardsPerPlay",
+      "label": "Yards per Play",
+      "displayValue": "4.2"
+     },
+     {
+      "name": "totalDrives",
+      "label": "Total Drives",
+      "displayValue": "4"
+     },
+     {
+      "name": "netPassingYards",
+      "label": "Passing",
+      "displayValue": "78"
+     },
+     {
+      "name": "completionAttempts",
+      "label": "Comp/Att",
+      "displayValue": "10/15"
+     },
+     {
+      "name": "yardsPerPass",
+      "label": "Yards per pass",
+      "displayValue": "5.2"
+     },
+     {
+      "name": "interceptions",
+      "label": "Interceptions thrown",
+      "displayValue": "0"
+     },
+     {
+      "name": "sacksYardsLost",
+      "label": "Sacks-Yards Lost",
+      "displayValue": "0-0"
+     },
+     {
+      "name": "rushingYards",
+      "label": "Rushing",
+      "displayValue": "51"
+     },
+     {
+      "name": "rushingAttempts",
+      "label": "Rushing Attempts",
+      "displayValue": "16"
+     },
+     {
+      "name": "yardsPerRushAttempt",
+      "label": "Yards per rush",
+      "displayValue": "3.2"
+     },
+     {
+      "name": "redZoneAttempts",
+      "label": "Red Zone (Made-Att)",
+      "displayValue": "2-2"
+     },
+     {
+      "name": "totalPenaltiesYards",
+      "label": "Penalties",
+      "displayValue": "3-10"
+     },
+     {
+      "name": "turnovers",
+      "label": "Turnovers",
+      "displayValue": "0"
+     },
+     {
+      "name": "fumblesLost",
+      "label": "Fumbles lost",
+      "displayValue": "0"
+     },
+     {
+      "name": "interceptions",
+      "label": "Interceptions thrown",
+      "displayValue": "0"
+     },
+     {
+      "name": "defensiveTouchdowns",
+      "label": "Defensive / Special Teams TDs",
+      "displayValue": "0"
+     },
+     {
+      "name": "possessionTime",
+      "label": "Possession",
+      "displayValue": "15:22"
+     }
+    ]
+   }
+  ]
+ },
+ "leaders": [
+  {
+   "team": {
+    "abbreviation": "DEN"
+   },
+   "leaders": [
+    {
+     "name": "passingYards",
+     "displayName": "Passing Yards",
+     "leaders": [
+      {
+       "displayValue": "10/15, 78 YDS",
+       "athlete": {
+        "displayName": "Bo Nix"
+       }
+      }
+     ]
+    },
+    {
+     "name": "rushingYards",
+     "displayName": "Rushing Yards",
+     "leaders": [
+      {
+       "displayValue": "11 CAR, 35 YDS, 1 TD",
+       "athlete": {
+        "displayName": "J.K. Dobbins"
+       }
+      }
+     ]
+    },
+    {
+     "name": "receivingYards",
+     "displayName": "Receiving Yards",
+     "leaders": [
+      {
+       "displayValue": "3 REC, 31 YDS",
+       "athlete": {
+        "displayName": "RJ Harvey"
+       }
+      }
+     ]
+    },
+    {
+     "name": "sacks",
+     "displayName": "Sacks",
+     "leaders": [
+      {
+       "displayValue": "1",
+       "athlete": {
+        "displayName": "Ja'Quan McMillian"
+       }
+      }
+     ]
+    },
+    {
+     "name": "totalTackles",
+     "displayName": "Tackles",
+     "leaders": [
+      {
+       "displayValue": "5",
+       "athlete": {
+        "displayName": "Alex Singleton"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "team": {
+    "abbreviation": "SEA"
+   },
+   "leaders": [
+    {
+     "name": "passingYards",
+     "displayName": "Passing Yards",
+     "leaders": [
+      {
+       "displayValue": "5/10, 32 YDS",
+       "athlete": {
+        "displayName": "Sam Darnold"
+       }
+      }
+     ]
+    },
+    {
+     "name": "rushingYards",
+     "displayName": "Rushing Yards",
+     "leaders": [
+      {
+       "displayValue": "9 CAR, 30 YDS",
+       "athlete": {
+        "displayName": "Emanuel Wilson"
+       }
+      }
+     ]
+    },
+    {
+     "name": "receivingYards",
+     "displayName": "Receiving Yards",
+     "leaders": [
+      {
+       "displayValue": "2 REC, 13 YDS",
+       "athlete": {
+        "displayName": "Cooper Kupp"
+       }
+      }
+     ]
+    },
+    {
+     "name": "totalTackles",
+     "displayName": "Tackles",
+     "leaders": [
+      {
+       "displayValue": "6",
+       "athlete": {
+        "displayName": "Ernest Jones IV"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scoringPlays": [
+  {
+   "type": {
+    "abbreviation": "FG"
+   },
+   "text": "Jason Myers 55 Yd Field Goal ",
+   "awayScore": 3,
+   "homeScore": 0,
+   "period": {
+    "number": 1
+   },
+   "clock": {
+    "displayValue": "6:31"
+   },
+   "team": {
+    "abbreviation": "SEA"
+   }
+  },
+  {
+   "type": {
+    "abbreviation": "TD"
+   },
+   "text": "J.K. Dobbins 4 Yd Rush (Wil Lutz Kick)",
+   "awayScore": 3,
+   "homeScore": 7,
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "displayValue": "12:52"
+   },
+   "team": {
+    "abbreviation": "DEN"
+   }
+  },
+  {
+   "type": {
+    "abbreviation": "TD"
+   },
+   "text": "RJ Harvey 1 Yd Rush (Wil Lutz Kick)",
+   "awayScore": 3,
+   "homeScore": 14,
+   "period": {
+    "number": 2
+   },
+   "clock": {
+    "displayValue": "5:15"
+   },
+   "team": {
+    "abbreviation": "DEN"
+   }
+  }
+ ],
+ "drives": {
+  "current": {
+   "description": "3 plays, 4 yards, 0:41",
+   "plays": [
+    {
+     "text": "(Shotgun) B.Nix pass incomplete short right."
+    },
+    {
+     "text": " J.Crawshaw punts 49 yards to SEA 13, Center-M.Fraboni, out of bounds."
+    }
+   ]
+  }
+ },
+ "videos": [
+  {
+   "headline": "Nix finds Sutton for a 31-yard score",
+   "duration": 42,
+   "thumbnail": "https://a.espncdn.com/media/motion/example.jpg",
+   "links": {
+    "web": {
+     "href": "https://www.espn.com/video/clip?id=00000000"
+    }
+   }
+  },
+  {
+   "headline": "Not a link we open",
+   "duration": 10,
+   "links": {
+    "web": {
+     "href": "http://example.com/clip"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+  "scope": "READ_ONLY_MASTHEAD_TENSOR_ANALYSIS; bounded sample, no new simulation or fit",
+  "sources": {
+    "/home/leoc619/quantmodel-data/experiments/foundation_play_data_seam_v0/player_inner_relational/overnight_20260829_p4m0/123_INVERSE_MECHANICS_V1/inverse_mechanics.npz": "c3801ef2b58d7f72f459cd2a0dfe8141273c2e02bd7a57a2268220e00c354d3d",
+    "/home/leoc619/quantmodel-data/experiments/foundation_play_data_seam_v0/player_inner_relational/overnight_20260829_p4m0/124_CONSERVATIVE_SPLIT_V1/conservative_split.npz": "fd7ed2477c6e5d910970cb0d583af0a91078d521afe7b8bfd0e36b179f957715",
+    "/home/leoc619/quantmodel-data/experiments/foundation_play_data_seam_v0/player_inner_relational/overnight_20260829_p4m0/155_FOOTBALL_MECHANICAL_PATH_RESIDUAL_V1/manifest.json": "beeb454b7428b07d79b21e3851227fde6e93209b4337b69d6ac2995e8b209a93",
+    "/home/leoc619/quantmodel-data/experiments/foundation_play_data_seam_v0/player_inner_relational/overnight_20260829_p4m0/NB01_WORLD_CAPTURE_V1/display_projection.npy": "1a0b7c8ed3760a24e5acc4fe35814fd50d30aa6aa6953a91ad8a6d17acfa79b6",
+    "/home/leoc619/quantmodel-data/experiments/foundation_play_data_seam_v0/player_inner_relational/overnight_20260829_p4m0/GAME_ADAPTIVE_MECHANICS_TO_SETTLEMENT_BINDING_V1/CURRENT_RELEASE.json": "7d0895954158535c21e550fb40ecf08a77cb4774b7220d091c930dc623eae39c",
+    "/home/leoc619/quantmodel-data/experiments/foundation_play_data_seam_v0/player_inner_relational/overnight_20260829_p4m0/GAME_ADAPTIVE_MECHANICS_TO_SETTLEMENT_BINDING_V1/JOINT_WORLDS_V1/90aed8e814506a7c2e03/RELEASE.json": "fcf376a6a591f190058113e3faa127d241bdf0daff0b10495163e810f1875257",
+    "/home/leoc619/quantmodel-data/experiments/foundation_play_data_seam_v0/player_inner_relational/overnight_20260829_p4m0/GAME_ADAPTIVE_MECHANICS_TO_SETTLEMENT_BINDING_V1/JOINT_WORLDS_V1/90aed8e814506a7c2e03/MANIFEST.json": "901184bd2538c70442a9fb027a643f41dd5e0fe7adc00092b582697ebeb32d05",
+    "/home/leoc619/quantmodel-data/experiments/foundation_play_data_seam_v0/player_inner_relational/overnight_20260829_p4m0/GAME_ADAPTIVE_MECHANICS_TO_SETTLEMENT_BINDING_V1/JOINT_WORLDS_V1/90aed8e814506a7c2e03/worlds/2026_01_DEN_KC.json": "d3f402e3bf49c3468b9f169d988d5ddbbebfacad2776b5524f83c1613b1ef90e",
+    "/home/leoc619/quantmodel-data/experiments/foundation_play_data_seam_v0/player_inner_relational/overnight_20260829_p4m0/GAME_ADAPTIVE_MECHANICS_TO_SETTLEMENT_BINDING_V1/JOINT_WORLDS_V1/90aed8e814506a7c2e03/traces/2026_01_DEN_KC/block_0.npz": "ab44440d1491f78463be798e411196a45118dc332b4fae0756da7e4f13cb6b06"
+  },
+  "fingerprints_match": {
+    "P": true,
+    "Q": true,
+    "R": true,
+    "S": true,
+    "c": true,
+    "M0": true,
+    "P_cons": true,
+    "P_circ": true
+  },
+  "shapes": {
+    "M0": [
+      8,
+      8
+    ],
+    "K": [
+      8,
+      8
+    ],
+    "N": [
+      8,
+      8
+    ],
+    "C": [
+      8,
+      8
+    ],
+    "Omega": [
+      8,
+      8
+    ],
+    "H": [
+      8,
+      8
+    ],
+    "B": [
+      8,
+      7
+    ],
+    "f": [
+      8
+    ]
+  },
+  "symmetric_eigenvalues": {
+    "M0": [
+      0.4693435084208085,
+      0.8073379651299365,
+      0.972570892884328,
+      2.3740537797240964,
+      13.54551444360184,
+      20.82525989038043,
+      23.86332661594768,
+      56.968661198970814
+    ],
+    "K": [
+      0.9141002497534372,
+      1.2999105205379684,
+      1.9472486526603154,
+      4.199096523934062,
+      19.225592492769294,
+      43.77834994997174,
+      58.13828155176823,
+      116.96329470246678
+    ],
+    "C": [
+      0.36577113183922816,
+      2.387986645577403,
+      4.299542832164788,
+      6.594132929739349,
+      45.54614603499669,
+      95.6959114883692,
+      104.0427462231147,
+      208.346215809109
+    ]
+  },
+  "mass_condition_number": 121.3794591314395,
+  "generalized_restoring_eigenvalues": [
+    1.153126323253233,
+    1.1531263232532347,
+    1.5875208628475834,
+    2.1915520100307564,
+    2.1915520100307604,
+    2.3383737900268113,
+    2.3383737900268136,
+    2.9896467123077444
+  ],
+  "generalized_damping_rates": [
+    0.49593091406861545,
+    1.5189793829601466,
+    2.69210385077938,
+    3.460388059693152,
+    4.372514933753668,
+    4.676373348621066,
+    6.594236106218365,
+    7.369841521784022
+  ],
+  "sign_correction": {
+    "final": "Omega = skew(M0 Q), stage 127/155",
+    "old_Omega0_is_negative_of_final": true
+  },
+  "display_projection": {
+    "shape": [
+      2,
+      8
+    ],
+    "source": "/home/leoc619/quantmodel-data/experiments/foundation_play_data_seam_v0/player_inner_relational/overnight_20260829_p4m0/NB01_WORLD_CAPTURE_V1/display_projection.npy",
+    "kinetic_projection_shape_matrix": [
+      [
+        1.0017991814541374,
+        -0.19321098227360387
+      ],
+      [
+        -0.19321098227360342,
+        1.122148944598113
+      ]
+    ],
+    "kinetic_projection_semi_axes": [
+      0.92715117066093,
+      1.1244282248299877
+    ],
+    "meaning": "Projection of v^T M0 v <= 1; shape matrix A M0^-1 A^T. Velocity-space geometry, not physical body dimensions."
+  },
+  "replay": {
+    "game": "2026_01_DEN_KC",
+    "world_ref": "mechanical-world:8d726fc71cc4e19dc954d16142aaf4300c2edbcb350ef142a4ebd0ecaab067ad",
+    "population_size": 8192,
+    "seed": 1015,
+    "event_ordinals": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "states_checked": 16384,
+    "positive_steps_checked": 10171,
+    "boundary_entries": 7188,
+    "absorbed_marks": 6199,
+    "coalesced_zero_clock_marks": 14,
+    "maximum_damping_power": -0.5147853427887028,
+    "checks": {
+      "stored_acceleration": {
+        "max_absolute_error": 0.0,
+        "max_fraction_of_tolerance": 0.0
+      },
+      "stored_force_restoring": {
+        "max_absolute_error": 0.0,
+        "max_fraction_of_tolerance": 0.0
+      },
+      "stored_force_circulation": {
+        "max_absolute_error": 0.0,
+        "max_fraction_of_tolerance": 0.0
+      },
+      "stored_force_damping": {
+        "max_absolute_error": 0.0,
+        "max_fraction_of_tolerance": 0.0
+      },
+      "stored_force_gyroscopic": {
+        "max_absolute_error": 0.0,
+        "max_fraction_of_tolerance": 0.0
+      },
+      "stored_force_memory_stencil": {
+        "max_absolute_error": 0.0,
+        "max_fraction_of_tolerance": 0.0
+      },
+      "stored_force_native_source": {
+        "max_absolute_error": 0.0,
+        "max_fraction_of_tolerance": 0.0
+      },
+      "stored_force_affine": {
+        "max_absolute_error": 0.0,
+        "max_fraction_of_tolerance": 0.0
+      },
+      "mass_times_acceleration": {
+        "max_absolute_error": 6.984919309616089e-10,
+        "max_fraction_of_tolerance": 0.0036615506504415066
+      },
+      "gyroscopic_zero_power": {
+        "max_absolute_error": 2.384185791015625e-07,
+        "max_fraction_of_tolerance": 0.00021260968252457852
+      },
+      "next_xi": {
+        "max_absolute_error": 0.0,
+        "max_fraction_of_tolerance": 0.0
+      },
+      "next_v": {
+        "max_absolute_error": 0.0,
+        "max_fraction_of_tolerance": 0.0
+      },
+      "next_w": {
+        "max_absolute_error": 0.0,
+        "max_fraction_of_tolerance": 0.0
+      }
+    }
+  },
+  "homogeneous_step_spectral_radius": {
+    "5": 0.9629881226733462,
+    "10": 0.9290596785431221,
+    "20": 2.2202969089299396,
+    "37": 6.462251059937388,
+    "49": 10.115070803396444
+  },
+  "stability_scope": "Unforced 24D xi/v/w event-step matrix at fixed elapsed seconds, without boundary renewal. Does not replace the full model or measure predictive quality.",
+  "clock": "h = elapsed native seconds / 37; velocity and acceleration use normalized event time"
+}

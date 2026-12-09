@@ -1,0 +1,391 @@
+{
+  "families": [
+    "Newsreader",
+    "Archivo"
+  ],
+  "fonts": [
+    {
+      "name": "Newsreader.ttf",
+      "weight": 400,
+      "axes": {
+        "wght": [
+          200,
+          400,
+          800
+        ],
+        "opsz": [
+          6,
+          18,
+          72
+        ]
+      },
+      "sha256": "8a08d13f8a6c0d51be379a60af84f945f65369a67e509ee3c3bdcc421254d7c1"
+    },
+    {
+      "name": "Archivo.ttf",
+      "weight": 600,
+      "axes": {
+        "wght": [
+          100,
+          600,
+          900
+        ],
+        "wdth": [
+          62,
+          100,
+          125
+        ]
+      },
+      "sha256": "0e094a7d3c7c4c25cf1310c4b30014f1dae9332220b1c2c88f4fa996f0b05053"
+    }
+  ],
+  "scannedDartFiles": 471,
+  "usage": {
+    "qlText.labelMedium": [
+      "lib/dev/account_preview.dart",
+      "lib/dev/live_feed_preview.dart",
+      "lib/dev/live_game_preview.dart",
+      "lib/dev/matchup_rail_preview.dart",
+      "lib/dev/matchup_shape_preview.dart",
+      "lib/dev/pigment_game_preview.dart",
+      "lib/features/chat/elements/quick_actions.dart",
+      "lib/features/explorer/explorer_carousel.dart",
+      "lib/features/game/game_reference.dart",
+      "lib/features/live/live_feed_widgets.dart",
+      "lib/features/matchup_signature/matchup_story_preview.dart",
+      "lib/features/workspace/analyst_panel.dart",
+      "lib/features/workspace/market_model_panel.dart",
+      "lib/layout/compact_layout.dart",
+      "lib/widgets/conversation_dock.dart",
+      "lib/widgets/masthead.dart",
+      "lib/widgets/navigation.dart",
+      "lib/widgets/pigment_game_row.dart"
+    ],
+    "qlText.bodyMedium": [
+      "lib/dev/account_preview.dart",
+      "lib/dev/live_feed_preview.dart",
+      "lib/dev/pigment_game_preview.dart",
+      "lib/dev/visual_system.dart",
+      "lib/features/account/account_entry.dart",
+      "lib/features/game/game_reference.dart",
+      "lib/features/guild/guild_detail.dart",
+      "lib/features/live/live_feed_widgets.dart",
+      "lib/features/matchup_signature/matchup_story_preview.dart",
+      "lib/features/review/forecast_record_widgets.dart",
+      "lib/features/workspace/analyst_panel.dart",
+      "lib/features/workspace/market_model_panel.dart",
+      "lib/widgets/masthead.dart",
+      "lib/widgets/quantlay_footer.dart"
+    ],
+    "qlText.labelLarge": [
+      "lib/dev/account_preview.dart",
+      "lib/features/account/account_entry.dart",
+      "lib/features/chat/elements/composer_context.dart",
+      "lib/features/chat/elements/guardrail_notice.dart",
+      "lib/features/chat/elements/memory_chips.dart",
+      "lib/features/explorer/explorer_carousel.dart",
+      "lib/features/live/live_feed_widgets.dart",
+      "lib/layout/compact_layout.dart",
+      "lib/widgets/navigation.dart"
+    ],
+    "qlText.titleLarge": [
+      "lib/dev/matchup_rail_preview.dart",
+      "lib/features/game/game_reference.dart",
+      "lib/features/guild/guild_detail.dart",
+      "lib/features/live/live_feed_widgets.dart",
+      "lib/features/picks/picks_tracker.dart",
+      "lib/features/workspace/analyst_panel.dart",
+      "lib/page.dart",
+      "lib/widgets/conversation_dock.dart",
+      "lib/widgets/side_sheet.dart"
+    ],
+    "qlText.displaySmall": [
+      "lib/dev/pigment_game_preview.dart"
+    ],
+    "qlText.bodyLarge": [
+      "lib/dev/pigment_game_preview.dart",
+      "lib/dev/visual_system.dart",
+      "lib/features/account/account_entry.dart",
+      "lib/features/chat/elements/chat_markdown.dart",
+      "lib/features/chat/elements/quote_block.dart",
+      "lib/features/chat/streaming_words.dart",
+      "lib/features/game/game_reference.dart",
+      "lib/features/guild/guild_reading_pages.dart",
+      "lib/features/live/live_feed_widgets.dart",
+      "lib/features/matchup_signature/matchup_controls.dart",
+      "lib/features/matchup_signature/matchup_story_preview.dart",
+      "lib/features/workspace/analyst_panel.dart",
+      "lib/widgets/ask_composer_bar.dart",
+      "lib/widgets/conversation_composer.dart"
+    ],
+    "qlText.titleMedium": [
+      "lib/dev/pigment_game_preview.dart",
+      "lib/dev/visual_system.dart",
+      "lib/features/account/account_entry.dart",
+      "lib/features/chat/elements/background_inbox.dart",
+      "lib/features/chat/elements/chat_markdown.dart",
+      "lib/features/chat/elements/research_report.dart",
+      "lib/features/live/live_feed_widgets.dart",
+      "lib/features/matchup_signature/matchup_story_preview.dart",
+      "lib/features/review/forecast_record_widgets.dart",
+      "lib/features/workspace/analyst_desk.dart",
+      "lib/features/workspace/analyst_panel.dart",
+      "lib/layout/compact_layout.dart",
+      "lib/widgets/conversation_dock.dart"
+    ],
+    "qlText.bodySmall": [
+      "lib/dev/pigment_game_preview.dart",
+      "lib/dev/visual_system.dart",
+      "lib/features/account/account_entry.dart",
+      "lib/features/explorer/explorer_carousel.dart",
+      "lib/features/game/game_reference.dart",
+      "lib/features/guild/guild_detail.dart",
+      "lib/features/live/live_feed_widgets.dart",
+      "lib/features/matchup_signature/matchup_story_preview.dart",
+      "lib/features/review/forecast_record_widgets.dart",
+      "lib/features/workspace/analyst_panel.dart",
+      "lib/widgets/masthead.dart"
+    ],
+    "qlText.labelSmall": [
+      "lib/dev/visual_system.dart",
+      "lib/features/game/game_reference.dart",
+      "lib/features/highlights/highlight_charts.dart",
+      "lib/features/live/live_feed_widgets.dart",
+      "lib/features/review/forecast_record_widgets.dart",
+      "lib/features/workspace/analyst_panel.dart",
+      "lib/features/workspace/market_model_panel.dart",
+      "lib/page.dart",
+      "lib/widgets/masthead.dart",
+      "lib/widgets/side_sheet.dart"
+    ],
+    "qlText.headlineMedium": [
+      "lib/dev/visual_system.dart",
+      "lib/features/matchup_signature/matchup_story_preview.dart",
+      "lib/page.dart",
+      "lib/widgets/masthead.dart",
+      "lib/widgets/pigment_game_row.dart",
+      "lib/widgets/quantlay_footer.dart"
+    ],
+    "qlText.headlineLarge": [
+      "lib/dev/visual_system.dart",
+      "lib/features/game/game_reference.dart"
+    ],
+    "qlType.caption": [
+      "lib/features/account/account_page.dart",
+      "lib/features/account/account_preferences_panel.dart",
+      "lib/features/account/account_widgets.dart",
+      "lib/features/account/sign_in_page.dart",
+      "lib/features/chat/desk_cards.dart",
+      "lib/features/chat/elements/voice_button.dart",
+      "lib/features/explorer/inner_games_bar.dart",
+      "lib/features/explorer/recorded_path_field.dart",
+      "lib/features/guild/guild_detail.dart",
+      "lib/features/guild/guild_reading_pages.dart",
+      "lib/features/live/forecast_cadence.dart",
+      "lib/features/markets/mobile_question_panel.dart",
+      "lib/features/reading/game_markets.dart",
+      "lib/features/reading/game_page.dart",
+      "lib/features/reading/game_tabs.dart",
+      "lib/features/reading/research_article.dart",
+      "lib/features/reading/team_evidence_view.dart",
+      "lib/features/week_analysis/week_analysis_view.dart",
+      "lib/features/workspace/analyst_desk.dart",
+      "lib/features/workspace/analyst_panel.dart",
+      "lib/features/workspace/game_support_row.dart",
+      "lib/features/workspace/mechanical_space.dart",
+      "lib/layout/game_fan_layout.dart",
+      "lib/platform/frame_readout.dart",
+      "lib/widgets/section_tabs.dart",
+      "lib/widgets/surface.dart"
+    ],
+    "qlType.body": [
+      "lib/features/account/account_page.dart",
+      "lib/features/account/sign_in_page.dart",
+      "lib/features/guild/guild_reading_pages.dart",
+      "lib/features/homepage/featured_game_header.dart",
+      "lib/features/homepage/featured_weather_stages.dart",
+      "lib/features/landing/hero_card.dart",
+      "lib/features/landing/home_page.dart",
+      "lib/features/loading/loading_surface.dart",
+      "lib/features/markets/mobile_question_panel.dart",
+      "lib/features/model/model_widgets.dart",
+      "lib/features/reading/game_page.dart",
+      "lib/features/reading/game_read_view.dart",
+      "lib/features/reading/game_tabs.dart",
+      "lib/features/reading/reading_sections.dart",
+      "lib/features/reading/research_article.dart",
+      "lib/features/reading/tonight.dart",
+      "lib/features/reading/what_if_sheet.dart",
+      "lib/features/week/week_page.dart",
+      "lib/features/workspace/analyst_panel.dart",
+      "lib/features/workspace/mechanical_space.dart",
+      "lib/layout/compact_layout.dart",
+      "lib/widgets/navigation.dart"
+    ],
+    "qlType.label": [
+      "lib/features/account/account_page.dart",
+      "lib/features/account/account_preferences_panel.dart",
+      "lib/features/account/account_widgets.dart",
+      "lib/features/landing/home_page.dart",
+      "lib/features/model/model_widgets.dart",
+      "lib/features/reading/game_page.dart",
+      "lib/features/reading/reading_marks.dart",
+      "lib/features/reading/research_article.dart",
+      "lib/features/week_analysis/week_analysis_view.dart",
+      "lib/features/workspace/game_support_row.dart",
+      "lib/widgets/section_tabs.dart"
+    ],
+    "qlType.kicker": [
+      "lib/features/account/account_page.dart",
+      "lib/features/account/account_widgets.dart",
+      "lib/features/account/sign_in_page.dart",
+      "lib/features/guild/guild_detail.dart",
+      "lib/features/guild/guild_widgets.dart",
+      "lib/features/homepage/featured_game_header.dart",
+      "lib/features/homepage/featured_weather_stages.dart",
+      "lib/features/model/model_widgets.dart",
+      "lib/features/reading/game_markets.dart",
+      "lib/features/reading/game_tabs.dart",
+      "lib/features/reading/team_evidence_view.dart",
+      "lib/features/venue/game_hero_header.dart",
+      "lib/features/workspace/mechanical_space.dart",
+      "lib/layout/compact_layout.dart",
+      "lib/layout/page_format.dart",
+      "lib/widgets/common.dart",
+      "lib/widgets/evidence_card.dart",
+      "lib/widgets/inset_panel.dart",
+      "lib/widgets/network_mark.dart",
+      "lib/widgets/section_header.dart"
+    ],
+    "qlType.headline": [
+      "lib/features/account/sign_in_page.dart",
+      "lib/features/chat/elements/link_preview.dart",
+      "lib/features/guild/guild_reading_pages.dart",
+      "lib/features/homepage/featured_game_header.dart",
+      "lib/features/reading/research_article.dart",
+      "lib/features/workspace/analyst_panel.dart",
+      "lib/layout/compact_layout.dart"
+    ],
+    "qlType.bodyLarge": [
+      "lib/features/account/sign_in_page.dart",
+      "lib/features/chat/elements/chat_markdown.dart",
+      "lib/features/guild/guild_reading_pages.dart",
+      "lib/features/homepage/featured_game_header.dart",
+      "lib/features/model/model_page.dart",
+      "lib/features/reading/research_article.dart",
+      "lib/widgets/surface.dart"
+    ],
+    "qlText.titleSmall": [
+      "lib/features/chat/elements/chat_markdown.dart",
+      "lib/features/highlights/highlight_charts.dart",
+      "lib/features/review/forecast_record_widgets.dart"
+    ],
+    "qlType.labelMedium": [
+      "lib/features/chat/elements/element_parts.dart"
+    ],
+    "qlType.dataCompact": [
+      "lib/features/chat/elements/sources.dart"
+    ],
+    "qlType.displayMedium": [
+      "lib/features/explorer/explorer_carousel.dart",
+      "lib/features/guild/guild_reading_pages.dart",
+      "lib/features/guild/guild_widgets.dart",
+      "lib/layout/page_format.dart"
+    ],
+    "qlText.headlineSmall": [
+      "lib/features/explorer/finding_threshold_ladder.dart",
+      "lib/features/game/game_reference.dart",
+      "lib/features/live/live_feed_widgets.dart",
+      "lib/widgets/masthead.dart"
+    ],
+    "qlType.metadata": [
+      "lib/features/explorer/finding_threshold_ladder.dart",
+      "lib/features/explorer/recorded_path_field.dart",
+      "lib/features/guild/guild_detail.dart",
+      "lib/features/guild/guild_reading_pages.dart",
+      "lib/features/guild/guild_widgets.dart",
+      "lib/features/live/forecast_cadence.dart",
+      "lib/features/reading/matchup_rings_view.dart",
+      "lib/features/reading/reading_charts.dart",
+      "lib/features/reading/throw_clock_view.dart",
+      "lib/features/workspace/game_support_row.dart",
+      "lib/layout/compact_layout.dart",
+      "lib/widgets/common.dart"
+    ],
+    "qlType.read": [
+      "lib/features/guild/guild_detail.dart"
+    ],
+    "qlType.labelMultiline": [
+      "lib/features/guild/guild_reading_pages.dart"
+    ],
+    "qlType.copyWith": [
+      "lib/features/homepage/featured_game_header.dart"
+    ],
+    "qlType.styles": [
+      "lib/features/homepage/featured_game_header.dart"
+    ],
+    "qlType.dataLarge": [
+      "lib/features/markets/mobile_question_panel.dart",
+      "lib/features/venue/game_hero_header.dart"
+    ],
+    "qlType.populationLabel": [
+      "lib/features/markets/mobile_question_panel.dart",
+      "lib/widgets/population_label.dart"
+    ],
+    "qlType.dataMedium": [
+      "lib/features/markets/mobile_question_panel.dart",
+      "lib/features/reading/research_article.dart"
+    ],
+    "qlType.finding": [
+      "lib/features/matchup_signature/matchup_story_preview.dart",
+      "lib/features/workspace/mechanical_space.dart"
+    ],
+    "qlType.data": [
+      "lib/features/model/model_widgets.dart",
+      "lib/features/workspace/mechanical_space.dart",
+      "lib/widgets/population_label.dart",
+      "lib/widgets/win_chance_track.dart"
+    ],
+    "textTheme.labelLarge": [
+      "lib/features/picks/pick_sides.dart"
+    ],
+    "qlType.dataStrong": [
+      "lib/features/reading/game_markets.dart",
+      "lib/features/reading/reading_marks.dart"
+    ],
+    "qlType.teamAbbreviation": [
+      "lib/features/reading/player_avatar.dart",
+      "lib/widgets/meaningful_shapes.dart"
+    ],
+    "textTheme.titleSmall": [
+      "lib/features/reading/research_report_view.dart"
+    ],
+    "qlText.displayMedium": [
+      "lib/features/reading/tonight.dart"
+    ],
+    "qlType.compactTitle": [
+      "lib/layout/compact_layout.dart"
+    ],
+    "qlType.compactHeadline": [
+      "lib/layout/compact_layout.dart"
+    ],
+    "qlType.compactBody": [
+      "lib/layout/compact_layout.dart"
+    ],
+    "qlType.compactMeta": [
+      "lib/layout/compact_layout.dart"
+    ],
+    "qlType.compactNumber": [
+      "lib/layout/compact_layout.dart"
+    ],
+    "qlType.collapsedTitle": [
+      "lib/layout/compact_layout.dart"
+    ],
+    "qlType.displayLarge": [
+      "lib/layout/page_format.dart"
+    ],
+    "qlType.population": [
+      "lib/widgets/final_score.dart"
+    ]
+  }
+}

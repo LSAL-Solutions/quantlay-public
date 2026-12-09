@@ -1,0 +1,1320 @@
+{
+  "object": "QuantlayReportTemplateFixtureV1",
+  "schemaVersion": 1,
+  "sample": true,
+  "notice": "Every game fact, quote, forecast, timestamp and count is invented for template review. This is not a real matchup forecast, market recommendation, or executed model run.",
+  "game": {
+    "gameId": "SAMPLE_DAL_PHI",
+    "away": "DAL",
+    "home": "PHI",
+    "date": "2026-10-11",
+    "rules": "Synthetic regular-season game; quoted full-game spread and total include overtime; no voids in this fixture."
+  },
+  "evidence": [
+    {
+      "id": "pregame-observed",
+      "kind": "observed",
+      "gameId": "SAMPLE_DAL_PHI",
+      "sourceRef": "synthetic://pregame-observed",
+      "availableAt": "2026-10-11T16:55:00Z",
+      "eventTime": "2026-10-11T16:55:00Z",
+      "sample": true,
+      "score": {
+        "DAL": 0,
+        "PHI": 0
+      },
+      "periodPoints": {
+        "DAL": 0,
+        "PHI": 0
+      },
+      "phiDropbacks": 0,
+      "phiPressuredDropbacks": 0,
+      "phiSacks": 0,
+      "phiTurnovers": 0,
+      "events": [
+        "Dallas pressure is the proposed matchup question; no tracking or film evidence exists in this fixture."
+      ],
+      "phase": "pregame"
+    },
+    {
+      "id": "pregame-spread",
+      "kind": "market",
+      "gameId": "SAMPLE_DAL_PHI",
+      "sourceRef": "synthetic://pregame-spread",
+      "availableAt": "2026-10-11T16:55:00Z",
+      "quotedAt": "2026-10-11T16:55:00Z",
+      "provider": "Sample Book",
+      "sample": true,
+      "event": {
+        "market": "spread",
+        "team": "PHI",
+        "side": "PHI",
+        "line": -3.5,
+        "period": "full_game",
+        "includesOvertime": true,
+        "settlementRule": "win_loss_push_standard",
+        "voidRule": "fixture_no_voids"
+      },
+      "americanOdds": -110,
+      "counterpart": {
+        "team": "DAL",
+        "side": "DAL",
+        "line": 3.5,
+        "americanOdds": -110
+      },
+      "suspended": false
+    },
+    {
+      "id": "pregame-total",
+      "kind": "market",
+      "gameId": "SAMPLE_DAL_PHI",
+      "sourceRef": "synthetic://pregame-total",
+      "availableAt": "2026-10-11T16:55:00Z",
+      "quotedAt": "2026-10-11T16:55:00Z",
+      "provider": "Sample Book",
+      "sample": true,
+      "event": {
+        "market": "total",
+        "team": null,
+        "side": "over",
+        "line": 47.5,
+        "period": "full_game",
+        "includesOvertime": true,
+        "settlementRule": "win_loss_push_standard",
+        "voidRule": "fixture_no_voids"
+      },
+      "americanOdds": -110,
+      "counterpart": {
+        "team": null,
+        "side": "under",
+        "line": 47.5,
+        "americanOdds": -110
+      },
+      "suspended": false
+    },
+    {
+      "id": "pregame-forecast",
+      "kind": "forecast",
+      "gameId": "SAMPLE_DAL_PHI",
+      "sourceRef": "synthetic://pregame-forecast",
+      "availableAt": "2026-10-11T16:55:00Z",
+      "stateRevision": 0,
+      "sample": true,
+      "modelRef": "SYNTHETIC_MODEL_NO_EXECUTION",
+      "snapshotId": "SAMPLE_STATE_pregame",
+      "marketInputsUsed": false,
+      "probabilities": {
+        "PHI_win": 0.58,
+        "DAL_win": 0.41,
+        "tie": 0.01
+      },
+      "originalContracts": {
+        "PHI_minus_3_5": 0.51,
+        "over_47_5": 0.48
+      },
+      "contractForecasts": [
+        {
+          "id": "pregame-forecast-spread",
+          "event": {
+            "market": "spread",
+            "team": "PHI",
+            "side": "PHI",
+            "line": -3.5,
+            "period": "full_game",
+            "includesOvertime": true,
+            "settlementRule": "win_loss_push_standard",
+            "voidRule": "fixture_no_voids"
+          },
+          "pWin": 0.51,
+          "pLose": 0.49,
+          "pPush": 0
+        },
+        {
+          "id": "pregame-forecast-total",
+          "event": {
+            "market": "total",
+            "team": null,
+            "side": "over",
+            "line": 47.5,
+            "period": "full_game",
+            "includesOvertime": true,
+            "settlementRule": "win_loss_push_standard",
+            "voidRule": "fixture_no_voids"
+          },
+          "pWin": 0.48,
+          "pLose": 0.52,
+          "pPush": 0
+        }
+      ],
+      "support": {
+        "kind": "synthetic_summary",
+        "unresolvedMass": 0,
+        "calibrationQualified": false,
+        "note": "Invented for template review; no real simulation or calibration was run."
+      }
+    },
+    {
+      "id": "q1-observed",
+      "kind": "observed",
+      "gameId": "SAMPLE_DAL_PHI",
+      "sourceRef": "synthetic://q1-observed",
+      "availableAt": "2026-10-11T17:40:00Z",
+      "eventTime": "2026-10-11T17:40:00Z",
+      "sample": true,
+      "score": {
+        "DAL": 3,
+        "PHI": 7
+      },
+      "periodPoints": {
+        "DAL": 3,
+        "PHI": 7
+      },
+      "phiDropbacks": 10,
+      "phiPressuredDropbacks": 4,
+      "phiSacks": 1,
+      "phiTurnovers": 0,
+      "events": [
+        "Philadelphia scored a touchdown on a drive containing a 45-yard completion.",
+        "Dallas answered with a field goal."
+      ],
+      "phase": "quarter_break"
+    },
+    {
+      "id": "q1-spread",
+      "kind": "market",
+      "gameId": "SAMPLE_DAL_PHI",
+      "sourceRef": "synthetic://q1-spread",
+      "availableAt": "2026-10-11T17:40:00Z",
+      "quotedAt": "2026-10-11T17:40:00Z",
+      "provider": "Sample Book",
+      "sample": true,
+      "event": {
+        "market": "spread",
+        "team": "PHI",
+        "side": "PHI",
+        "line": -5.5,
+        "period": "full_game",
+        "includesOvertime": true,
+        "settlementRule": "win_loss_push_standard",
+        "voidRule": "fixture_no_voids"
+      },
+      "americanOdds": -110,
+      "counterpart": {
+        "team": "DAL",
+        "side": "DAL",
+        "line": 5.5,
+        "americanOdds": -110
+      },
+      "suspended": false
+    },
+    {
+      "id": "q1-total",
+      "kind": "market",
+      "gameId": "SAMPLE_DAL_PHI",
+      "sourceRef": "synthetic://q1-total",
+      "availableAt": "2026-10-11T17:40:00Z",
+      "quotedAt": "2026-10-11T17:40:00Z",
+      "provider": "Sample Book",
+      "sample": true,
+      "event": {
+        "market": "total",
+        "team": null,
+        "side": "over",
+        "line": 48.5,
+        "period": "full_game",
+        "includesOvertime": true,
+        "settlementRule": "win_loss_push_standard",
+        "voidRule": "fixture_no_voids"
+      },
+      "americanOdds": -110,
+      "counterpart": {
+        "team": null,
+        "side": "under",
+        "line": 48.5,
+        "americanOdds": -110
+      },
+      "suspended": false
+    },
+    {
+      "id": "q1-forecast",
+      "kind": "forecast",
+      "gameId": "SAMPLE_DAL_PHI",
+      "sourceRef": "synthetic://q1-forecast",
+      "availableAt": "2026-10-11T17:40:00Z",
+      "stateRevision": 1,
+      "sample": true,
+      "modelRef": "SYNTHETIC_MODEL_NO_EXECUTION",
+      "snapshotId": "SAMPLE_STATE_q1",
+      "marketInputsUsed": false,
+      "probabilities": {
+        "PHI_win": 0.65,
+        "DAL_win": 0.34,
+        "tie": 0.01
+      },
+      "originalContracts": {
+        "PHI_minus_3_5": 0.56,
+        "over_47_5": 0.49
+      },
+      "contractForecasts": [
+        {
+          "id": "q1-forecast-spread",
+          "event": {
+            "market": "spread",
+            "team": "PHI",
+            "side": "PHI",
+            "line": -5.5,
+            "period": "full_game",
+            "includesOvertime": true,
+            "settlementRule": "win_loss_push_standard",
+            "voidRule": "fixture_no_voids"
+          },
+          "pWin": 0.5,
+          "pLose": 0.5,
+          "pPush": 0
+        },
+        {
+          "id": "q1-forecast-total",
+          "event": {
+            "market": "total",
+            "team": null,
+            "side": "over",
+            "line": 48.5,
+            "period": "full_game",
+            "includesOvertime": true,
+            "settlementRule": "win_loss_push_standard",
+            "voidRule": "fixture_no_voids"
+          },
+          "pWin": 0.46,
+          "pLose": 0.54,
+          "pPush": 0
+        }
+      ],
+      "support": {
+        "kind": "synthetic_summary",
+        "unresolvedMass": 0,
+        "calibrationQualified": false,
+        "note": "Invented for template review; no real simulation or calibration was run."
+      }
+    },
+    {
+      "id": "half-observed",
+      "kind": "observed",
+      "gameId": "SAMPLE_DAL_PHI",
+      "sourceRef": "synthetic://half-observed",
+      "availableAt": "2026-10-11T18:25:00Z",
+      "eventTime": "2026-10-11T18:25:00Z",
+      "sample": true,
+      "score": {
+        "DAL": 13,
+        "PHI": 10
+      },
+      "periodPoints": {
+        "DAL": 10,
+        "PHI": 3
+      },
+      "phiDropbacks": 19,
+      "phiPressuredDropbacks": 8,
+      "phiSacks": 3,
+      "phiTurnovers": 1,
+      "events": [
+        "Philadelphia lost a fumble at its own 35-yard line.",
+        "Dallas converted the resulting possession into a field goal."
+      ],
+      "phase": "quarter_break"
+    },
+    {
+      "id": "half-spread",
+      "kind": "market",
+      "gameId": "SAMPLE_DAL_PHI",
+      "sourceRef": "synthetic://half-spread",
+      "availableAt": "2026-10-11T18:25:00Z",
+      "quotedAt": "2026-10-11T18:25:00Z",
+      "provider": "Sample Book",
+      "sample": true,
+      "event": {
+        "market": "spread",
+        "team": "DAL",
+        "side": "DAL",
+        "line": -1.5,
+        "period": "full_game",
+        "includesOvertime": true,
+        "settlementRule": "win_loss_push_standard",
+        "voidRule": "fixture_no_voids"
+      },
+      "americanOdds": -110,
+      "counterpart": {
+        "team": "PHI",
+        "side": "PHI",
+        "line": 1.5,
+        "americanOdds": -110
+      },
+      "suspended": false
+    },
+    {
+      "id": "half-total",
+      "kind": "market",
+      "gameId": "SAMPLE_DAL_PHI",
+      "sourceRef": "synthetic://half-total",
+      "availableAt": "2026-10-11T18:25:00Z",
+      "quotedAt": "2026-10-11T18:25:00Z",
+      "provider": "Sample Book",
+      "sample": true,
+      "event": {
+        "market": "total",
+        "team": null,
+        "side": "over",
+        "line": 46.5,
+        "period": "full_game",
+        "includesOvertime": true,
+        "settlementRule": "win_loss_push_standard",
+        "voidRule": "fixture_no_voids"
+      },
+      "americanOdds": -110,
+      "counterpart": {
+        "team": null,
+        "side": "under",
+        "line": 46.5,
+        "americanOdds": -110
+      },
+      "suspended": false
+    },
+    {
+      "id": "half-forecast",
+      "kind": "forecast",
+      "gameId": "SAMPLE_DAL_PHI",
+      "sourceRef": "synthetic://half-forecast",
+      "availableAt": "2026-10-11T18:25:00Z",
+      "stateRevision": 2,
+      "sample": true,
+      "modelRef": "SYNTHETIC_MODEL_NO_EXECUTION",
+      "snapshotId": "SAMPLE_STATE_half",
+      "marketInputsUsed": false,
+      "probabilities": {
+        "PHI_win": 0.46,
+        "DAL_win": 0.53,
+        "tie": 0.01
+      },
+      "originalContracts": {
+        "PHI_minus_3_5": 0.33,
+        "over_47_5": 0.52
+      },
+      "contractForecasts": [
+        {
+          "id": "half-forecast-spread",
+          "event": {
+            "market": "spread",
+            "team": "DAL",
+            "side": "DAL",
+            "line": -1.5,
+            "period": "full_game",
+            "includesOvertime": true,
+            "settlementRule": "win_loss_push_standard",
+            "voidRule": "fixture_no_voids"
+          },
+          "pWin": 0.5,
+          "pLose": 0.5,
+          "pPush": 0
+        },
+        {
+          "id": "half-forecast-total",
+          "event": {
+            "market": "total",
+            "team": null,
+            "side": "over",
+            "line": 46.5,
+            "period": "full_game",
+            "includesOvertime": true,
+            "settlementRule": "win_loss_push_standard",
+            "voidRule": "fixture_no_voids"
+          },
+          "pWin": 0.49,
+          "pLose": 0.51,
+          "pPush": 0
+        }
+      ],
+      "support": {
+        "kind": "synthetic_summary",
+        "unresolvedMass": 0,
+        "calibrationQualified": false,
+        "note": "Invented for template review; no real simulation or calibration was run."
+      }
+    },
+    {
+      "id": "q3-observed",
+      "kind": "observed",
+      "gameId": "SAMPLE_DAL_PHI",
+      "sourceRef": "synthetic://q3-observed",
+      "availableAt": "2026-10-11T19:05:00Z",
+      "eventTime": "2026-10-11T19:05:00Z",
+      "sample": true,
+      "score": {
+        "DAL": 16,
+        "PHI": 20
+      },
+      "periodPoints": {
+        "DAL": 3,
+        "PHI": 10
+      },
+      "phiDropbacks": 29,
+      "phiPressuredDropbacks": 10,
+      "phiSacks": 3,
+      "phiTurnovers": 1,
+      "events": [
+        "Philadelphia produced two scoring drives: one touchdown and one field goal.",
+        "The fixture contains no protection-call or coverage charting."
+      ],
+      "phase": "quarter_break"
+    },
+    {
+      "id": "q3-spread",
+      "kind": "market",
+      "gameId": "SAMPLE_DAL_PHI",
+      "sourceRef": "synthetic://q3-spread",
+      "availableAt": "2026-10-11T19:05:00Z",
+      "quotedAt": "2026-10-11T19:05:00Z",
+      "provider": "Sample Book",
+      "sample": true,
+      "event": {
+        "market": "spread",
+        "team": "PHI",
+        "side": "PHI",
+        "line": -4.5,
+        "period": "full_game",
+        "includesOvertime": true,
+        "settlementRule": "win_loss_push_standard",
+        "voidRule": "fixture_no_voids"
+      },
+      "americanOdds": -110,
+      "counterpart": {
+        "team": "DAL",
+        "side": "DAL",
+        "line": 4.5,
+        "americanOdds": -110
+      },
+      "suspended": false
+    },
+    {
+      "id": "q3-total",
+      "kind": "market",
+      "gameId": "SAMPLE_DAL_PHI",
+      "sourceRef": "synthetic://q3-total",
+      "availableAt": "2026-10-11T19:05:00Z",
+      "quotedAt": "2026-10-11T19:05:00Z",
+      "provider": "Sample Book",
+      "sample": true,
+      "event": {
+        "market": "total",
+        "team": null,
+        "side": "over",
+        "line": 49.5,
+        "period": "full_game",
+        "includesOvertime": true,
+        "settlementRule": "win_loss_push_standard",
+        "voidRule": "fixture_no_voids"
+      },
+      "americanOdds": -110,
+      "counterpart": {
+        "team": null,
+        "side": "under",
+        "line": 49.5,
+        "americanOdds": -110
+      },
+      "suspended": false
+    },
+    {
+      "id": "q3-forecast",
+      "kind": "forecast",
+      "gameId": "SAMPLE_DAL_PHI",
+      "sourceRef": "synthetic://q3-forecast",
+      "availableAt": "2026-10-11T19:05:00Z",
+      "stateRevision": 3,
+      "sample": true,
+      "modelRef": "SYNTHETIC_MODEL_NO_EXECUTION",
+      "snapshotId": "SAMPLE_STATE_q3",
+      "marketInputsUsed": false,
+      "probabilities": {
+        "PHI_win": 0.66,
+        "DAL_win": 0.33,
+        "tie": 0.01
+      },
+      "originalContracts": {
+        "PHI_minus_3_5": 0.57,
+        "over_47_5": 0.58
+      },
+      "contractForecasts": [
+        {
+          "id": "q3-forecast-spread",
+          "event": {
+            "market": "spread",
+            "team": "PHI",
+            "side": "PHI",
+            "line": -4.5,
+            "period": "full_game",
+            "includesOvertime": true,
+            "settlementRule": "win_loss_push_standard",
+            "voidRule": "fixture_no_voids"
+          },
+          "pWin": 0.53,
+          "pLose": 0.47,
+          "pPush": 0
+        },
+        {
+          "id": "q3-forecast-total",
+          "event": {
+            "market": "total",
+            "team": null,
+            "side": "over",
+            "line": 49.5,
+            "period": "full_game",
+            "includesOvertime": true,
+            "settlementRule": "win_loss_push_standard",
+            "voidRule": "fixture_no_voids"
+          },
+          "pWin": 0.47,
+          "pLose": 0.53,
+          "pPush": 0
+        }
+      ],
+      "support": {
+        "kind": "synthetic_summary",
+        "unresolvedMass": 0,
+        "calibrationQualified": false,
+        "note": "Invented for template review; no real simulation or calibration was run."
+      }
+    },
+    {
+      "id": "q4-observed",
+      "kind": "observed",
+      "gameId": "SAMPLE_DAL_PHI",
+      "sourceRef": "synthetic://q4-observed",
+      "availableAt": "2026-10-11T19:45:00Z",
+      "eventTime": "2026-10-11T19:45:00Z",
+      "sample": true,
+      "score": {
+        "DAL": 23,
+        "PHI": 23
+      },
+      "periodPoints": {
+        "DAL": 7,
+        "PHI": 3
+      },
+      "phiDropbacks": 40,
+      "phiPressuredDropbacks": 14,
+      "phiSacks": 4,
+      "phiTurnovers": 1,
+      "events": [
+        "Dallas scored a touchdown in the fourth quarter.",
+        "Philadelphia scored a field goal in the fourth quarter.",
+        "Regulation ended tied; no overtime state or model result is admitted yet."
+      ],
+      "phase": "end_regulation"
+    },
+    {
+      "id": "final-observed",
+      "kind": "observed",
+      "gameId": "SAMPLE_DAL_PHI",
+      "sourceRef": "synthetic://final-observed",
+      "availableAt": "2026-10-11T20:00:00Z",
+      "eventTime": "2026-10-11T20:00:00Z",
+      "sample": true,
+      "score": {
+        "DAL": 23,
+        "PHI": 26
+      },
+      "periodPoints": {
+        "DAL": 0,
+        "PHI": 3
+      },
+      "phiDropbacks": 43,
+      "phiPressuredDropbacks": 15,
+      "phiSacks": 4,
+      "phiTurnovers": 1,
+      "events": [
+        "Philadelphia won on a field goal in overtime."
+      ],
+      "phase": "final"
+    }
+  ],
+  "reports": [
+    {
+      "id": "SAMPLE_REPORT_pregame",
+      "revision": 1,
+      "gameId": "SAMPLE_DAL_PHI",
+      "checkpoint": "pregame",
+      "stateRevision": 0,
+      "eventCutoff": "2026-10-11T16:55:00Z",
+      "knowledgeCutoff": "2026-10-11T16:55:00Z",
+      "generatedAt": "2026-10-11T16:55:00Z",
+      "baseReportId": "SAMPLE_REPORT_pregame",
+      "previousReportId": null,
+      "sample": true,
+      "headline": "Philadelphia has the edge; Dallas has a way in",
+      "status": "sample",
+      "evidenceIds": [
+        "pregame-observed",
+        "pregame-spread",
+        "pregame-total",
+        "pregame-forecast"
+      ],
+      "claims": [
+        {
+          "id": "pregame-score",
+          "text": "Dallas 0, Philadelphia 0.",
+          "evidenceIds": [
+            "pregame-observed"
+          ]
+        },
+        {
+          "id": "pregame-win",
+          "text": "Philadelphia win probability is 58%.",
+          "evidenceIds": [
+            "pregame-forecast"
+          ]
+        },
+        {
+          "id": "pregame-market",
+          "text": "Sample spread is PHI -3.5 at -110; sample total is 47.5 at -110 each side.",
+          "evidenceIds": [
+            "pregame-spread",
+            "pregame-total"
+          ]
+        }
+      ],
+      "marketComparisons": [
+        {
+          "quoteId": "pregame-spread",
+          "forecastId": "pregame-forecast",
+          "forecastEventId": "pregame-forecast-spread",
+          "event": {
+            "market": "spread",
+            "team": "PHI",
+            "side": "PHI",
+            "line": -3.5,
+            "period": "full_game",
+            "includesOvertime": true,
+            "settlementRule": "win_loss_push_standard",
+            "voidRule": "fixture_no_voids"
+          },
+          "pWin": 0.51,
+          "pLose": 0.49,
+          "pPush": 0,
+          "decimalOdds": 1.9090909090909092,
+          "breakEven": 0.5238095238095238,
+          "proportionalNoVig": 0.5,
+          "probabilityGapNoVig": 0.010000000000000009,
+          "expectedNetReturnPerUnit": -0.02636363636363631,
+          "modelUncertaintyBand": null,
+          "verdict": "sample_only_no_recommendation"
+        },
+        {
+          "quoteId": "pregame-total",
+          "forecastId": "pregame-forecast",
+          "forecastEventId": "pregame-forecast-total",
+          "event": {
+            "market": "total",
+            "team": null,
+            "side": "over",
+            "line": 47.5,
+            "period": "full_game",
+            "includesOvertime": true,
+            "settlementRule": "win_loss_push_standard",
+            "voidRule": "fixture_no_voids"
+          },
+          "pWin": 0.48,
+          "pLose": 0.52,
+          "pPush": 0,
+          "decimalOdds": 1.9090909090909092,
+          "breakEven": 0.5238095238095238,
+          "proportionalNoVig": 0.5,
+          "probabilityGapNoVig": -0.020000000000000018,
+          "expectedNetReturnPerUnit": -0.08363636363636362,
+          "modelUncertaintyBand": null,
+          "verdict": "sample_only_no_recommendation"
+        }
+      ],
+      "marketStatus": "sample_open",
+      "forecastStatus": "synthetic"
+    },
+    {
+      "id": "SAMPLE_REPORT_q1",
+      "revision": 1,
+      "gameId": "SAMPLE_DAL_PHI",
+      "checkpoint": "q1",
+      "stateRevision": 1,
+      "eventCutoff": "2026-10-11T17:40:00Z",
+      "knowledgeCutoff": "2026-10-11T17:40:00Z",
+      "generatedAt": "2026-10-11T17:40:00Z",
+      "baseReportId": "SAMPLE_REPORT_pregame",
+      "previousReportId": "SAMPLE_REPORT_pregame",
+      "sample": true,
+      "headline": "The Eagles lead, but Dallas is reaching the quarterback",
+      "status": "sample",
+      "evidenceIds": [
+        "q1-observed",
+        "q1-spread",
+        "q1-total",
+        "q1-forecast",
+        "pregame-forecast"
+      ],
+      "claims": [
+        {
+          "id": "q1-score",
+          "text": "Dallas 3, Philadelphia 7.",
+          "evidenceIds": [
+            "q1-observed"
+          ]
+        },
+        {
+          "id": "q1-pressure",
+          "text": "Philadelphia has 4 pressured dropbacks out of 10 cumulatively, with 1 sacks.",
+          "evidenceIds": [
+            "q1-observed"
+          ]
+        },
+        {
+          "id": "q1-events",
+          "text": "Philadelphia scored a touchdown on a drive containing a 45-yard completion. Dallas answered with a field goal.",
+          "evidenceIds": [
+            "q1-observed"
+          ]
+        },
+        {
+          "id": "q1-win",
+          "text": "Philadelphia win probability is 65%.",
+          "evidenceIds": [
+            "q1-forecast"
+          ]
+        },
+        {
+          "id": "q1-market",
+          "text": "Sample spread is PHI -5.5 at -110; sample total is 48.5 at -110 each side.",
+          "evidenceIds": [
+            "q1-spread",
+            "q1-total"
+          ]
+        },
+        {
+          "id": "q1-change",
+          "text": "Philadelphia win probability changed from 58% before kickoff to 65%.",
+          "evidenceIds": [
+            "pregame-forecast",
+            "q1-forecast"
+          ]
+        }
+      ],
+      "marketComparisons": [
+        {
+          "quoteId": "q1-spread",
+          "forecastId": "q1-forecast",
+          "forecastEventId": "q1-forecast-spread",
+          "event": {
+            "market": "spread",
+            "team": "PHI",
+            "side": "PHI",
+            "line": -5.5,
+            "period": "full_game",
+            "includesOvertime": true,
+            "settlementRule": "win_loss_push_standard",
+            "voidRule": "fixture_no_voids"
+          },
+          "pWin": 0.5,
+          "pLose": 0.5,
+          "pPush": 0,
+          "decimalOdds": 1.9090909090909092,
+          "breakEven": 0.5238095238095238,
+          "proportionalNoVig": 0.5,
+          "probabilityGapNoVig": 0.0,
+          "expectedNetReturnPerUnit": -0.045454545454545414,
+          "modelUncertaintyBand": null,
+          "verdict": "sample_only_no_recommendation"
+        },
+        {
+          "quoteId": "q1-total",
+          "forecastId": "q1-forecast",
+          "forecastEventId": "q1-forecast-total",
+          "event": {
+            "market": "total",
+            "team": null,
+            "side": "over",
+            "line": 48.5,
+            "period": "full_game",
+            "includesOvertime": true,
+            "settlementRule": "win_loss_push_standard",
+            "voidRule": "fixture_no_voids"
+          },
+          "pWin": 0.46,
+          "pLose": 0.54,
+          "pPush": 0,
+          "decimalOdds": 1.9090909090909092,
+          "breakEven": 0.5238095238095238,
+          "proportionalNoVig": 0.5,
+          "probabilityGapNoVig": -0.03999999999999998,
+          "expectedNetReturnPerUnit": -0.12181818181818183,
+          "modelUncertaintyBand": null,
+          "verdict": "sample_only_no_recommendation"
+        }
+      ],
+      "marketStatus": "sample_open",
+      "forecastStatus": "synthetic"
+    },
+    {
+      "id": "SAMPLE_REPORT_half",
+      "revision": 1,
+      "gameId": "SAMPLE_DAL_PHI",
+      "checkpoint": "half",
+      "stateRevision": 2,
+      "eventCutoff": "2026-10-11T18:25:00Z",
+      "knowledgeCutoff": "2026-10-11T18:25:00Z",
+      "generatedAt": "2026-10-11T18:25:00Z",
+      "baseReportId": "SAMPLE_REPORT_pregame",
+      "previousReportId": "SAMPLE_REPORT_q1",
+      "sample": true,
+      "headline": "Dallas has changed the game Philadelphia wanted to play",
+      "status": "sample",
+      "evidenceIds": [
+        "half-observed",
+        "half-spread",
+        "half-total",
+        "half-forecast",
+        "pregame-forecast"
+      ],
+      "claims": [
+        {
+          "id": "half-score",
+          "text": "Dallas 13, Philadelphia 10.",
+          "evidenceIds": [
+            "half-observed"
+          ]
+        },
+        {
+          "id": "half-pressure",
+          "text": "Philadelphia has 8 pressured dropbacks out of 19 cumulatively, with 3 sacks.",
+          "evidenceIds": [
+            "half-observed"
+          ]
+        },
+        {
+          "id": "half-events",
+          "text": "Philadelphia lost a fumble at its own 35-yard line. Dallas converted the resulting possession into a field goal.",
+          "evidenceIds": [
+            "half-observed"
+          ]
+        },
+        {
+          "id": "half-win",
+          "text": "Philadelphia win probability is 46%.",
+          "evidenceIds": [
+            "half-forecast"
+          ]
+        },
+        {
+          "id": "half-market",
+          "text": "Sample spread is DAL -1.5 at -110; sample total is 46.5 at -110 each side.",
+          "evidenceIds": [
+            "half-spread",
+            "half-total"
+          ]
+        },
+        {
+          "id": "half-change",
+          "text": "Philadelphia win probability changed from 58% before kickoff to 46%.",
+          "evidenceIds": [
+            "pregame-forecast",
+            "half-forecast"
+          ]
+        }
+      ],
+      "marketComparisons": [
+        {
+          "quoteId": "half-spread",
+          "forecastId": "half-forecast",
+          "forecastEventId": "half-forecast-spread",
+          "event": {
+            "market": "spread",
+            "team": "DAL",
+            "side": "DAL",
+            "line": -1.5,
+            "period": "full_game",
+            "includesOvertime": true,
+            "settlementRule": "win_loss_push_standard",
+            "voidRule": "fixture_no_voids"
+          },
+          "pWin": 0.5,
+          "pLose": 0.5,
+          "pPush": 0,
+          "decimalOdds": 1.9090909090909092,
+          "breakEven": 0.5238095238095238,
+          "proportionalNoVig": 0.5,
+          "probabilityGapNoVig": 0.0,
+          "expectedNetReturnPerUnit": -0.045454545454545414,
+          "modelUncertaintyBand": null,
+          "verdict": "sample_only_no_recommendation"
+        },
+        {
+          "quoteId": "half-total",
+          "forecastId": "half-forecast",
+          "forecastEventId": "half-forecast-total",
+          "event": {
+            "market": "total",
+            "team": null,
+            "side": "over",
+            "line": 46.5,
+            "period": "full_game",
+            "includesOvertime": true,
+            "settlementRule": "win_loss_push_standard",
+            "voidRule": "fixture_no_voids"
+          },
+          "pWin": 0.49,
+          "pLose": 0.51,
+          "pPush": 0,
+          "decimalOdds": 1.9090909090909092,
+          "breakEven": 0.5238095238095238,
+          "proportionalNoVig": 0.5,
+          "probabilityGapNoVig": -0.010000000000000009,
+          "expectedNetReturnPerUnit": -0.06454545454545452,
+          "modelUncertaintyBand": null,
+          "verdict": "sample_only_no_recommendation"
+        }
+      ],
+      "marketStatus": "sample_open",
+      "forecastStatus": "synthetic"
+    },
+    {
+      "id": "SAMPLE_REPORT_q3",
+      "revision": 1,
+      "gameId": "SAMPLE_DAL_PHI",
+      "checkpoint": "q3",
+      "stateRevision": 3,
+      "eventCutoff": "2026-10-11T19:05:00Z",
+      "knowledgeCutoff": "2026-10-11T19:05:00Z",
+      "generatedAt": "2026-10-11T19:05:00Z",
+      "baseReportId": "SAMPLE_REPORT_pregame",
+      "previousReportId": "SAMPLE_REPORT_half",
+      "sample": true,
+      "headline": "Philadelphia steadies the offense and retakes the lead",
+      "status": "sample",
+      "evidenceIds": [
+        "q3-observed",
+        "q3-spread",
+        "q3-total",
+        "q3-forecast",
+        "pregame-forecast",
+        "half-observed"
+      ],
+      "claims": [
+        {
+          "id": "q3-score",
+          "text": "Dallas 16, Philadelphia 20.",
+          "evidenceIds": [
+            "q3-observed"
+          ]
+        },
+        {
+          "id": "q3-pressure",
+          "text": "Philadelphia has 10 pressured dropbacks out of 29 cumulatively, with 3 sacks.",
+          "evidenceIds": [
+            "q3-observed"
+          ]
+        },
+        {
+          "id": "q3-events",
+          "text": "Philadelphia produced two scoring drives: one touchdown and one field goal. The fixture contains no protection-call or coverage charting.",
+          "evidenceIds": [
+            "q3-observed"
+          ]
+        },
+        {
+          "id": "q3-win",
+          "text": "Philadelphia win probability is 66%.",
+          "evidenceIds": [
+            "q3-forecast"
+          ]
+        },
+        {
+          "id": "q3-market",
+          "text": "Sample spread is PHI -4.5 at -110; sample total is 49.5 at -110 each side.",
+          "evidenceIds": [
+            "q3-spread",
+            "q3-total"
+          ]
+        },
+        {
+          "id": "q3-change",
+          "text": "Philadelphia win probability changed from 58% before kickoff to 66%.",
+          "evidenceIds": [
+            "pregame-forecast",
+            "q3-forecast"
+          ]
+        },
+        {
+          "id": "q3-quarter-pressure",
+          "text": "Philadelphia had 2 pressured dropbacks out of 10 in Q3, compared with 8 of 19 in the first half.",
+          "evidenceIds": [
+            "half-observed",
+            "q3-observed"
+          ]
+        }
+      ],
+      "marketComparisons": [
+        {
+          "quoteId": "q3-spread",
+          "forecastId": "q3-forecast",
+          "forecastEventId": "q3-forecast-spread",
+          "event": {
+            "market": "spread",
+            "team": "PHI",
+            "side": "PHI",
+            "line": -4.5,
+            "period": "full_game",
+            "includesOvertime": true,
+            "settlementRule": "win_loss_push_standard",
+            "voidRule": "fixture_no_voids"
+          },
+          "pWin": 0.53,
+          "pLose": 0.47,
+          "pPush": 0,
+          "decimalOdds": 1.9090909090909092,
+          "breakEven": 0.5238095238095238,
+          "proportionalNoVig": 0.5,
+          "probabilityGapNoVig": 0.030000000000000027,
+          "expectedNetReturnPerUnit": 0.011818181818181894,
+          "modelUncertaintyBand": [
+            0.48,
+            0.58
+          ],
+          "verdict": "sample_only_no_recommendation"
+        },
+        {
+          "quoteId": "q3-total",
+          "forecastId": "q3-forecast",
+          "forecastEventId": "q3-forecast-total",
+          "event": {
+            "market": "total",
+            "team": null,
+            "side": "over",
+            "line": 49.5,
+            "period": "full_game",
+            "includesOvertime": true,
+            "settlementRule": "win_loss_push_standard",
+            "voidRule": "fixture_no_voids"
+          },
+          "pWin": 0.47,
+          "pLose": 0.53,
+          "pPush": 0,
+          "decimalOdds": 1.9090909090909092,
+          "breakEven": 0.5238095238095238,
+          "proportionalNoVig": 0.5,
+          "probabilityGapNoVig": -0.030000000000000027,
+          "expectedNetReturnPerUnit": -0.10272727272727272,
+          "modelUncertaintyBand": null,
+          "verdict": "sample_only_no_recommendation"
+        }
+      ],
+      "marketStatus": "sample_open",
+      "forecastStatus": "synthetic"
+    },
+    {
+      "id": "SAMPLE_REPORT_q4",
+      "revision": 1,
+      "gameId": "SAMPLE_DAL_PHI",
+      "checkpoint": "q4",
+      "stateRevision": 4,
+      "eventCutoff": "2026-10-11T19:45:00Z",
+      "knowledgeCutoff": "2026-10-11T19:45:00Z",
+      "generatedAt": "2026-10-11T19:45:00Z",
+      "baseReportId": "SAMPLE_REPORT_pregame",
+      "previousReportId": "SAMPLE_REPORT_q3",
+      "sample": true,
+      "headline": "Four quarters have settled nothing",
+      "status": "data_only",
+      "evidenceIds": [
+        "q4-observed"
+      ],
+      "claims": [
+        {
+          "id": "q4-score",
+          "text": "Dallas 23, Philadelphia 23.",
+          "evidenceIds": [
+            "q4-observed"
+          ]
+        },
+        {
+          "id": "q4-pressure",
+          "text": "Philadelphia has 14 pressured dropbacks out of 40 cumulatively, with 4 sacks.",
+          "evidenceIds": [
+            "q4-observed"
+          ]
+        },
+        {
+          "id": "q4-events",
+          "text": "Dallas scored a touchdown in the fourth quarter. Philadelphia scored a field goal in the fourth quarter. Regulation ended tied; no overtime state or model result is admitted yet.",
+          "evidenceIds": [
+            "q4-observed"
+          ]
+        }
+      ],
+      "marketComparisons": [],
+      "marketStatus": "suspended",
+      "forecastStatus": "unavailable_overtime_not_admitted",
+      "limitations": [
+        "No admitted overtime forecast.",
+        "Market suspended."
+      ]
+    },
+    {
+      "id": "SAMPLE_REPORT_final",
+      "revision": 1,
+      "gameId": "SAMPLE_DAL_PHI",
+      "checkpoint": "final",
+      "stateRevision": 5,
+      "eventCutoff": "2026-10-11T20:00:00Z",
+      "knowledgeCutoff": "2026-10-11T20:00:00Z",
+      "generatedAt": "2026-10-11T20:00:00Z",
+      "baseReportId": "SAMPLE_REPORT_pregame",
+      "previousReportId": "SAMPLE_REPORT_q4",
+      "sample": true,
+      "headline": "Philadelphia wins the game; Dallas covers the opening spread",
+      "status": "settled",
+      "evidenceIds": [
+        "final-observed",
+        "pregame-spread",
+        "pregame-total",
+        "pregame-forecast",
+        "half-observed",
+        "q3-observed",
+        "q4-observed"
+      ],
+      "claims": [
+        {
+          "id": "final-score",
+          "text": "Dallas 23, Philadelphia 26.",
+          "evidenceIds": [
+            "final-observed"
+          ]
+        },
+        {
+          "id": "final-pressure",
+          "text": "Philadelphia has 15 pressured dropbacks out of 43 cumulatively, with 4 sacks.",
+          "evidenceIds": [
+            "final-observed"
+          ]
+        },
+        {
+          "id": "final-events",
+          "text": "Philadelphia won on a field goal in overtime.",
+          "evidenceIds": [
+            "final-observed"
+          ]
+        },
+        {
+          "id": "final-game-arc",
+          "text": "Dallas led at halftime; Philadelphia retook the lead in Q3; Dallas tied the game in Q4; Philadelphia won in overtime.",
+          "evidenceIds": [
+            "half-observed",
+            "q3-observed",
+            "q4-observed",
+            "final-observed"
+          ]
+        },
+        {
+          "id": "final-settlement",
+          "text": "Philadelphia won by 3; Dallas +3.5 and over 47.5 won under the synthetic full-game rules.",
+          "evidenceIds": [
+            "final-observed",
+            "pregame-spread",
+            "pregame-total"
+          ]
+        }
+      ],
+      "marketComparisons": [],
+      "marketStatus": "closed",
+      "forecastStatus": "settled_not_forecast",
+      "settlement": {
+        "homeMargin": 3,
+        "totalPoints": 49,
+        "PHI_minus_3_5": "loss",
+        "DAL_plus_3_5": "win",
+        "over_47_5": "win",
+        "includesOvertime": true
+      }
+    }
+  ],
+  "scenario": {
+    "id": "SAMPLE_SCENARIO_HALFTIME",
+    "sample": true,
+    "gameId": "SAMPLE_DAL_PHI",
+    "question": "If Dallas leads at halftime, what happens to Philadelphia winning and over 47.5?",
+    "checkpoint": "pregame",
+    "knowledgeCutoff": "2026-10-11T16:55:00Z",
+    "operation": "conditional_scenario",
+    "condition": {
+      "event": "DAL_score_at_half > PHI_score_at_half",
+      "hypothetical": true
+    },
+    "outcomes": [
+      "PHI_win",
+      "over_47_5"
+    ],
+    "population": {
+      "id": "SYNTHETIC_JOINT_COUNTS",
+      "eligible": 10000,
+      "condition": 1600,
+      "PHI_win": 5800,
+      "over_47_5": 4800,
+      "joint": 3100,
+      "condition_and_PHI_win": 592,
+      "condition_and_over_47_5": 880,
+      "condition_and_joint": 352,
+      "unresolved": 0,
+      "note": "Synthetic aggregate counts; 10000 is a fixture denominator, not a production run target."
+    },
+    "result": {
+      "basePHIWin": 0.58,
+      "conditionalPHIWin": 0.37,
+      "baseOver47_5": 0.48,
+      "conditionalOver47_5": 0.55,
+      "baseJoint": 0.31,
+      "conditionalJoint": 0.22,
+      "conditionShare": 0.16
+    },
+    "uncertainty": null,
+    "calibrationQualified": false,
+    "supportVerdict": "synthetic_only_no_production_claim"
+  },
+  "intents": [
+    {
+      "text": "Give me the pregame report",
+      "intent": "game_preview",
+      "gameId": "SAMPLE_DAL_PHI",
+      "checkpoint": "pregame",
+      "mode": "Editorial"
+    },
+    {
+      "text": "What changed at halftime?",
+      "intent": "checkpoint_update",
+      "gameId": "SAMPLE_DAL_PHI",
+      "checkpoint": "half",
+      "compareTo": [
+        "q1",
+        "pregame"
+      ],
+      "mode": "Matchup"
+    },
+    {
+      "text": "If Dallas leads at halftime, what happens to Philadelphia winning and over 47.5?",
+      "intent": "conditional_scenario",
+      "gameId": "SAMPLE_DAL_PHI",
+      "checkpoint": "pregame",
+      "scenarioId": "SAMPLE_SCENARIO_HALFTIME",
+      "mode": "Market"
+    },
+    {
+      "text": "What if the starting tackle is out?",
+      "intent": "input_intervention",
+      "gameId": "SAMPLE_DAL_PHI",
+      "checkpoint": "pregame",
+      "status": "needs_roster_resolution_and_registered_operator",
+      "assumptionProvenance": "READER_ATTESTED"
+    }
+  ]
+}

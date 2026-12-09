@@ -1,0 +1,69 @@
+{
+  "date": "2026-09-19T02:29:20.808Z",
+  "mounted": {
+    "created": 7,
+    "disposed": 6,
+    "views": [
+      {
+        "id": 7,
+        "gameId": "2026_01_DEN_KC",
+        "snapshotKey": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+        "paths": 512,
+        "segments": 2560,
+        "metric": "total",
+        "selected": 0,
+        "pinned": null,
+        "matching": 150,
+        "domain": [
+          -15,
+          221
+        ],
+        "frames": 1,
+        "visible": true,
+        "active": true,
+        "failed": false,
+        "rendered": {
+          "metric": "total",
+          "matching": 150,
+          "selected": 0,
+          "pinned": null
+        },
+        "geometries": 5
+      }
+    ]
+  },
+  "idle": {
+    "created": 7,
+    "disposed": 6,
+    "views": [
+      {
+        "id": 7,
+        "gameId": "2026_01_DEN_KC",
+        "snapshotKey": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+        "paths": 512,
+        "segments": 2560,
+        "metric": "total",
+        "selected": 0,
+        "pinned": null,
+        "matching": 150,
+        "domain": [
+          -15,
+          221
+        ],
+        "frames": 1,
+        "visible": true,
+        "active": true,
+        "failed": false,
+        "rendered": {
+          "metric": "total",
+          "matching": 150,
+          "selected": 0,
+          "pinned": null
+        },
+        "geometries": 5
+      }
+    ]
+  },
+  "checkpoint": "Path 0000 · Half\nClose checkpoint detail\nDEN 24–10 KC\nScore margin · KC − DEN: -14\nSince Q1: DEN added 10; KC added 7.\nSimulated scores · play details unavailable. Score changes do not identify individual plays.\nPrevious\nNext\nOpen this simulated game",
+  "errors": []
+}

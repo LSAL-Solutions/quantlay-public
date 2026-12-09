@@ -1,0 +1,55 @@
+{
+ "object": "QuantlayLiveStateV1",
+ "gameId": "2026_04_ATL_NO",
+ "eventId": "401872963",
+ "revision": 181,
+ "observedAt": "2026-10-05T19:40:00Z",
+ "phase": "final",
+ "period": 4,
+ "clockSeconds": 0,
+ "half": 2,
+ "score": {
+  "home": 27,
+  "away": 20
+ },
+ "quarters": {
+  "home": [
+   7,
+   10,
+   3,
+   7
+  ],
+  "away": [
+   3,
+   7,
+   7,
+   3
+  ]
+ },
+ "possession": null,
+ "yardline100": null,
+ "down": null,
+ "toGo": null,
+ "timeouts": {
+  "home": 3,
+  "away": 2
+ },
+ "secondHalfReceiver": "AWAY",
+ "drive": null,
+ "lastPlay": "Shough kneels",
+ "event": "final",
+ "box": {
+  "00-0039917": {
+   "PASS_YARDS": 244,
+   "PASS_TOUCHDOWNS": 2,
+   "PASS_ATTEMPTS": 33
+  },
+  "00-0040743": {
+   "PASS_YARDS": 231,
+   "PASS_TOUCHDOWNS": 1,
+   "PASS_ATTEMPTS": 30
+  }
+ },
+ "source": "espn",
+ "receipt": "fixture-receipt-118"
+}

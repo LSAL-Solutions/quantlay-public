@@ -1,0 +1,28 @@
+Analyzing lib, test, tool...
+
+  error - test/current_card_dev_state_test.dart:58:23 - The named parameter 'chartAnchor' isn't defined. Try correcting the name to an existing named parameter's name, or defining a named parameter with the name 'chartAnchor'. - undefined_named_parameter
+  error - test/current_card_dev_state_test.dart:180:19 - The named parameter 'chartAnchor' isn't defined. Try correcting the name to an existing named parameter's name, or defining a named parameter with the name 'chartAnchor'. - undefined_named_parameter
+  error - test/featured_questions_test.dart:282:19 - The named parameter 'chartAnchor' isn't defined. Try correcting the name to an existing named parameter's name, or defining a named parameter with the name 'chartAnchor'. - undefined_named_parameter
+  error - test/highlights_test.dart:79:25 - The getter 'populationCount' isn't defined for the type 'GameIdentity'. Try importing the library that defines 'populationCount', correcting the name to the name of an existing getter, or defining a getter or field named 'populationCount'. - undefined_getter
+  error - test/partial_card_delivery_test.dart:105:17 - The named parameter 'sides' isn't defined. Try correcting the name to an existing named parameter's name, or defining a named parameter with the name 'sides'. - undefined_named_parameter
+warning - test/market_rail_curve_test.dart:6:8 - Unused import: 'package:quantlay/features/homepage/calibrated_gap.dart'. Try removing the import directive. - unused_import
+warning - test/password_account_test.dart:7:8 - Unused import: 'package:quantlay/features/account/account_flow.dart'. Try removing the import directive. - unused_import
+warning - test/player_cards_test.dart:8:8 - Unused import: 'package:quantlay/features/homepage/calibrated_gap.dart'. Try removing the import directive. - unused_import
+   info - lib/features/account/account_intent.dart:56:24 - Use the null-aware marker '?' rather than a null check via an 'if'. Try using '?'. - use_null_aware_elements
+   info - lib/features/account/password_account_provider.dart:44:7 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib/features/explorer/outcome_distribution.dart:75:9 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib/layout/compact_layout.dart:2150:9 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib/layout/compact_layout.dart:2665:7 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib/layout/compact_layout.dart:2676:7 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib/layout/compact_layout.dart:2846:7 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - lib/widgets/lean_room.dart:41:8 - Use an initializing formal to assign a parameter to a field. Try using an initialing formal ('this._lean') to initialize the field. - prefer_initializing_formals
+   info - lib/widgets/lean_room.dart:42:8 - Use an initializing formal to assign a parameter to a field. Try using an initialing formal ('this._padding') to initialize the field. - prefer_initializing_formals
+   info - test/game_header_viewport_test.dart:211:11 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - test/motion_test.dart:256:9 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - test/population_cache_test.dart:1:8 - The import of 'package:flutter/services.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/foundation.dart'. Try removing the import directive. - unnecessary_import
+   info - test/research_build_test.dart:344:38 - Unnecessary use of multiple underscores. Try using '_'. - unnecessary_underscores
+   info - test/stateblock_view_test.dart:41:7 - Statements in an if should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - test/verify_timed_identities.dart:1:8 - Can't use a relative path to import a library in 'lib'. Try fixing the relative path or changing the import to a 'package:' import. - avoid_relative_lib_imports
+   info - test/verify_timed_identities.dart:14:3 - Don't invoke 'print' in production code. Try using a logging framework. - avoid_print
+
+24 issues found.

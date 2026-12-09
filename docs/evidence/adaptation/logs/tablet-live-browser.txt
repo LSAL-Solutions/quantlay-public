@@ -1,0 +1,1 @@
+{"width":744,"height":1133,"weather":{"x":34,"y":160,"width":330,"height":330},"map":{"x":380,"y":160,"width":330,"height":330},"equalVisibleFrames":true,"stacked":false,"mapSemanticsClipped":false,"weatherRuntime":{"live":1,"widgets":[{"active":true,"visible":true,"hidden":false,"reducedMotion":true,"canvas":false,"size":[330,330]}]}}

@@ -1,0 +1,42 @@
+{
+  "beforeRelease": {
+    "file": "build/browser-test-5271/main.dart.js",
+    "bytes": 3928723,
+    "sha256": "79746b256d3ee29751bff697f87210bdf9c0f57b4c2cb12a4f6942717fb749a4"
+  },
+  "afterRelease": {
+    "file": "build/browser-test-5274/main.dart.js",
+    "bytes": 3937703,
+    "sha256": "c0d62de75dea933b57587ebf340bf152ff3c53471838e8ca3557cbc8b0f96077"
+  },
+  "beforeProfile": {
+    "file": "build/browser-test-5272/main.dart.js",
+    "bytes": 12371788,
+    "sha256": "53d5872356bf4a742966aff36d4303083755fc73552742650567d3b61289a683"
+  },
+  "afterProfile": {
+    "file": "build/browser-test-5275/main.dart.js",
+    "bytes": 12396819,
+    "sha256": "51a7f271148887b061a5c1df88c701d9775cd5fd4cc1ab69cef16f1b200bc5a8"
+  },
+  "assets/explorer/2026_01_DEN_KC.json": {
+    "bytes": 45920,
+    "sha256": "6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308"
+  },
+  "assets/explorer/index.json": {
+    "bytes": 13373,
+    "sha256": "87d30f15f756ba6006330514b5ab5edf410e1daf1d321fd5c64ecf124d767735"
+  },
+  "assets/markets/2026_01_DEN_KC.json": {
+    "bytes": 2395915,
+    "sha256": "8660c49dd088e3aff8605e24bdb3dd9398c6da38cd5a46344366c92aa1049d82"
+  },
+  "assets/homepage/context.json": {
+    "bytes": 384082,
+    "sha256": "5146396aa896d902ed3809376500eff8420bf95db3ba291575645576ddcc49cb"
+  },
+  "assets/homepage/player_history.json": {
+    "bytes": 1292864,
+    "sha256": "ad8badb6bb42dc1fb65273eaabf988a3c9b9fb156ffbb78aa934c34d7854e85e"
+  }
+}

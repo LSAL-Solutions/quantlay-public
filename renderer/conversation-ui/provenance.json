@@ -1,0 +1,34 @@
+[
+  {
+    "component": "option-list",
+    "registry": "https://www.tool-ui.com/r/option-list.json",
+    "retrieved": "2026-09-18",
+    "sha256": "f581ecbd4ffffc18b648b5bb8c42c9dc3fc1198cc877a8ece250ebc1a68008ca"
+  },
+  {
+    "component": "data-table",
+    "registry": "https://www.tool-ui.com/r/data-table.json",
+    "retrieved": "2026-09-18",
+    "sha256": "29bad970a21ab7861456ecaf55ec13e2bd2c5b17fb6f1e04cede2d922245e33b"
+  },
+  {
+    "component": "approval-card",
+    "registry": "https://www.tool-ui.com/r/approval-card.json",
+    "retrieved": "2026-09-18",
+    "sha256": "b66b451548a7b42160767d0a4e85038f0ac15bbea477a31e6d995ff32ad7eb59"
+  },
+  {
+    "component": "elements-mobile-composer",
+    "registry": "https://r.assistant-ui.com/styles/new-york/elements-mobile-composer.json",
+    "retrieved": "2026-10-01",
+    "sha256": "1bf2611c56706c71c4a3118375f30ba7f8ef9cd438da3b8b36b7f1b671e54583",
+    "note": "Reference only (owner 2026-10-01): not imported by the bundle; the live phone composer is the Flutter port in lib/widgets/conversation_composer.dart. Needs lucide-react (present) and tw-shimmer (not installed) if ever mounted."
+  },
+  {
+    "component": "elements-surfaces",
+    "registry": "https://r.assistant-ui.com/elements-surfaces.json",
+    "retrieved": "2026-10-01",
+    "sha256": "52a93f2d34344ecc1c49e365ffaaedf0aeb9187b9549332e367f77bfed1f528b",
+    "note": "Reference only (owner 2026-10-01): not imported by the bundle; the live phone composer is the Flutter port in lib/widgets/conversation_composer.dart. Needs lucide-react (present) and tw-shimmer (not installed) if ever mounted."
+  }
+]

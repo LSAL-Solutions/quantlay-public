@@ -1,0 +1,1040 @@
+{
+  "object": "QuantlayExplorerIndexV1",
+  "sourceCommit": "4387b979e2fe6aa8c2ee0699b769ff920bc4119b",
+  "games": [
+    {
+      "gameId": "2026_01_ARI_LAC",
+      "worldRef": "mechanical-world:bf689e3943e8ef4d39f8b56970d688fb817b9c285209484737ecb317e515733c",
+      "populationRef": "population:2026_01_ARI_LAC:sha256:a04668c14821d735658a89541b7e66d998fbddeafbdb24e2a3b8c3c02e03315e:N8192",
+      "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+      "sourceSha256": "8e1060926579951f7f50caf00d6fc34c761d4fd4eef6cbd93423b7905ed95219",
+      "sha256": "c3d88d0e6d616ba4a31aa4f148e9e017d002f2faef88f6791b6dfb4b1fb988fb",
+      "path": "2026_01_ARI_LAC.json",
+      "home": {
+        "code": "LAC",
+        "name": "Los Angeles Chargers"
+      },
+      "away": {
+        "code": "ARI",
+        "name": "Arizona"
+      },
+      "issueAt": "2026-09-01T15:09:52+00:00",
+      "season": 2026,
+      "week": 1,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_01_ATL_PIT",
+      "worldRef": "mechanical-world:8f0e128f497879011a2de1a3ab4ac64433068c159bec6194c5dd4ab92e3427b8",
+      "populationRef": "population:2026_01_ATL_PIT:sha256:17bda2a2fd0df3dd4a1c095c89c88282d742496ae5420286db5ba327f1d5f525:N8192",
+      "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+      "sourceSha256": "f8951af8c534c70d955079b30ac3ddaf32ba23751ddbdad869778f893c293ec7",
+      "sha256": "b60b2b2606cf99f0cb66fbcc1c39c3f06020be59a10999e7334d384619914d0b",
+      "path": "2026_01_ATL_PIT.json",
+      "home": {
+        "code": "PIT",
+        "name": "Pittsburgh"
+      },
+      "away": {
+        "code": "ATL",
+        "name": "Atlanta"
+      },
+      "issueAt": "2026-09-01T15:09:52+00:00",
+      "season": 2026,
+      "week": 1,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_01_BAL_IND",
+      "worldRef": "mechanical-world:907cc21361a054cc2047f159c28158079d514787b9a463af5240cf0b3df0cfc8",
+      "populationRef": "population:2026_01_BAL_IND:sha256:17f5174761cf650306a64fe88e9d1517b4cc0697d63883a7a5fba2a3572d926d:N8192",
+      "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+      "sourceSha256": "29da7028f26b6c45e0f010530dba914987d2367cd769ef3dd5a9a4791de062b5",
+      "sha256": "da072d9a99c91c282e6a18af8963c10e50c55010db3750ce6ee4f5de27cc3ac2",
+      "path": "2026_01_BAL_IND.json",
+      "home": {
+        "code": "IND",
+        "name": "Indianapolis"
+      },
+      "away": {
+        "code": "BAL",
+        "name": "Baltimore"
+      },
+      "issueAt": "2026-09-01T15:09:52+00:00",
+      "season": 2026,
+      "week": 1,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_01_BUF_HOU",
+      "worldRef": "mechanical-world:5e3c03927a66baf28a2b19724d2af9f7982746edc41e6f8f04bd02ba9d69853c",
+      "populationRef": "population:2026_01_BUF_HOU:sha256:c84dd70fd88d91f5b4191f8f87303647a2a2c5997b6c380c1594592946a3ef78:N8192",
+      "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+      "sourceSha256": "1fa3d59b738c55e11186ac3f6dcf531cc6d5d710df8a98b7de9fde2bf170b2d1",
+      "sha256": "d8c00fa2b5bb7a69b5efd99ec6673fdbcdfd835366e4af18bbc2da1bc731a4a5",
+      "path": "2026_01_BUF_HOU.json",
+      "home": {
+        "code": "HOU",
+        "name": "Houston"
+      },
+      "away": {
+        "code": "BUF",
+        "name": "Buffalo"
+      },
+      "issueAt": "2026-09-01T15:09:52+00:00",
+      "season": 2026,
+      "week": 1,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_01_CHI_CAR",
+      "worldRef": "mechanical-world:728267d64bcbb88767502e07d6745aedc9b7ce5113e96e9345d3f43922b3a375",
+      "populationRef": "population:2026_01_CHI_CAR:sha256:65846b6f5bac5224b3d371da0a06af28a98703c0308a03a3d528e92bc089bada:N8192",
+      "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+      "sourceSha256": "bcddb8044d1bb9186596f01e556b9c64b9e16b60e106fb39fb1958588a6dc1a2",
+      "sha256": "e8b2bac6002f37151479c8ad635f3b8ec2a6e63e5a1a52d404387713cb8dff69",
+      "path": "2026_01_CHI_CAR.json",
+      "home": {
+        "code": "CAR",
+        "name": "Carolina"
+      },
+      "away": {
+        "code": "CHI",
+        "name": "Chicago"
+      },
+      "issueAt": "2026-09-01T15:09:52+00:00",
+      "season": 2026,
+      "week": 1,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_01_CLE_JAX",
+      "worldRef": "mechanical-world:36db68e62e8779c5f7f9cad20181f745116bca16b29dfe7e1a196bdfcf16c1a7",
+      "populationRef": "population:2026_01_CLE_JAX:sha256:83608ebcf4cbbb487c59e53204685612ba372f2db42acc7bec481cc6cfa63959:N8192",
+      "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+      "sourceSha256": "c3e80332d306ada252760e1efb1fefe077dd3c65fe76394fafb2d400b63c1c3e",
+      "sha256": "609553569370edc563ddc3fe43b4c6693701fbc4db9a34d1d9bcf1f3a241ca9d",
+      "path": "2026_01_CLE_JAX.json",
+      "home": {
+        "code": "JAX",
+        "name": "Jacksonville"
+      },
+      "away": {
+        "code": "CLE",
+        "name": "Cleveland"
+      },
+      "issueAt": "2026-09-01T15:09:52+00:00",
+      "season": 2026,
+      "week": 1,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_01_DAL_NYG",
+      "worldRef": "mechanical-world:c732648adc3454f79845f74f620ab7d0c22beede0726f5e303cdf285220e059f",
+      "populationRef": "population:2026_01_DAL_NYG:sha256:a11ec794d6b0582eee945d6d866857aefb92b9e1bbb80c22942ae01148354c79:N8192",
+      "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+      "sourceSha256": "f581c6192b15ffacb86e72116bbd5988f509a34640eef2f66f4290f31609626c",
+      "sha256": "829403a31a4894119ad76cc4f17d4a886202dacaf9bbf2af0b19125284dd9ffc",
+      "path": "2026_01_DAL_NYG.json",
+      "home": {
+        "code": "NYG",
+        "name": "New York Giants"
+      },
+      "away": {
+        "code": "DAL",
+        "name": "Dallas"
+      },
+      "issueAt": "2026-09-01T15:09:52+00:00",
+      "season": 2026,
+      "week": 1,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_01_DEN_KC",
+      "worldRef": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d",
+      "populationRef": "population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192",
+      "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+      "sourceSha256": "53fc08f8297d5310a888daccf15b771798ec6a996ac2773d28e4b68233be16c1",
+      "sha256": "6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+      "path": "2026_01_DEN_KC.json",
+      "home": {
+        "code": "KC",
+        "name": "Kansas City"
+      },
+      "away": {
+        "code": "DEN",
+        "name": "Denver"
+      },
+      "issueAt": "2026-09-01T15:09:52+00:00",
+      "season": 2026,
+      "week": 1,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_01_GB_MIN",
+      "worldRef": "mechanical-world:753340195a04824403993711a98d5eba22f2a916c1641f8caa0e146b6d133a5b",
+      "populationRef": "population:2026_01_GB_MIN:sha256:d83b1a0c343b9627c9a2599334a2d09b99b5e0320f216ae6afae55bdaf7d0ac7:N8192",
+      "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+      "sourceSha256": "4257092b6550e3f0f71c73d88c87dcdcd597ad51f797ab58ede82c71c73bd19b",
+      "sha256": "193f33d3e1fd7c5170169b0e8e460c134618009f4889c9398c75da0461c6fded",
+      "path": "2026_01_GB_MIN.json",
+      "home": {
+        "code": "MIN",
+        "name": "Minnesota"
+      },
+      "away": {
+        "code": "GB",
+        "name": "Green Bay"
+      },
+      "issueAt": "2026-09-01T15:09:52+00:00",
+      "season": 2026,
+      "week": 1,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_01_MIA_LV",
+      "worldRef": "mechanical-world:2970a89c24c31f64ea6e670a554d2c6ca66d5a87e2dcbf7e9b965520012dc99e",
+      "populationRef": "population:2026_01_MIA_LV:sha256:b1cc5d55e057f92263804f11649f165181369889a1fc1450cd7dd1fe75f17201:N8192",
+      "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+      "sourceSha256": "6a15c8e58c89e78de509ff11a8e5b0822c51e692bffbb1a3240ae849c9df86ad",
+      "sha256": "968d523565add1f39ea9e0c5e547c5bc284d196a37ce2b433a09085584fce9ad",
+      "path": "2026_01_MIA_LV.json",
+      "home": {
+        "code": "LV",
+        "name": "Las Vegas"
+      },
+      "away": {
+        "code": "MIA",
+        "name": "Miami"
+      },
+      "issueAt": "2026-09-01T15:09:52+00:00",
+      "season": 2026,
+      "week": 1,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_01_NE_SEA",
+      "worldRef": "mechanical-world:86afe62ea35895bd7dfc00c904f96cca3b1682a912da842e882184c832b5b99c",
+      "populationRef": "population:2026_01_NE_SEA:sha256:83b6ad4a1d7b5859e7232f0e9b835f2ada4b15271c19a1a7ee0315ab31ea2e87:N8192",
+      "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+      "sourceSha256": "16e171b05d12affc7aaf05b27924f37781117f1deda7a3a1f5e753f90169adde",
+      "sha256": "37bca2e21a729c1ff5a7cc33d0c6020711abbecd3fb7e72ff473bb7b6db5c7bf",
+      "path": "2026_01_NE_SEA.json",
+      "home": {
+        "code": "SEA",
+        "name": "Seattle"
+      },
+      "away": {
+        "code": "NE",
+        "name": "New England"
+      },
+      "issueAt": "2026-09-01T15:09:52+00:00",
+      "season": 2026,
+      "week": 1,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_01_NO_DET",
+      "worldRef": "mechanical-world:c5d38684aa4a5edf42c1c5d431547e104ed106f189662d92dcdffdf66ebf3730",
+      "populationRef": "population:2026_01_NO_DET:sha256:61a30cc0f9228c5d4089dc614d6fe47dad432d08409846808345cf8a850a0610:N8192",
+      "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+      "sourceSha256": "9501221c4b8ef289898a4feedd8f251c46c658711599a9fbdc35c2e5328e4441",
+      "sha256": "1cee6fbf28d02eec0c01937a19150ae9fc5524a28be8ffdec16056da295c07d4",
+      "path": "2026_01_NO_DET.json",
+      "home": {
+        "code": "DET",
+        "name": "Detroit"
+      },
+      "away": {
+        "code": "NO",
+        "name": "New Orleans"
+      },
+      "issueAt": "2026-09-01T15:09:52+00:00",
+      "season": 2026,
+      "week": 1,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_01_NYJ_TEN",
+      "worldRef": "mechanical-world:0fde3b6e57ec9eaa3166c11fd7e2979b889a8708dfbd839a3b4d6d6fbaf3681b",
+      "populationRef": "population:2026_01_NYJ_TEN:sha256:8ee8b66995c4376ad4d8a013f32a58896409dc4e0d3ea86789c117b75f30e0f8:N8192",
+      "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+      "sourceSha256": "60c7c31ef9ea50c4aa317eee5e543065cd19b240e3b781cba5c74bd4b11eb4f2",
+      "sha256": "aa87e9d86cbae576e159bbf69158597b52166fe8ae47f5b38fad5ac9ad43ab5a",
+      "path": "2026_01_NYJ_TEN.json",
+      "home": {
+        "code": "TEN",
+        "name": "Tennessee"
+      },
+      "away": {
+        "code": "NYJ",
+        "name": "New York Jets"
+      },
+      "issueAt": "2026-09-01T15:09:52+00:00",
+      "season": 2026,
+      "week": 1,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_01_SF_LA",
+      "worldRef": "mechanical-world:6f03cbe6ea18917cc80870297dface542674abaa4a25acb0ef6ff4d635dd0419",
+      "populationRef": "population:2026_01_SF_LA:sha256:4b642f19c790cacbdbd8af0427610e8ac540d32c77ad366061f98800892d718b:N8192",
+      "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+      "sourceSha256": "3c8222a02d10441d290441a23fa2f7f3798ee08bb87ce9b3d8b747dc306f0676",
+      "sha256": "537e160b8e2462d722215a8048a41fa46cceac326212e8176a7758dd42b49567",
+      "path": "2026_01_SF_LA.json",
+      "home": {
+        "code": "LA",
+        "name": "Los Angeles"
+      },
+      "away": {
+        "code": "SF",
+        "name": "San Francisco"
+      },
+      "issueAt": "2026-09-01T15:09:52+00:00",
+      "season": 2026,
+      "week": 1,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_01_TB_CIN",
+      "worldRef": "mechanical-world:ed92343ce369cc4769ab2ab2ed55707f64fea65276fe687866a1eb102a7f4941",
+      "populationRef": "population:2026_01_TB_CIN:sha256:5dac155245bb7a019dfca9efef234957df670f74a5293c30db28baea904dbd60:N8192",
+      "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+      "sourceSha256": "2e70b8ee5d19432f155813b45d84721fcef941eb568f8bcbbe6264c73611737c",
+      "sha256": "bea4182a5ec64ce37d1f4d2645951eab1c7967e8336ff63eba472077bf643f0d",
+      "path": "2026_01_TB_CIN.json",
+      "home": {
+        "code": "CIN",
+        "name": "Cincinnati"
+      },
+      "away": {
+        "code": "TB",
+        "name": "Tampa Bay"
+      },
+      "issueAt": "2026-09-01T15:09:52+00:00",
+      "season": 2026,
+      "week": 1,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_01_WAS_PHI",
+      "worldRef": "mechanical-world:26628eb6724a9b7d3bd6b48d377db690ec75cf6ee8a833058ad49c43c4e60013",
+      "populationRef": "population:2026_01_WAS_PHI:sha256:977656260fed3d79166613496e4109befbf89c47ecb05fe731a7e9cb9783864d:N8192",
+      "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+      "sourceSha256": "f5365b2e6b2a4762c2df2a7e3acdfdad97ad87e995ba08062a9f78a3e7eca326",
+      "sha256": "182504fb719ab3509784c837133e197f48c1c0dad7f49f7e433f644ce2071454",
+      "path": "2026_01_WAS_PHI.json",
+      "home": {
+        "code": "PHI",
+        "name": "Philadelphia"
+      },
+      "away": {
+        "code": "WAS",
+        "name": "Washington"
+      },
+      "issueAt": "2026-09-01T15:09:52+00:00",
+      "season": 2026,
+      "week": 1,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_03_CAR_CLE",
+      "worldRef": "trajectory-world:96eb6b2990448d26ac82066dd8ba1990a375019223f5c08d5fe12ec016dd3fa7",
+      "populationRef": "population:2026_03_CAR_CLE:sha256:e0965d1ab2b842fe7deb03995a4cd7d430f8a6bf715a849e68fb7362ee2cebb7:N8192",
+      "generation": "game_trajectory_v1:981b0d39a359aabdaeb7",
+      "sourceSha256": "96eb6b2990448d26ac82066dd8ba1990a375019223f5c08d5fe12ec016dd3fa7",
+      "sha256": "116ce958d182a78959fd48548efa217cbbe5889eb3384511a2f3f906ba04a05a",
+      "path": "2026_03_CAR_CLE.json",
+      "home": {
+        "code": "CLE",
+        "name": "Cleveland"
+      },
+      "away": {
+        "code": "CAR",
+        "name": "Carolina"
+      },
+      "issueAt": "2026-09-27T02:33:18+00:00",
+      "season": 2026,
+      "week": 3,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_03_CIN_PIT",
+      "worldRef": "trajectory-world:ac14a73c32d56fc84aaeadf0719dc1eab5f850583b5a2f08bac6dedcb72f95cd",
+      "populationRef": "population:2026_03_CIN_PIT:sha256:15f8c5762d3e8d7b2a9330251268a01cf0151a4db726b9379d3dfd2a2a927ac6:N8192",
+      "generation": "game_trajectory_v1:981b0d39a359aabdaeb7",
+      "sourceSha256": "ac14a73c32d56fc84aaeadf0719dc1eab5f850583b5a2f08bac6dedcb72f95cd",
+      "sha256": "4b9f9d0d4cfd2a33760434aaffb503c6b0d0298f9b1858f3ddc5e0b98c816759",
+      "path": "2026_03_CIN_PIT.json",
+      "home": {
+        "code": "PIT",
+        "name": "Pittsburgh"
+      },
+      "away": {
+        "code": "CIN",
+        "name": "Cincinnati"
+      },
+      "issueAt": "2026-09-27T02:33:18+00:00",
+      "season": 2026,
+      "week": 3,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_03_HOU_IND",
+      "worldRef": "trajectory-world:edce468e6bbb692e2a1b05e20b52b49c96eb76b494eed0862fd775d718530041",
+      "populationRef": "population:2026_03_HOU_IND:sha256:180046d3f742788a465b528b2d3274b5cb244721ee4c864ad0d85d6454e6e1a9:N8192",
+      "generation": "game_trajectory_v1:981b0d39a359aabdaeb7",
+      "sourceSha256": "edce468e6bbb692e2a1b05e20b52b49c96eb76b494eed0862fd775d718530041",
+      "sha256": "34496bee87399e49afadd584fb84445a190ae5f1e004e519a57916670d23aed8",
+      "path": "2026_03_HOU_IND.json",
+      "home": {
+        "code": "IND",
+        "name": "Indianapolis"
+      },
+      "away": {
+        "code": "HOU",
+        "name": "Houston"
+      },
+      "issueAt": "2026-09-27T02:33:18+00:00",
+      "season": 2026,
+      "week": 3,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_03_KC_MIA",
+      "worldRef": "trajectory-world:74976cb0c1f8cee84e1621e5d5552597ab8035a5f7c7e1db24c7d0ed1c9780a5",
+      "populationRef": "population:2026_03_KC_MIA:sha256:06030feb224142a4214a4782fbe393595688102e3b5260033bd9b91f3771f8da:N8192",
+      "generation": "game_trajectory_v1:981b0d39a359aabdaeb7",
+      "sourceSha256": "74976cb0c1f8cee84e1621e5d5552597ab8035a5f7c7e1db24c7d0ed1c9780a5",
+      "sha256": "5eb1caab976d5ad2657c2c5d2fe3e237718a90b16bf636c8195153adb1f83321",
+      "path": "2026_03_KC_MIA.json",
+      "home": {
+        "code": "MIA",
+        "name": "Miami"
+      },
+      "away": {
+        "code": "KC",
+        "name": "Kansas City"
+      },
+      "issueAt": "2026-09-27T02:33:18+00:00",
+      "season": 2026,
+      "week": 3,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_03_LAC_BUF",
+      "worldRef": "trajectory-world:6c741b2c5ab5065e5a545cfae76db8034786543b11f200244daad3437a8b4a06",
+      "populationRef": "population:2026_03_LAC_BUF:sha256:094a39e846bdb979fcc00e1da4e22a5d5d8acaf99f112ae28d25bc525670a727:N8192",
+      "generation": "game_trajectory_v1:981b0d39a359aabdaeb7",
+      "sourceSha256": "6c741b2c5ab5065e5a545cfae76db8034786543b11f200244daad3437a8b4a06",
+      "sha256": "2e2859c6d3eca174f0ce4a0cba155edf1a7edfa0ef62071ccfe606558f1f6add",
+      "path": "2026_03_LAC_BUF.json",
+      "home": {
+        "code": "BUF",
+        "name": "Buffalo"
+      },
+      "away": {
+        "code": "LAC",
+        "name": "Los Angeles Chargers"
+      },
+      "issueAt": "2026-09-27T02:33:18+00:00",
+      "season": 2026,
+      "week": 3,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_03_NE_JAX",
+      "worldRef": "trajectory-world:7f5a2e836670ec7997867226231d182c8490164cb36b5bb2c41a8f0e8d1048ad",
+      "populationRef": "population:2026_03_NE_JAX:sha256:018876342f9acc11a44e04b71615d28cfcafe2091ed5e3bd38120f8938deba5e:N8192",
+      "generation": "game_trajectory_v1:981b0d39a359aabdaeb7",
+      "sourceSha256": "7f5a2e836670ec7997867226231d182c8490164cb36b5bb2c41a8f0e8d1048ad",
+      "sha256": "06b69dfd4fdc1940cd2efa0130743a56f487a6607c1256cb380ff8099a0f66a9",
+      "path": "2026_03_NE_JAX.json",
+      "home": {
+        "code": "JAX",
+        "name": "Jacksonville"
+      },
+      "away": {
+        "code": "NE",
+        "name": "New England"
+      },
+      "issueAt": "2026-09-27T02:33:18+00:00",
+      "season": 2026,
+      "week": 3,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_03_NYJ_DET",
+      "worldRef": "trajectory-world:e6b99941e58177b829902d98bb6fb18284d58faa928a5bf2c4826c70c4da7091",
+      "populationRef": "population:2026_03_NYJ_DET:sha256:fdc23de2c0343b2a096d8652166109bc90b386c799af7900a955b9ae2fb9b39b:N8192",
+      "generation": "game_trajectory_v1:981b0d39a359aabdaeb7",
+      "sourceSha256": "e6b99941e58177b829902d98bb6fb18284d58faa928a5bf2c4826c70c4da7091",
+      "sha256": "0e81e62ec371f349c13cc0b288f90e5e7b94769d7a294078b3c43600715a2caf",
+      "path": "2026_03_NYJ_DET.json",
+      "home": {
+        "code": "DET",
+        "name": "Detroit"
+      },
+      "away": {
+        "code": "NYJ",
+        "name": "New York Jets"
+      },
+      "issueAt": "2026-09-27T02:33:18+00:00",
+      "season": 2026,
+      "week": 3,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_03_SEA_WAS",
+      "worldRef": "trajectory-world:1e246176a8e76b3b68ed97d7f7266d6ce6992eb6c92499d8c6949914ed43a2eb",
+      "populationRef": "population:2026_03_SEA_WAS:sha256:15c3d42bdc5ff633f82c76ce772523c965955ad67f11ab70a0d8f00e7b265b17:N8192",
+      "generation": "game_trajectory_v1:981b0d39a359aabdaeb7",
+      "sourceSha256": "1e246176a8e76b3b68ed97d7f7266d6ce6992eb6c92499d8c6949914ed43a2eb",
+      "sha256": "c1685ccdeb32c0744d68166c143572dc8928cebdfce350d24f123c1ec363ec60",
+      "path": "2026_03_SEA_WAS.json",
+      "home": {
+        "code": "WAS",
+        "name": "Washington"
+      },
+      "away": {
+        "code": "SEA",
+        "name": "Seattle"
+      },
+      "issueAt": "2026-09-27T02:33:18+00:00",
+      "season": 2026,
+      "week": 3,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_03_TEN_NYG",
+      "worldRef": "trajectory-world:308464c8cfb82398821058a0335f3774187ec7cc5dc46b2c17f90b8c9b7036d3",
+      "populationRef": "population:2026_03_TEN_NYG:sha256:f3367caed67e242a3360c3425278d67f78508b7187e0cca9dc3fbd4ca3199c5f:N8192",
+      "generation": "game_trajectory_v1:981b0d39a359aabdaeb7",
+      "sourceSha256": "308464c8cfb82398821058a0335f3774187ec7cc5dc46b2c17f90b8c9b7036d3",
+      "sha256": "f845960558be940a1efbc4c0fbb34351354e3b447c79cf7087d2bcd3f54afd02",
+      "path": "2026_03_TEN_NYG.json",
+      "home": {
+        "code": "NYG",
+        "name": "New York Giants"
+      },
+      "away": {
+        "code": "TEN",
+        "name": "Tennessee"
+      },
+      "issueAt": "2026-09-27T02:33:18+00:00",
+      "season": 2026,
+      "week": 3,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_03_ARI_SF",
+      "worldRef": "trajectory-world:ce39920677ba1d73efb2c92a01b80a29c287c909aa35405d6f965b904105b7be",
+      "populationRef": "population:2026_03_ARI_SF:sha256:c458d95eb9f37696673baff852c1d12c857ef76eb74c175cce768b7067c8921d:N8192",
+      "generation": "game_trajectory_v1:981b0d39a359aabdaeb7",
+      "sourceSha256": "ce39920677ba1d73efb2c92a01b80a29c287c909aa35405d6f965b904105b7be",
+      "sha256": "aeb07c90bce22420b1333273f0e55156d9db46444c040ea60282080e87746c1a",
+      "path": "2026_03_ARI_SF.json",
+      "home": {
+        "code": "SF",
+        "name": "San Francisco"
+      },
+      "away": {
+        "code": "ARI",
+        "name": "Arizona"
+      },
+      "issueAt": "2026-09-27T02:33:18+00:00",
+      "season": 2026,
+      "week": 3,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_03_MIN_TB",
+      "worldRef": "trajectory-world:3e6637ce45f48232ca5b7e0d08a2923970bd349fd2e872e19928e26a96540cf9",
+      "populationRef": "population:2026_03_MIN_TB:sha256:1a86d725d9381183724442e13f7476e873ab466ea5d520bd8ae6bd3dff029742:N8192",
+      "generation": "game_trajectory_v1:981b0d39a359aabdaeb7",
+      "sourceSha256": "3e6637ce45f48232ca5b7e0d08a2923970bd349fd2e872e19928e26a96540cf9",
+      "sha256": "77838e6093e011d1388cfb6bb429dfc75ed9cb7dac6b32e8c88dc90a01458e5c",
+      "path": "2026_03_MIN_TB.json",
+      "home": {
+        "code": "TB",
+        "name": "Tampa Bay"
+      },
+      "away": {
+        "code": "MIN",
+        "name": "Minnesota"
+      },
+      "issueAt": "2026-09-27T02:33:18+00:00",
+      "season": 2026,
+      "week": 3,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_03_BAL_DAL",
+      "worldRef": "trajectory-world:5edb53081b4c4af06da71f0eaf38772d4c7bb0b1c3be879a87b1456bf8db9905",
+      "populationRef": "population:2026_03_BAL_DAL:sha256:411d93766f94f35ff5261bec2564247cdbe32a69eda482b489b064bf13d100d2:N8192",
+      "generation": "game_trajectory_v1:981b0d39a359aabdaeb7",
+      "sourceSha256": "5edb53081b4c4af06da71f0eaf38772d4c7bb0b1c3be879a87b1456bf8db9905",
+      "sha256": "bbfafb17fa0e8b38042a8ae2e88bbf2e903de2292b888f1292ce30933e826c52",
+      "path": "2026_03_BAL_DAL.json",
+      "home": {
+        "code": "DAL",
+        "name": "Dallas"
+      },
+      "away": {
+        "code": "BAL",
+        "name": "Baltimore"
+      },
+      "issueAt": "2026-09-27T02:33:18+00:00",
+      "season": 2026,
+      "week": 3,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_03_LV_NO",
+      "worldRef": "trajectory-world:ec3c9a301f810d143de218682a34c2ab34ae2c3272d0393d792941a3b2ead67d",
+      "populationRef": "population:2026_03_LV_NO:sha256:37d95aee5021b0eed6384d183cecdcccb5fe27a2b8a2698554d0514d7a36d108:N8192",
+      "generation": "game_trajectory_v1:981b0d39a359aabdaeb7",
+      "sourceSha256": "ec3c9a301f810d143de218682a34c2ab34ae2c3272d0393d792941a3b2ead67d",
+      "sha256": "e5d881c5624e05ba440f101f1402b22dc267e1e15838f514eb414d7aa310083e",
+      "path": "2026_03_LV_NO.json",
+      "home": {
+        "code": "NO",
+        "name": "New Orleans"
+      },
+      "away": {
+        "code": "LV",
+        "name": "Las Vegas"
+      },
+      "issueAt": "2026-09-27T02:33:18+00:00",
+      "season": 2026,
+      "week": 3,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_03_LA_DEN",
+      "worldRef": "trajectory-world:ccc6a37b5694e2cd52d687c8b3438ecbde31ef9f921837dedfcf9bb9068b571d",
+      "populationRef": "population:2026_03_LA_DEN:sha256:cec91a1e0f1bdfa3a6c3b422c122a3ad9074a33ba101b3536fd999651e41a49e:N8192",
+      "generation": "game_trajectory_v1:981b0d39a359aabdaeb7",
+      "sourceSha256": "ccc6a37b5694e2cd52d687c8b3438ecbde31ef9f921837dedfcf9bb9068b571d",
+      "sha256": "25cfa117b0e25369a9ca3c2437e8ff7cd4330b55feca0502c898c2458d21d19d",
+      "path": "2026_03_LA_DEN.json",
+      "home": {
+        "code": "DEN",
+        "name": "Denver"
+      },
+      "away": {
+        "code": "LA",
+        "name": "Los Angeles"
+      },
+      "issueAt": "2026-09-27T02:33:18+00:00",
+      "season": 2026,
+      "week": 3,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_03_PHI_CHI",
+      "worldRef": "hypervolume-world:040f458650edca7ef435fc9fb6db8d1a18c27ccca0188b67192c22557b0ed353",
+      "populationRef": "population:2026_03_PHI_CHI:sha256:9797bd8ed6124eb1dd112dc08c35caba7de06b212ada31268d4ad40981c768e2:N8192",
+      "generation": "hypervolume_v1:5cab9bd9e1f37fc2d1a7",
+      "sourceSha256": "040f458650edca7ef435fc9fb6db8d1a18c27ccca0188b67192c22557b0ed353",
+      "sha256": "3bc8c8916915d0fcb131fdd395262c215abc37510d993fdd9088caa4438ffbd8",
+      "path": "2026_03_PHI_CHI.json",
+      "home": {
+        "code": "CHI",
+        "name": "Chicago"
+      },
+      "away": {
+        "code": "PHI",
+        "name": "Philadelphia"
+      },
+      "issueAt": "2026-09-29T00:05:08+00:00",
+      "season": 2026,
+      "week": 3,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_04_ARI_NYG",
+      "worldRef": "hypervolume-world:eefe8143f869db8649bc716967e64e10756cfbbfa813029226ce2d580f839a03",
+      "populationRef": "population:2026_04_ARI_NYG:sha256:3a5f25751a61155931dbb2240ec09e0dad82ded5615bd441b2925dc44520d25f:N8192",
+      "generation": "hypervolume_v1:a3be4013e6d47156eade",
+      "sourceSha256": "eefe8143f869db8649bc716967e64e10756cfbbfa813029226ce2d580f839a03",
+      "sha256": "75cf1da4a3b5b5fb8127be4841fb34d3fe5fff7bc6ecd0bea3bef6d49897dfee",
+      "path": "2026_04_ARI_NYG.json",
+      "home": {
+        "code": "NYG",
+        "name": "New York Giants"
+      },
+      "away": {
+        "code": "ARI",
+        "name": "Arizona"
+      },
+      "issueAt": "2026-10-01T11:59:28+00:00",
+      "season": 2026,
+      "week": 4,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_04_ATL_NO",
+      "worldRef": "hypervolume-world:c0adae2402faef55dfd38687a9feabe4f71f95f39d6379bed25f23cd20f0e240",
+      "populationRef": "population:2026_04_ATL_NO:sha256:a8d93a7ca67d2b81513c7e7c2e3a988508bd352ec20ca0cbc8ae9ed93ca73128:N8192",
+      "generation": "hypervolume_v1:64126c9f621f6e5cf919",
+      "sourceSha256": "c0adae2402faef55dfd38687a9feabe4f71f95f39d6379bed25f23cd20f0e240",
+      "sha256": "56a6a2a5e2c24c26e6a09bbbf641c452f904b0e684e758492c70550643c694d6",
+      "path": "2026_04_ATL_NO.json",
+      "home": {
+        "code": "NO",
+        "name": "New Orleans"
+      },
+      "away": {
+        "code": "ATL",
+        "name": "Atlanta"
+      },
+      "issueAt": "2026-10-01T12:00:29+00:00",
+      "season": 2026,
+      "week": 4,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_04_DAL_HOU",
+      "worldRef": "hypervolume-world:b90d00f3fa82551414c7b33565def0b190b9d04a3aadd3e9f13cd975453fc930",
+      "populationRef": "population:2026_04_DAL_HOU:sha256:406fed91611545a978968aacb38ae7a2039dabab9dbcb5865416f3f1f93d4fc4:N8192",
+      "generation": "hypervolume_v1:11a8946eae8e86c2f7ab",
+      "sourceSha256": "b90d00f3fa82551414c7b33565def0b190b9d04a3aadd3e9f13cd975453fc930",
+      "sha256": "039f1bf8b9dcfc5731229b10ff584148fd7524a6b12f1a0eb9b36ac18a757812",
+      "path": "2026_04_DAL_HOU.json",
+      "home": {
+        "code": "HOU",
+        "name": "Houston"
+      },
+      "away": {
+        "code": "DAL",
+        "name": "Dallas"
+      },
+      "issueAt": "2026-10-01T12:01:30+00:00",
+      "season": 2026,
+      "week": 4,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_04_DEN_SF",
+      "worldRef": "hypervolume-world:bba183ccfa9a740f7044bac285b22c19bf6ff12c47c970a7ef6f13f8bbd91197",
+      "populationRef": "population:2026_04_DEN_SF:sha256:fcc5121ec9ca298c9fa43860cbaf203d344650f52fb5a153438d44879b5f3f61:N8192",
+      "generation": "hypervolume_v1:07a7b9c4f388d3d27529",
+      "sourceSha256": "bba183ccfa9a740f7044bac285b22c19bf6ff12c47c970a7ef6f13f8bbd91197",
+      "sha256": "853c144dbebb7da9e473c846475e437fbd58f2c13652430248fa989c1d36e065",
+      "path": "2026_04_DEN_SF.json",
+      "home": {
+        "code": "SF",
+        "name": "San Francisco"
+      },
+      "away": {
+        "code": "DEN",
+        "name": "Denver"
+      },
+      "issueAt": "2026-10-01T12:02:31+00:00",
+      "season": 2026,
+      "week": 4,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_04_DET_CAR",
+      "worldRef": "hypervolume-world:6ebe7cd78ced37190bd7a151bd31651b4aa2e36ec1585e114415112169ee019f",
+      "populationRef": "population:2026_04_DET_CAR:sha256:2d19f23f9cfaa8a66f27383c75b4b01c71662fa319b18be45dfc71282b70c704:N8192",
+      "generation": "hypervolume_v1:2904f905f260e70cae96",
+      "sourceSha256": "6ebe7cd78ced37190bd7a151bd31651b4aa2e36ec1585e114415112169ee019f",
+      "sha256": "380843b70bd439a95774746e3dfeca753a53ef6e6d0fb1a9af4530f08ec9365a",
+      "path": "2026_04_DET_CAR.json",
+      "home": {
+        "code": "CAR",
+        "name": "Carolina"
+      },
+      "away": {
+        "code": "DET",
+        "name": "Detroit"
+      },
+      "issueAt": "2026-10-01T12:03:30+00:00",
+      "season": 2026,
+      "week": 4,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_04_GB_TB",
+      "worldRef": "hypervolume-world:de54f4e1e38c0d14e1688cd4a00f055b72da3fcb058d2415cdca9d4c3ed93d1e",
+      "populationRef": "population:2026_04_GB_TB:sha256:378265a7dc9a0424a4b7e49eb82cd9681fad487026765368d26904c0942ac86e:N8192",
+      "generation": "hypervolume_v1:9e281a1148c5f01568f1",
+      "sourceSha256": "de54f4e1e38c0d14e1688cd4a00f055b72da3fcb058d2415cdca9d4c3ed93d1e",
+      "sha256": "59461955c1e828e9de574776e3695fafc5c7655314c19ada93c46215d195f637",
+      "path": "2026_04_GB_TB.json",
+      "home": {
+        "code": "TB",
+        "name": "Tampa Bay"
+      },
+      "away": {
+        "code": "GB",
+        "name": "Green Bay"
+      },
+      "issueAt": "2026-10-01T12:04:32+00:00",
+      "season": 2026,
+      "week": 4,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_04_IND_WAS",
+      "worldRef": "hypervolume-world:4a2fb18c4746021eb85bee614ba1947c81107abd736bd8b3ded14b6737848149",
+      "populationRef": "population:2026_04_IND_WAS:sha256:a28d661241c3b113599ec0191e3d399c2e8d6f6fe28c4fe3b42b9c4950c59fc1:N8192",
+      "generation": "hypervolume_v1:a8d35d0e83b72214fb9b",
+      "sourceSha256": "4a2fb18c4746021eb85bee614ba1947c81107abd736bd8b3ded14b6737848149",
+      "sha256": "9ecc40be9fc03e7c7a4629c8119dd042f7ebd488a1019b1d4d34cb4fd1647a59",
+      "path": "2026_04_IND_WAS.json",
+      "home": {
+        "code": "WAS",
+        "name": "Washington"
+      },
+      "away": {
+        "code": "IND",
+        "name": "Indianapolis"
+      },
+      "issueAt": "2026-10-01T12:05:31+00:00",
+      "season": 2026,
+      "week": 4,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_04_JAX_CIN",
+      "worldRef": "hypervolume-world:9c8008d999fb514a72eff24892ecb24a249c7340d2db4308c9776bb60fc83548",
+      "populationRef": "population:2026_04_JAX_CIN:sha256:e0012c1ceca1f7e34d22a0ec66abe57461563d931834c827327e760e83bc23a6:N8192",
+      "generation": "hypervolume_v1:ef7fb58656d09eab901f",
+      "sourceSha256": "9c8008d999fb514a72eff24892ecb24a249c7340d2db4308c9776bb60fc83548",
+      "sha256": "fecc39ab87ef2602e4b2ac521e1298d38aab331840bf8b0d7816128d310d9cb6",
+      "path": "2026_04_JAX_CIN.json",
+      "home": {
+        "code": "CIN",
+        "name": "Cincinnati"
+      },
+      "away": {
+        "code": "JAX",
+        "name": "Jacksonville"
+      },
+      "issueAt": "2026-10-01T12:06:31+00:00",
+      "season": 2026,
+      "week": 4,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_04_KC_LV",
+      "worldRef": "hypervolume-world:b962f6622ee2a5966edec87e183e5f863214d64bc404f53d91df5db41325b9d9",
+      "populationRef": "population:2026_04_KC_LV:sha256:3ea00919113cf235e98f347de31560fed70d84c0d6bd7821a7d958283819eeb0:N8192",
+      "generation": "hypervolume_v1:898c3dd3eb7fd6a5a1db",
+      "sourceSha256": "b962f6622ee2a5966edec87e183e5f863214d64bc404f53d91df5db41325b9d9",
+      "sha256": "d29b88dd50cfa45bdeccca2362bb6b0189c3cb80341845021bbc7cbb7240f6df",
+      "path": "2026_04_KC_LV.json",
+      "home": {
+        "code": "LV",
+        "name": "Las Vegas"
+      },
+      "away": {
+        "code": "KC",
+        "name": "Kansas City"
+      },
+      "issueAt": "2026-10-01T12:07:33+00:00",
+      "season": 2026,
+      "week": 4,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_04_LAC_SEA",
+      "worldRef": "hypervolume-world:a3a1ea7d819c24055a507e1bfe4107c777e1d709d49ccfd41f4375ae1e9611e2",
+      "populationRef": "population:2026_04_LAC_SEA:sha256:baa766693e2964a3e40b5a46fa2f9539c683bb685ee0b079bcd8d442ddaec8f7:N8192",
+      "generation": "hypervolume_v1:ac8360527cf94ffae622",
+      "sourceSha256": "a3a1ea7d819c24055a507e1bfe4107c777e1d709d49ccfd41f4375ae1e9611e2",
+      "sha256": "cbd24742fbcb07497c641be4dbfed9bfff64ff43e12f1f5b4b1807e2fdfb26b5",
+      "path": "2026_04_LAC_SEA.json",
+      "home": {
+        "code": "SEA",
+        "name": "Seattle"
+      },
+      "away": {
+        "code": "LAC",
+        "name": "Los Angeles Chargers"
+      },
+      "issueAt": "2026-10-01T12:08:34+00:00",
+      "season": 2026,
+      "week": 4,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_04_LA_PHI",
+      "worldRef": "hypervolume-world:3df840376974efaeec8d6dc8823118c5be49a75bf9d00ec34a4093f7580e37da",
+      "populationRef": "population:2026_04_LA_PHI:sha256:7d024c4828a4f234cd1b3f36726fa3e3d2c2e559161fc5395ddccb699fe03ba2:N8192",
+      "generation": "hypervolume_v1:db93a3e9ddac3c800b7e",
+      "sourceSha256": "3df840376974efaeec8d6dc8823118c5be49a75bf9d00ec34a4093f7580e37da",
+      "sha256": "33ac255bb0a02622a3ad43b13633d87c03b916db0d26cc9ed5cda09ec71eef38",
+      "path": "2026_04_LA_PHI.json",
+      "home": {
+        "code": "PHI",
+        "name": "Philadelphia"
+      },
+      "away": {
+        "code": "LA",
+        "name": "Los Angeles"
+      },
+      "issueAt": "2026-10-01T12:09:34+00:00",
+      "season": 2026,
+      "week": 4,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_04_MIA_MIN",
+      "worldRef": "hypervolume-world:99ed0ad49fe6b0eb366068907daea7b8d72046751b6999cdb80f5462eac40a13",
+      "populationRef": "population:2026_04_MIA_MIN:sha256:c4c5347e9cb065b35e63bee8e612f46de67876df562e38f0ce3630bb206b88b1:N8192",
+      "generation": "hypervolume_v1:bca6867e6a03d8e820d0",
+      "sourceSha256": "99ed0ad49fe6b0eb366068907daea7b8d72046751b6999cdb80f5462eac40a13",
+      "sha256": "82b8f0b5fcd6245b295fc17ba26ad081e49fcc7db42bf6dc256b6b4906734c84",
+      "path": "2026_04_MIA_MIN.json",
+      "home": {
+        "code": "MIN",
+        "name": "Minnesota"
+      },
+      "away": {
+        "code": "MIA",
+        "name": "Miami"
+      },
+      "issueAt": "2026-10-01T12:10:35+00:00",
+      "season": 2026,
+      "week": 4,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_04_NE_BUF",
+      "worldRef": "hypervolume-world:6117bb6c7ace274085851f5f8ac6628f2e1bc6bda3f0a20e682aefdc0b21bfd6",
+      "populationRef": "population:2026_04_NE_BUF:sha256:56b60d5c45f92f832b1412c1a0ef54cef1bb91d6e6a5786b1464c5aeb641d2d2:N8192",
+      "generation": "hypervolume_v1:a84039ad91b76a22eb38",
+      "sourceSha256": "6117bb6c7ace274085851f5f8ac6628f2e1bc6bda3f0a20e682aefdc0b21bfd6",
+      "sha256": "c3ffb7b772b475402c2b17abe9b2f74879e59432dc8a4b8e2a3c32eb272874d4",
+      "path": "2026_04_NE_BUF.json",
+      "home": {
+        "code": "BUF",
+        "name": "Buffalo"
+      },
+      "away": {
+        "code": "NE",
+        "name": "New England"
+      },
+      "issueAt": "2026-10-01T12:11:35+00:00",
+      "season": 2026,
+      "week": 4,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_04_NYJ_CHI",
+      "worldRef": "hypervolume-world:d54edb260fb398d1031f6411b0f7c891b556b9f3e8af07257dbdb272d49d6d8a",
+      "populationRef": "population:2026_04_NYJ_CHI:sha256:54cdc6de73ab391098f7d6c1d9041df785f28c054824df8b0ba760c76bcfbf23:N8192",
+      "generation": "hypervolume_v1:0df699148b5d831e1697",
+      "sourceSha256": "d54edb260fb398d1031f6411b0f7c891b556b9f3e8af07257dbdb272d49d6d8a",
+      "sha256": "dd6400ff38bb769f4e709e891ebb1ceb49299347062862ff408421ba2ea25b47",
+      "path": "2026_04_NYJ_CHI.json",
+      "home": {
+        "code": "CHI",
+        "name": "Chicago"
+      },
+      "away": {
+        "code": "NYJ",
+        "name": "New York Jets"
+      },
+      "issueAt": "2026-10-01T12:12:35+00:00",
+      "season": 2026,
+      "week": 4,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_04_PIT_CLE",
+      "worldRef": "hypervolume-world:96e86336eb67c5e22f9c705887ce7c12ae4cb92411b3798a4d9e43feb35713b9",
+      "populationRef": "population:2026_04_PIT_CLE:sha256:f794c3cbaaabceaa09c9693dcb097558a0eaad66b848283a714a3b38a046cf3c:N8192",
+      "generation": "hypervolume_v1:626ec46e33cf2590c07e",
+      "sourceSha256": "96e86336eb67c5e22f9c705887ce7c12ae4cb92411b3798a4d9e43feb35713b9",
+      "sha256": "6452d883b17750747581e59ac1ad69ccd70de17a697218bde6a065461c19390a",
+      "path": "2026_04_PIT_CLE.json",
+      "home": {
+        "code": "CLE",
+        "name": "Cleveland"
+      },
+      "away": {
+        "code": "PIT",
+        "name": "Pittsburgh"
+      },
+      "issueAt": "2026-10-01T12:13:37+00:00",
+      "season": 2026,
+      "week": 4,
+      "N": 8192,
+      "display": 512
+    },
+    {
+      "gameId": "2026_04_TEN_BAL",
+      "worldRef": "hypervolume-world:11f790dab8c5cb42c4195caa1542e7d4b1cc73dd0532bf7a7b74e5adcf05fc6f",
+      "populationRef": "population:2026_04_TEN_BAL:sha256:e8acf39597f65d726f59ea9fc3c498c9b95c4ac82ce1f0378c0996af8a01758f:N8192",
+      "generation": "hypervolume_v1:0486c4334a2cb50b97e8",
+      "sourceSha256": "11f790dab8c5cb42c4195caa1542e7d4b1cc73dd0532bf7a7b74e5adcf05fc6f",
+      "sha256": "01dbbcfdab5841dae0f7b966db6035dc581eee098a53c3127984d5a164e849e2",
+      "path": "2026_04_TEN_BAL.json",
+      "home": {
+        "code": "BAL",
+        "name": "Baltimore"
+      },
+      "away": {
+        "code": "TEN",
+        "name": "Tennessee"
+      },
+      "issueAt": "2026-10-01T12:14:38+00:00",
+      "season": 2026,
+      "week": 4,
+      "N": 8192,
+      "display": 512
+    }
+  ]
+}

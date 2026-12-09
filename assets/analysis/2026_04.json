@@ -1,0 +1,1935 @@
+{
+ "object": "QuantlayWeekAnalysisV1",
+ "season": 2026,
+ "week": 4,
+ "generatedAt": "2026-09-30T13:38:30.682474+00:00",
+ "writer": {
+  "name": "the Desk",
+  "model": "nemotron-3.5-lightning",
+  "promptSha256": "88ae0a1171fb5d75f5e6d243d1520beeada0127a6d02f350100a424072d4b19e"
+ },
+ "sources": [
+  {
+   "kind": "reading",
+   "gameId": "2026_04_PIT_CLE",
+   "sha256": "5d8c4af5412b651973f7d07a23df8f23ad60499e8d8db1d175919af37eb7fbf1"
+  },
+  {
+   "kind": "reading",
+   "gameId": "2026_04_IND_WAS",
+   "sha256": "d65471deb33bebbfa76cebac7805a803b4167dc28ade24e92136a8bffa116006"
+  },
+  {
+   "kind": "reading",
+   "gameId": "2026_04_ARI_NYG",
+   "sha256": "fbae869e975fd00b726f3fcd17dbfb8a3484f3136e4620427d49f318d4684a68"
+  },
+  {
+   "kind": "reading",
+   "gameId": "2026_04_DAL_HOU",
+   "sha256": "6780a73aed006fc1eeb1ff7f42b57e07aafce33d6576303e6729b01341d80cbb"
+  },
+  {
+   "kind": "reading",
+   "gameId": "2026_04_GB_TB",
+   "sha256": "2a449723e8a251e8ba43f4bd490c27ea33593a2749ff2b0a7d262a11b486add6"
+  },
+  {
+   "kind": "reading",
+   "gameId": "2026_04_JAX_CIN",
+   "sha256": "3e90570dd75ebaf8e33dc781f719d6fb2e834dc02a901ef698aaae14bf7907a9"
+  },
+  {
+   "kind": "reading",
+   "gameId": "2026_04_LA_PHI",
+   "sha256": "883411ef8f27d948302888560f46d463b681a900da70fafb7b4dfb3836d18ede"
+  },
+  {
+   "kind": "reading",
+   "gameId": "2026_04_NE_BUF",
+   "sha256": "3ded22fe589ea84e929a5339d8f282e4bfadcc86594c188c825b4d3a66f701e2"
+  },
+  {
+   "kind": "reading",
+   "gameId": "2026_04_NYJ_CHI",
+   "sha256": "8d9498b30556f361ce48940ed0c906861d2e92446a1fd804aabee5087e3543b8"
+  },
+  {
+   "kind": "reading",
+   "gameId": "2026_04_TEN_BAL",
+   "sha256": "49a3410155f6cadb47579205426ca33a0b4bbc333c23c313f640901e5469ff6e"
+  },
+  {
+   "kind": "reading",
+   "gameId": "2026_04_MIA_MIN",
+   "sha256": "683ac044b6c904c99d75d8f590c21007eb3a196c2dd059ebec07dc503119c764"
+  },
+  {
+   "kind": "reading",
+   "gameId": "2026_04_DEN_SF",
+   "sha256": "14677f8c0a439e1c7d17c2e32e8442a69393cf5cdb677bcce5df0997fbfb4582"
+  },
+  {
+   "kind": "reading",
+   "gameId": "2026_04_KC_LV",
+   "sha256": "1828d357245b89968e904441258364133802dca68d33c96a35cda10fe5ce5c45"
+  },
+  {
+   "kind": "reading",
+   "gameId": "2026_04_LAC_SEA",
+   "sha256": "20cc177a143a8b2b3243c9b5d4424ac3003eca866c5306c1e64f5486d70a5fc8"
+  },
+  {
+   "kind": "reading",
+   "gameId": "2026_04_DET_CAR",
+   "sha256": "20279b9d323120bd33738161bcc83b541ec37c92655a80b38347a4441ff7d00d"
+  },
+  {
+   "kind": "reading",
+   "gameId": "2026_04_ATL_NO",
+   "sha256": "64b5888a66ee4ba3695e43c6ae7b7d53e86aa9a3204ba1c3ab69ac01df5e1979"
+  }
+ ],
+ "headline": "Week 4: Cardinals at Giants is the coin flip, the Bills the heaviest favourite",
+ "dek": "16 games. Closest: Cardinals at Giants, Cardinals win 52 in 100 sims. Heaviest favourite: Bills win 81 in 100 sims.",
+ "sections": [
+  {
+   "gameId": "2026_04_PIT_CLE",
+   "kicker": "Thursday \u00b7 PIT at CLE",
+   "facts": [
+    {
+     "kind": "win",
+     "team": "PIT",
+     "label": "Steelers win",
+     "value": 43,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "win",
+     "team": "CLE",
+     "label": "Browns win",
+     "value": 57,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "total",
+     "label": "Total, middle of the worlds",
+     "value": 40.0,
+     "unit": "points"
+    },
+    {
+     "kind": "overtime",
+     "label": "Overtime",
+     "value": 4,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "boardSpread",
+     "team": "PIT",
+     "label": "Board spread, PIT",
+     "value": -2.5,
+     "unit": "line"
+    },
+    {
+     "kind": "boardTotal",
+     "label": "Board total",
+     "value": 38.5,
+     "unit": "line"
+    },
+    {
+     "kind": "clock",
+     "team": "PIT",
+     "player": "Aaron Rodgers",
+     "playerId": "00-0023459",
+     "label": "Aaron Rodgers, half his throws out by",
+     "value": 2.43,
+     "unit": "seconds",
+     "quick": 52,
+     "leagueQuick": 49
+    },
+    {
+     "kind": "clock",
+     "team": "CLE",
+     "player": "Deshaun Watson",
+     "playerId": "00-0033537",
+     "label": "Deshaun Watson, half his throws out by",
+     "value": 2.59,
+     "unit": "seconds",
+     "quick": 46,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Patrick Graham",
+      "seconds": 0.03,
+      "completion": 2.5,
+      "meetings": 1
+     }
+    },
+    {
+     "kind": "prop",
+     "propId": "RUSH_YARDS:00-0033537",
+     "playerId": "00-0033537",
+     "player": "Deshaun Watson",
+     "team": "CLE",
+     "position": "QB",
+     "words": "rush yards",
+     "side": "under",
+     "per100": 89,
+     "label": "Deshaun Watson rush yards",
+     "value": 29.5,
+     "unit": "under 89 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "PASS_TOUCHDOWNS:00-0033537",
+     "playerId": "00-0033537",
+     "player": "Deshaun Watson",
+     "team": "CLE",
+     "position": "QB",
+     "words": "touchdown passes",
+     "side": "over",
+     "per100": 77,
+     "label": "Deshaun Watson touchdown passes",
+     "value": 0.5,
+     "unit": "over 77 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "PASS_TOUCHDOWNS:00-0023459",
+     "playerId": "00-0023459",
+     "player": "Aaron Rodgers",
+     "team": "PIT",
+     "position": "QB",
+     "words": "touchdown passes",
+     "side": "under",
+     "per100": 68,
+     "label": "Aaron Rodgers touchdown passes",
+     "value": 1.5,
+     "unit": "under 68 in 100"
+    }
+   ],
+   "state": "ahead",
+   "title": "Watson's rush line and the Browns' half lead",
+   "body": [
+    "Deshaun Watson's 29.5 rush-yard line sits as the sharpest prop on the sheet, with the under hitting 89 times in 100 simulations. The data shows about 2.7 carries expected for the Browns quarterback, an 8.0-a-game average this season that keeps his legs largely off the stat sheet. That volume floor makes the under a play the script demands, especially when the Browns' script leans on a half-time advantage.",
+    "The board's script tilts toward Cleveland building that lead before the break. 'CLE lead at half' hits in 40 of 100 sims, and in those games Cleveland wins 85 while Pittsburgh wins only 15. When the Browns hold that 21-19 middle-score edge at the interval, the over on Watson's touchdown passes at 0.5 becomes a live option, hitting 88 in 100 when the lead is established. Rodgers' 1.5 touchdown line sits on the other side, with the under hitting 68 in 100 overall and climbing to 80 when Pittsburgh trails. The script writes itself: Browns build the half-time cushion, Watson stays within his carry limit, and the passing totals flow from the lead.",
+    "Pittsburgh's offense faces a Browns defense ranked 23 against the run and 20 against the pass, a matchup that limits the Steelers' ground game even as their pass volume sits 35.1 expected targets against a 33.4 threshold. The edge in turnovers \u2014 Interceptions on 1.3 and 1.6 of 100 plays for Cleveland versus a league 1.2 \u2014 keeps the game within range, but the Browns' script of scoring first (53 of 100) and carrying it into the half gives them the composition edge the numbers demand."
+   ]
+  },
+  {
+   "gameId": "2026_04_IND_WAS",
+   "kicker": "Sunday \u00b7 IND at WAS",
+   "facts": [
+    {
+     "kind": "win",
+     "team": "IND",
+     "label": "Colts win",
+     "value": 43,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "win",
+     "team": "WAS",
+     "label": "Commanders win",
+     "value": 57,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "total",
+     "label": "Total, middle of the worlds",
+     "value": 47.0,
+     "unit": "points"
+    },
+    {
+     "kind": "overtime",
+     "label": "Overtime",
+     "value": 3,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "boardSpread",
+     "team": "IND",
+     "label": "Board spread, IND",
+     "value": -3.5,
+     "unit": "line"
+    },
+    {
+     "kind": "boardTotal",
+     "label": "Board total",
+     "value": 47.0,
+     "unit": "line"
+    },
+    {
+     "kind": "clock",
+     "team": "IND",
+     "player": "Daniel Jones",
+     "playerId": "00-0035710",
+     "label": "Daniel Jones, half his throws out by",
+     "value": 2.5,
+     "unit": "seconds",
+     "quick": 48,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Dan Quinn",
+      "seconds": -0.04,
+      "completion": -2.9,
+      "meetings": 4
+     }
+    },
+    {
+     "kind": "clock",
+     "team": "WAS",
+     "player": "Marcus Mariota",
+     "playerId": "00-0032268",
+     "label": "Marcus Mariota, half his throws out by",
+     "value": 2.52,
+     "unit": "seconds",
+     "quick": 48,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Lou Anarumo",
+      "seconds": 0.05,
+      "completion": -0.3,
+      "meetings": 1
+     }
+    },
+    {
+     "kind": "prop",
+     "propId": "RUSH_YARDS:00-0032268",
+     "playerId": "00-0032268",
+     "player": "Marcus Mariota",
+     "team": "WAS",
+     "position": "QB",
+     "words": "rush yards",
+     "side": "under",
+     "per100": 98,
+     "label": "Marcus Mariota rush yards",
+     "value": 30.5,
+     "unit": "under 98 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "RUSH_YARDS:00-0035710",
+     "playerId": "00-0035710",
+     "player": "Daniel Jones",
+     "team": "IND",
+     "position": "QB",
+     "words": "rush yards",
+     "side": "under",
+     "per100": 86,
+     "label": "Daniel Jones rush yards",
+     "value": 12.5,
+     "unit": "under 86 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "RECEIVING_YARDS:00-0038997",
+     "playerId": "00-0038997",
+     "player": "Josh Downs",
+     "team": "IND",
+     "position": "WR",
+     "words": "receiving yards",
+     "side": "under",
+     "per100": 69,
+     "label": "Josh Downs receiving yards",
+     "value": 65.5,
+     "unit": "under 69 in 100"
+    }
+   ],
+   "state": "ahead",
+   "title": "Mariota's clock and the Colts' run defense",
+   "body": [
+    "The Commanders lean on a quarterback clock that forces hurried throws, and the Colts' run defense cannot contain the expected volume, tipping the game toward Washington's script. With Marcus Mariota averaging 25.9 rush yards against a Colts unit allowing 141 a game, the under hits 98 in 100, while Daniel Jones's 12.5 rush line goes under 86 in 100 as the sims expect only 1.2 carries. The tipping point settles on the edge: Washington's run game matters a lot against a 29th-ranked front, and the script 'WAS lead at half' wins 86 in 100 when it materializes, flipping the board from a close affair to a Commanders victory."
+   ]
+  },
+  {
+   "gameId": "2026_04_ARI_NYG",
+   "kicker": "Sunday \u00b7 ARI at NYG",
+   "facts": [
+    {
+     "kind": "win",
+     "team": "ARI",
+     "label": "Cardinals win",
+     "value": 52,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "win",
+     "team": "NYG",
+     "label": "Giants win",
+     "value": 48,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "total",
+     "label": "Total, middle of the worlds",
+     "value": 40.0,
+     "unit": "points"
+    },
+    {
+     "kind": "overtime",
+     "label": "Overtime",
+     "value": 4,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "boardSpread",
+     "team": "ARI",
+     "label": "Board spread, ARI",
+     "value": -1.5,
+     "unit": "line"
+    },
+    {
+     "kind": "boardTotal",
+     "label": "Board total",
+     "value": 44.5,
+     "unit": "line"
+    },
+    {
+     "kind": "clock",
+     "team": "ARI",
+     "player": "Jacoby Brissett",
+     "playerId": "00-0033119",
+     "label": "Jacoby Brissett, half his throws out by",
+     "value": 2.62,
+     "unit": "seconds",
+     "quick": 42,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Dennard Wilson",
+      "seconds": -0.1,
+      "completion": 2.3,
+      "meetings": 1
+     }
+    },
+    {
+     "kind": "clock",
+     "team": "NYG",
+     "player": "Jameis Winston",
+     "playerId": "00-0031503",
+     "label": "Jameis Winston, half his throws out by",
+     "value": 2.53,
+     "unit": "seconds",
+     "quick": 47,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Nick Rallis",
+      "seconds": 0.01,
+      "completion": 3.3,
+      "meetings": 0
+     }
+    }
+   ],
+   "state": "ahead",
+   "title": "Winston's first-half edge and the Giants' board climb",
+   "body": [
+    "The Giants' script leans on their home field and a quarterback who has faced this defense zero times. Jameis Winston starts for New York and the numbers say the Cardinals' offense will struggle to finish drives \u2014 they score a touchdown on 21 of 100 chances while the Giants manage 18. The middle sits at 20\u201120, and the script 'ARI lead at half' fires in 37 of 100 sims, a scenario where the Giants win only 17 times but the Cardinals take 83. That means when the Cardinals hold the edge at the break, the game usually ends with Arizona pulling away, but the Giants still win nearly one in five of those half\u2011time looks.",
+    "The tipping point shifts toward the visitors if they strike first. 'Cardinals score first' appears in 51 of 100 sims, and in those games the Giants win 34 while Arizona wins 65. That gives the Cardinals a clear edge when they get on the board early, but the Giants' home\u2011field script still lingers \u2014 'NYG lead at half' happens in 34 of 100 sims, a pattern where New York wins 82 of those cases and Arizona only 18. The board lists the Cardinals as 1.5\u2011point favourites with a total of 44.5, and the middle of 40 suggests a game that lands in the low\u201140s rather than a shootout.",
+    "Pace is the other variable. The Giants run 74 plays compared to the Cardinals' 65, a workload that keeps the contest closer than the point spread might indicate. Winston's clock is quick \u2014 half his throws exit by 2.53 seconds \u2014 and that speed could offset the Cardinals' defensive rankings, which sit 26th against the run and 23rd against the pass. Briss"
+   ]
+  },
+  {
+   "gameId": "2026_04_DAL_HOU",
+   "kicker": "Sunday \u00b7 DAL at HOU",
+   "facts": [
+    {
+     "kind": "win",
+     "team": "DAL",
+     "label": "Cowboys win",
+     "value": 63,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "win",
+     "team": "HOU",
+     "label": "Texans win",
+     "value": 37,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "total",
+     "label": "Total, middle of the worlds",
+     "value": 47.0,
+     "unit": "points"
+    },
+    {
+     "kind": "overtime",
+     "label": "Overtime",
+     "value": 3,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "boardSpread",
+     "team": "HOU",
+     "label": "Board spread, HOU",
+     "value": -2.5,
+     "unit": "line"
+    },
+    {
+     "kind": "boardTotal",
+     "label": "Board total",
+     "value": 48.0,
+     "unit": "line"
+    },
+    {
+     "kind": "clock",
+     "team": "DAL",
+     "player": "Dak Prescott",
+     "playerId": "00-0033077",
+     "label": "Dak Prescott, half his throws out by",
+     "value": 2.6,
+     "unit": "seconds",
+     "quick": 44,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Matt Burke",
+      "seconds": 0.0,
+      "completion": -1.4,
+      "meetings": 0
+     }
+    },
+    {
+     "kind": "clock",
+     "team": "HOU",
+     "player": "C.J. Stroud",
+     "playerId": "00-0039163",
+     "label": "C.J. Stroud, half his throws out by",
+     "value": 2.53,
+     "unit": "seconds",
+     "quick": 46,
+     "leagueQuick": 49
+    },
+    {
+     "kind": "prop",
+     "propId": "RUSH_YARDS:00-0033077",
+     "playerId": "00-0033077",
+     "player": "Dak Prescott",
+     "team": "DAL",
+     "position": "QB",
+     "words": "rush yards",
+     "side": "under",
+     "per100": 92,
+     "label": "Dak Prescott rush yards",
+     "value": 10.5,
+     "unit": "under 92 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "RUSH_YARDS:00-0039163",
+     "playerId": "00-0039163",
+     "player": "C.J. Stroud",
+     "team": "HOU",
+     "position": "QB",
+     "words": "rush yards",
+     "side": "under",
+     "per100": 90,
+     "label": "C.J. Stroud rush yards",
+     "value": 11.5,
+     "unit": "under 90 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "RECEIVING_YARDS:00-0036554",
+     "playerId": "00-0036554",
+     "player": "Nico Collins",
+     "team": "HOU",
+     "position": "WR",
+     "words": "receiving yards",
+     "side": "under",
+     "per100": 76,
+     "label": "Nico Collins receiving yards",
+     "value": 74.5,
+     "unit": "under 76 in 100"
+    }
+   ],
+   "state": "ahead",
+   "title": "Prescott's air attack against a soft secondary",
+   "body": [
+    "The Cowboys lean on Prescott's passing volume, and the Texans' secondary ranks 25th against the pass, which opens the field for Prescott to target the middle of the zone. Prescott's line sits at 286.5 pass-plus-rush yards, and the under hits 74 in 100 sims because dropbacks stay around 36.3 a game, well below the 37.1 he averaged last season; the sims project about 34.0 total yards from that reduced workload. On the other side, Stroud faces a Cowboys defense that allows 31st-ranked run pressure but ranks 9th against the pass, and his own line at 286.5 sees the under hit 74 in 100 sims as the sims expect roughly 34.0 yards from his limited carry volume. The script leans toward Dallas building a half-time lead, which happens in 45 of 100 sims and sees the Cowboys win 88 of those games, while the Texans' script of leading at the break occurs in only 28 of 100 and flips to a Texans win just 25 in 100 of the time."
+   ]
+  },
+  {
+   "gameId": "2026_04_GB_TB",
+   "kicker": "Sunday \u00b7 GB at TB",
+   "facts": [
+    {
+     "kind": "win",
+     "team": "GB",
+     "label": "Packers win",
+     "value": 56,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "win",
+     "team": "TB",
+     "label": "Buccaneers win",
+     "value": 44,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "total",
+     "label": "Total, middle of the worlds",
+     "value": 47.0,
+     "unit": "points"
+    },
+    {
+     "kind": "overtime",
+     "label": "Overtime",
+     "value": 4,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "boardSpread",
+     "team": "GB",
+     "label": "Board spread, GB",
+     "value": -4.0,
+     "unit": "line"
+    },
+    {
+     "kind": "boardTotal",
+     "label": "Board total",
+     "value": 39.5,
+     "unit": "line"
+    },
+    {
+     "kind": "clock",
+     "team": "GB",
+     "player": "Jordan Love",
+     "playerId": "00-0036264",
+     "label": "Jordan Love, half his throws out by",
+     "value": 2.56,
+     "unit": "seconds",
+     "quick": 46,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Todd Bowles",
+      "seconds": -0.07,
+      "completion": -0.7,
+      "meetings": 1
+     }
+    },
+    {
+     "kind": "prop",
+     "propId": "RUSH_YARDS:00-0036264",
+     "playerId": "00-0036264",
+     "player": "Jordan Love",
+     "team": "GB",
+     "position": "QB",
+     "words": "rush yards",
+     "side": "under",
+     "per100": 84,
+     "label": "Jordan Love rush yards",
+     "value": 4.5,
+     "unit": "under 84 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "PASS_RUSH_YARDS:00-0041251",
+     "playerId": "00-0041251",
+     "player": "Jalon Daniels",
+     "team": "TB",
+     "position": "QB",
+     "words": "pass + rush yards",
+     "side": "under",
+     "per100": 82,
+     "label": "Jalon Daniels pass + rush yards",
+     "value": 211.5,
+     "unit": "under 82 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "RECEIVING_YARDS:00-0039361",
+     "playerId": "00-0039361",
+     "player": "Bucky Irving",
+     "team": "TB",
+     "position": "RB",
+     "words": "receiving yards",
+     "side": "over",
+     "per100": 80,
+     "label": "Bucky Irving receiving yards",
+     "value": 12.5,
+     "unit": "over 80 in 100"
+    }
+   ],
+   "state": "ahead",
+   "title": "Jordan Love under 4.5 rush yards: 84 in 100",
+   "body": [
+    "Jordan Love faces a Todd Bowles defense that forces every passer to release 0.07 seconds faster and complete 0.7 fewer throws in 100 attempts. The Packers offense runs 57.6 plays and converts touchdowns on 26 of 100 drives, while the Buccaneers offense averages 43.5 plays and scores on 21. That clock disparity means Love gets the ball out quicker than most, but Bowles's unit thrives on speed, so the Packers' finishing edge becomes the difference in a game where the middle predicts a 23\u201324 final.",
+    "The script that flips the script is Jordan Love reaching 250 passing yards, which happens in 44 of 100 simulations and flips the win probability to 69 for Green Bay. When Love hits that number, the Packers' volume passing attack overwhelms a Buccaneers defense ranked 14th against the pass, while the visitors' own 35.9 expected targets clear their 33.4 threshold. Love's 2.56-second average release time sits just above the league's 2.5-second mark, and the sims expect him to stay ahead of the clock enough to hit the over on his yardage total.",
+    "The board leans Green Bay at minus 4.0, and the script 'GB lead at half' hits in 40 of 100 simulations, giving the Packers an 86 in 100 win rate in those scenarios. The tipping point of 'Packers score first' carries even heavier weight at 68 in 100, while the Buccaneers' run defense \u2014 ranked 28th \u2014 cannot stop a rushing attack that averages 6.4 expected carries. The game turns on whether Love can sustain the clock advantage into the second half, because the Packers' 26 in 100 touchdown rate on drives outpaces the league average of 22 and the Buccaneers' 2"
+   ]
+  },
+  {
+   "gameId": "2026_04_JAX_CIN",
+   "kicker": "Sunday \u00b7 JAX at CIN",
+   "facts": [
+    {
+     "kind": "win",
+     "team": "JAX",
+     "label": "Jaguars win",
+     "value": 47,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "win",
+     "team": "CIN",
+     "label": "Bengals win",
+     "value": 53,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "total",
+     "label": "Total, middle of the worlds",
+     "value": 48.0,
+     "unit": "points"
+    },
+    {
+     "kind": "overtime",
+     "label": "Overtime",
+     "value": 3,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "boardSpread",
+     "team": "CIN",
+     "label": "Board spread, CIN",
+     "value": -2.5,
+     "unit": "line"
+    },
+    {
+     "kind": "boardTotal",
+     "label": "Board total",
+     "value": 51.5,
+     "unit": "line"
+    },
+    {
+     "kind": "clock",
+     "team": "JAX",
+     "player": "Trevor Lawrence",
+     "playerId": "00-0036971",
+     "label": "Trevor Lawrence, half his throws out by",
+     "value": 2.4,
+     "unit": "seconds",
+     "quick": 52,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Al Golden",
+      "seconds": 0.1,
+      "completion": 2.3,
+      "meetings": 1
+     }
+    },
+    {
+     "kind": "clock",
+     "team": "CIN",
+     "player": "Joe Burrow",
+     "playerId": "00-0036442",
+     "label": "Joe Burrow, half his throws out by",
+     "value": 2.3,
+     "unit": "seconds",
+     "quick": 60,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Anthony Campanile",
+      "seconds": -0.12,
+      "completion": -2.1,
+      "meetings": 1
+     }
+    },
+    {
+     "kind": "prop",
+     "propId": "PASS_YARDS:00-0036971",
+     "playerId": "00-0036971",
+     "player": "Trevor Lawrence",
+     "team": "JAX",
+     "position": "QB",
+     "words": "pass yards",
+     "side": "under",
+     "per100": 72,
+     "label": "Trevor Lawrence pass yards",
+     "value": 263.5,
+     "unit": "under 72 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "RECEIVING_YARDS:00-0038606",
+     "playerId": "00-0038606",
+     "player": "Parker Washington",
+     "team": "JAX",
+     "position": "WR",
+     "words": "receiving yards",
+     "side": "under",
+     "per100": 68,
+     "label": "Parker Washington receiving yards",
+     "value": 72.5,
+     "unit": "under 68 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "RUSH_ATTEMPTS:00-0040719",
+     "playerId": "00-0040719",
+     "player": "Bhayshul Tuten",
+     "team": "JAX",
+     "position": "RB",
+     "words": "carries",
+     "side": "under",
+     "per100": 67,
+     "label": "Bhayshul Tuten carries",
+     "value": 13.5,
+     "unit": "under 67 in 100"
+    }
+   ],
+   "state": "ahead",
+   "title": "Trevor Lawrence's clean pocket and the Jaguars' fourth-quarter swing",
+   "body": [
+    "The Jaguars lean on a quarterback who stays clean. Trevor Lawrence faces a sack on 3.3 of 100 plays, a rate well below the league average of 4.0, and his clock releases balls 2.4 seconds after the snap, keeping drives alive. That protection opens the pass game: the sims expect 32.2 dropbacks, well under his 35.3 average last season, and the line sits at 263.5 yards with the under hitting 72 in 100. On the other side, Joe Burrow will be forced quicker, with half his throws leaving in 2.3 seconds against a defense that ranks 22 against the pass.",
+    "The script favors the Bengals early, but the Jaguars answer late. Cincinnati leads at half in 39 of 100 simulations, winning 83 of those, while Jacksonville leads in 34, winning 81. The tipping point shifts when the Jaguars score first, a 50\u2011of\u2011100 outcome that gives them a 60\u201140 win edge. If the Bengals strike first, they win 66 of 100. The middle score sits at Bengals 24, Jaguars 23, and the total of 48 at the midpoint leaves room for a fourth\u2011quarter push from the visitors.",
+    "The prop that stands out is Bhayshul Tuten on the ground. His carry line sits at 13.5, with the under hitting 67 in 100, but the sims project about 11.6 carries, a number that falls beneath the threshold of 24.3 the Bengals have set. The Jaguars' run game faces a front that ranks 8 against the run, and Tuten's average of 8.2 carries over the last three games supports the lean toward the under."
+   ]
+  },
+  {
+   "gameId": "2026_04_LA_PHI",
+   "kicker": "Sunday \u00b7 LA at PHI",
+   "facts": [
+    {
+     "kind": "win",
+     "team": "LA",
+     "label": "Rams win",
+     "value": 41,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "win",
+     "team": "PHI",
+     "label": "Eagles win",
+     "value": 59,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "total",
+     "label": "Total, middle of the worlds",
+     "value": 47.0,
+     "unit": "points"
+    },
+    {
+     "kind": "overtime",
+     "label": "Overtime",
+     "value": 3,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "boardSpread",
+     "team": "LA",
+     "label": "Board spread, LA",
+     "value": -3.0,
+     "unit": "line"
+    },
+    {
+     "kind": "boardTotal",
+     "label": "Board total",
+     "value": 43.0,
+     "unit": "line"
+    },
+    {
+     "kind": "clock",
+     "team": "LA",
+     "player": "Matthew Stafford",
+     "playerId": "00-0026498",
+     "label": "Matthew Stafford, half his throws out by",
+     "value": 2.5,
+     "unit": "seconds",
+     "quick": 49,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Vic Fangio",
+      "seconds": 0.03,
+      "completion": -1.4,
+      "meetings": 9
+     }
+    },
+    {
+     "kind": "clock",
+     "team": "PHI",
+     "player": "Jalen Hurts",
+     "playerId": "00-0036389",
+     "label": "Jalen Hurts, half his throws out by",
+     "value": 2.53,
+     "unit": "seconds",
+     "quick": 47,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Chris Shula",
+      "seconds": -0.01,
+      "completion": -0.4,
+      "meetings": 3
+     }
+    },
+    {
+     "kind": "prop",
+     "propId": "RUSH_ATTEMPTS:00-0036389",
+     "playerId": "00-0036389",
+     "player": "Jalen Hurts",
+     "team": "PHI",
+     "position": "QB",
+     "words": "carries",
+     "side": "under",
+     "per100": 90,
+     "label": "Jalen Hurts carries",
+     "value": 5.5,
+     "unit": "under 90 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "RUSH_YARDS:00-0036389",
+     "playerId": "00-0036389",
+     "player": "Jalen Hurts",
+     "team": "PHI",
+     "position": "QB",
+     "words": "rush yards",
+     "side": "under",
+     "per100": 90,
+     "label": "Jalen Hurts rush yards",
+     "value": 24.5,
+     "unit": "under 90 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "RUSH_ATTEMPTS:00-0034844",
+     "playerId": "00-0034844",
+     "player": "Saquon Barkley",
+     "team": "PHI",
+     "position": "RB",
+     "words": "carries",
+     "side": "under",
+     "per100": 73,
+     "label": "Saquon Barkley carries",
+     "value": 18.5,
+     "unit": "under 73 in 100"
+    }
+   ],
+   "state": "ahead",
+   "title": "Stafford's 250-yard gauntlet and the Rams' red-zone edge",
+   "body": [
+    "The Rams' Matthew Stafford finds his rhythm early against a defense that has yielded 250 or more passing yards in 45 of 100 simulations, a number that leans toward the Eagles' opportunistic secondary. The script that favors the Eagles most is one where Philadelphia builds a half-time lead, occurring in 43 of 100 simulations and resulting in an 87-13 win percentage for the Birds. Stafford's comfort against Vic Fangio's unit \u2014 where every passer completes 1.4 fewer attempts in 100 snaps \u2014 gives the Rams a punching chance, but the Eagles' rush defense, ranked 25th, limits what the Rams can generate on the ground, keeping the game in a script where the visitors stay within striking distance."
+   ]
+  },
+  {
+   "gameId": "2026_04_NE_BUF",
+   "kicker": "Sunday \u00b7 NE at BUF",
+   "facts": [
+    {
+     "kind": "win",
+     "team": "NE",
+     "label": "Patriots win",
+     "value": 18,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "win",
+     "team": "BUF",
+     "label": "Bills win",
+     "value": 81,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "total",
+     "label": "Total, middle of the worlds",
+     "value": 50.0,
+     "unit": "points"
+    },
+    {
+     "kind": "overtime",
+     "label": "Overtime",
+     "value": 2,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "boardSpread",
+     "team": "BUF",
+     "label": "Board spread, BUF",
+     "value": -6.5,
+     "unit": "line"
+    },
+    {
+     "kind": "boardTotal",
+     "label": "Board total",
+     "value": 48.5,
+     "unit": "line"
+    },
+    {
+     "kind": "clock",
+     "team": "NE",
+     "player": "Drake Maye",
+     "playerId": "00-0039851",
+     "label": "Drake Maye, half his throws out by",
+     "value": 2.5,
+     "unit": "seconds",
+     "quick": 48,
+     "leagueQuick": 49
+    },
+    {
+     "kind": "clock",
+     "team": "BUF",
+     "player": "Josh Allen",
+     "playerId": "00-0034857",
+     "label": "Josh Allen, half his throws out by",
+     "value": 2.63,
+     "unit": "seconds",
+     "quick": 44,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Zak Kuhr",
+      "seconds": 0.04,
+      "completion": -0.4,
+      "meetings": 2
+     }
+    },
+    {
+     "kind": "prop",
+     "propId": "RUSH_YARDS:00-0039851",
+     "playerId": "00-0039851",
+     "player": "Drake Maye",
+     "team": "NE",
+     "position": "QB",
+     "words": "rush yards",
+     "side": "under",
+     "per100": 96,
+     "label": "Drake Maye rush yards",
+     "value": 26.5,
+     "unit": "under 96 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "RUSH_ATTEMPTS:00-0039851",
+     "playerId": "00-0039851",
+     "player": "Drake Maye",
+     "team": "NE",
+     "position": "QB",
+     "words": "carries",
+     "side": "under",
+     "per100": 95,
+     "label": "Drake Maye carries",
+     "value": 5.5,
+     "unit": "under 95 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "RUSH_ATTEMPTS:00-0034857",
+     "playerId": "00-0034857",
+     "player": "Josh Allen",
+     "team": "BUF",
+     "position": "QB",
+     "words": "carries",
+     "side": "under",
+     "per100": 86,
+     "label": "Josh Allen carries",
+     "value": 7.5,
+     "unit": "under 86 in 100"
+    }
+   ],
+   "state": "ahead",
+   "title": "Bills hold 81 of 100 worlds",
+   "body": [
+    "The Patriots' offense struggles to sustain drives against a Bills defense that forces quick throws, leaving Drake Maye with just 1.0 expected carries and a 26.5 rush-yard line that hits under 96 in 100 sims. With Josh Allen enjoying a clean pocket where 44 in 100 passes leave before 2.5 seconds and the Patriots' offensive line already showing a 0.4 completion drop against Zak Kuhr's schemes, New England can rarely convert on third down, making the Bills' early-score script (62 in 100) the tipping point that flips the game's script."
+   ]
+  },
+  {
+   "gameId": "2026_04_NYJ_CHI",
+   "kicker": "Sunday \u00b7 NYJ at CHI",
+   "facts": [
+    {
+     "kind": "win",
+     "team": "NYJ",
+     "label": "Jets win",
+     "value": 33,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "win",
+     "team": "CHI",
+     "label": "Bears win",
+     "value": 66,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "total",
+     "label": "Total, middle of the worlds",
+     "value": 46.0,
+     "unit": "points"
+    },
+    {
+     "kind": "overtime",
+     "label": "Overtime",
+     "value": 3,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "boardSpread",
+     "team": "CHI",
+     "label": "Board spread, CHI",
+     "value": -3.5,
+     "unit": "line"
+    },
+    {
+     "kind": "boardTotal",
+     "label": "Board total",
+     "value": 43.0,
+     "unit": "line"
+    },
+    {
+     "kind": "clock",
+     "team": "NYJ",
+     "player": "Geno Smith",
+     "playerId": "00-0030565",
+     "label": "Geno Smith, half his throws out by",
+     "value": 2.5,
+     "unit": "seconds",
+     "quick": 48,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Dennis Allen",
+      "seconds": 0.05,
+      "completion": -2.0,
+      "meetings": 3
+     }
+    }
+   ],
+   "state": "ahead",
+   "title": "Bears hold 66 of 100 worlds",
+   "body": [
+    "The half-time script sets the tone early: Bears lead at half in 49 of 100 sims, and when that lead holds, Chicago wins 89 of those 100. Jets manage a lead in only 26 of 100, and even then New York takes the victory just 72 times. The tipping point favors the home side \u2014 Bears score first in 56 of 100 and convert those into wins 77 times, while a Jets first-score flips the game only 46 of 100. Williams operates within a clock that ranks among the slower in the league, getting rid of passes after 2.5 seconds on just 48 of 100 attempts, and every drive against Allen\u2019s defense costs the Jets two completions they would normally make. Chicago\u2019s run game sits at 26.7 expected carries against a 24.3 threshold, pushing past it more often than not, while the Bears offense converts touchdowns on 25 of 100 drives \u2014 a rate that outpaces New York\u2019s 20 and the league average of 22. The half ends with the Bears in control, and that advantage is the primary engine behind their overall win percentage."
+   ]
+  },
+  {
+   "gameId": "2026_04_TEN_BAL",
+   "kicker": "Sunday \u00b7 TEN at BAL",
+   "facts": [
+    {
+     "kind": "win",
+     "team": "TEN",
+     "label": "Titans win",
+     "value": 20,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "win",
+     "team": "BAL",
+     "label": "Ravens win",
+     "value": 80,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "total",
+     "label": "Total, middle of the worlds",
+     "value": 48.0,
+     "unit": "points"
+    },
+    {
+     "kind": "overtime",
+     "label": "Overtime",
+     "value": 3,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "boardSpread",
+     "team": "BAL",
+     "label": "Board spread, BAL",
+     "value": -11.5,
+     "unit": "line"
+    },
+    {
+     "kind": "boardTotal",
+     "label": "Board total",
+     "value": 43.5,
+     "unit": "line"
+    },
+    {
+     "kind": "clock",
+     "team": "TEN",
+     "player": "Cam Ward",
+     "playerId": "00-0040676",
+     "label": "Cam Ward, half his throws out by",
+     "value": 2.5,
+     "unit": "seconds",
+     "quick": 47,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Jesse Minter",
+      "seconds": -0.06,
+      "completion": -2.6,
+      "meetings": 1
+     }
+    },
+    {
+     "kind": "clock",
+     "team": "BAL",
+     "player": "Lamar Jackson",
+     "playerId": "00-0034796",
+     "label": "Lamar Jackson, half his throws out by",
+     "value": 2.6,
+     "unit": "seconds",
+     "quick": 44,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Robert Saleh",
+      "seconds": -0.0,
+      "completion": 0.3,
+      "meetings": 1
+     }
+    },
+    {
+     "kind": "prop",
+     "propId": "PASS_YARDS:00-0034796",
+     "playerId": "00-0034796",
+     "player": "Lamar Jackson",
+     "team": "BAL",
+     "position": "QB",
+     "words": "pass yards",
+     "side": "under",
+     "per100": 74,
+     "label": "Lamar Jackson pass yards",
+     "value": 243.5,
+     "unit": "under 74 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "PASS_TOUCHDOWNS:00-0040676",
+     "playerId": "00-0040676",
+     "player": "Cam Ward",
+     "team": "TEN",
+     "position": "QB",
+     "words": "touchdown passes",
+     "side": "over",
+     "per100": 72,
+     "label": "Cam Ward touchdown passes",
+     "value": 0.5,
+     "unit": "over 72 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "PASS_TOUCHDOWNS:00-0034796",
+     "playerId": "00-0034796",
+     "player": "Lamar Jackson",
+     "team": "BAL",
+     "position": "QB",
+     "words": "touchdown passes",
+     "side": "over",
+     "per100": 61,
+     "label": "Lamar Jackson touchdown passes",
+     "value": 1.5,
+     "unit": "over 61 in 100"
+    }
+   ],
+   "state": "ahead",
+   "title": "Ravens score first, and the game turns",
+   "body": [
+    "The Ravens win 80 in 100 sims with a cleaner pocket and more finished drives, while the Titans manage only 20. Lamar Jackson should be sacked 3.3 of 100 plays against a Titans defense ranking 24 against the run, and the Titans score a touchdown on just 18 of 100 drives against the Ravens' 30. The script 'BAL lead at half' hits 59 of 100 sims with Baltimore winning 94 of those, and the tipping point 'Ravens score first' cashes 61 in 100 with the Ravens winning 86. Cam Ward's pass line sits at 186.5 with the over hitting 55 in 100, but the Titans' 31.0 dropbacks this season sit above the 33.4 threshold while Jackson faces a Ravens defense ranking 19 against the pass."
+   ]
+  },
+  {
+   "gameId": "2026_04_MIA_MIN",
+   "kicker": "Sunday \u00b7 MIA at MIN",
+   "facts": [
+    {
+     "kind": "win",
+     "team": "MIA",
+     "label": "Dolphins win",
+     "value": 29,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "win",
+     "team": "MIN",
+     "label": "Vikings win",
+     "value": 71,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "total",
+     "label": "Total, middle of the worlds",
+     "value": 47.0,
+     "unit": "points"
+    },
+    {
+     "kind": "overtime",
+     "label": "Overtime",
+     "value": 3,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "boardSpread",
+     "team": "MIN",
+     "label": "Board spread, MIN",
+     "value": -11.0,
+     "unit": "line"
+    },
+    {
+     "kind": "boardTotal",
+     "label": "Board total",
+     "value": 38.5,
+     "unit": "line"
+    },
+    {
+     "kind": "clock",
+     "team": "MIA",
+     "player": "Malik Willis",
+     "playerId": "00-0038128",
+     "label": "Malik Willis, half his throws out by",
+     "value": 2.4,
+     "unit": "seconds",
+     "quick": 54,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Brian Flores",
+      "seconds": -0.05,
+      "completion": -0.5,
+      "meetings": 1
+     }
+    },
+    {
+     "kind": "clock",
+     "team": "MIN",
+     "player": "Kyler Murray",
+     "playerId": "00-0035228",
+     "label": "Kyler Murray, half his throws out by",
+     "value": 2.4,
+     "unit": "seconds",
+     "quick": 55,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Jeff Hafley",
+      "seconds": 0.02,
+      "completion": 3.0,
+      "meetings": 1
+     }
+    }
+   ],
+   "state": "ahead",
+   "title": "MIN lead at half is the script, 52 of 100 sims",
+   "body": [
+    "The Vikings win 71 in 100 sims: they finish more drives with touchdowns and the Dolphins start Malik Willis."
+   ]
+  },
+  {
+   "gameId": "2026_04_DEN_SF",
+   "kicker": "Sunday \u00b7 DEN at SF",
+   "facts": [
+    {
+     "kind": "win",
+     "team": "DEN",
+     "label": "Broncos win",
+     "value": 21,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "win",
+     "team": "SF",
+     "label": "49ers win",
+     "value": 78,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "total",
+     "label": "Total, middle of the worlds",
+     "value": 50.0,
+     "unit": "points"
+    },
+    {
+     "kind": "overtime",
+     "label": "Overtime",
+     "value": 3,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "boardSpread",
+     "team": "SF",
+     "label": "Board spread, SF",
+     "value": -2.5,
+     "unit": "line"
+    },
+    {
+     "kind": "boardTotal",
+     "label": "Board total",
+     "value": 48.5,
+     "unit": "line"
+    },
+    {
+     "kind": "clock",
+     "team": "DEN",
+     "player": "Bo Nix",
+     "playerId": "00-0039732",
+     "label": "Bo Nix, half his throws out by",
+     "value": 2.6,
+     "unit": "seconds",
+     "quick": 41,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Raheem Morris",
+      "seconds": -0.06,
+      "completion": -0.8,
+      "meetings": 0
+     }
+    },
+    {
+     "kind": "clock",
+     "team": "SF",
+     "player": "Brock Purdy",
+     "playerId": "00-0037834",
+     "label": "Brock Purdy, half his throws out by",
+     "value": 2.6,
+     "unit": "seconds",
+     "quick": 42,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Vance Joseph",
+      "seconds": -0.07,
+      "completion": 0.3,
+      "meetings": 1
+     }
+    },
+    {
+     "kind": "prop",
+     "propId": "RUSH_YARDS:00-0037834",
+     "playerId": "00-0037834",
+     "player": "Brock Purdy",
+     "team": "SF",
+     "position": "QB",
+     "words": "rush yards",
+     "side": "under",
+     "per100": 92,
+     "label": "Brock Purdy rush yards",
+     "value": 16.5,
+     "unit": "under 92 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "RUSH_YARDS:00-0039732",
+     "playerId": "00-0039732",
+     "player": "Bo Nix",
+     "team": "DEN",
+     "position": "QB",
+     "words": "rush yards",
+     "side": "under",
+     "per100": 87,
+     "label": "Bo Nix rush yards",
+     "value": 20.5,
+     "unit": "under 87 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "PASS_TOUCHDOWNS:00-0037834",
+     "playerId": "00-0037834",
+     "player": "Brock Purdy",
+     "team": "SF",
+     "position": "QB",
+     "words": "touchdown passes",
+     "side": "over",
+     "per100": 72,
+     "label": "Brock Purdy touchdown passes",
+     "value": 1.5,
+     "unit": "over 72 in 100"
+    }
+   ],
+   "state": "ahead",
+   "title": "49ers hold 78 of 100 worlds",
+   "body": [
+    "The Broncos defense ranks 30th against the run, and the 49ers' quarterback has a rush line of 16.5 yards with under hitting 92 in 100 sims, a number driven by 3.3 carries a game this season. Purdy averages 22.6 yards on the ground, and the board leans toward the 49ers finishing drives at a touchdown rate of 32 in 100, well above the league 22, making the under the lean of the script."
+   ]
+  },
+  {
+   "gameId": "2026_04_KC_LV",
+   "kicker": "Sunday \u00b7 KC at LV",
+   "facts": [
+    {
+     "kind": "win",
+     "team": "KC",
+     "label": "Chiefs win",
+     "value": 59,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "win",
+     "team": "LV",
+     "label": "Raiders win",
+     "value": 41,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "total",
+     "label": "Total, middle of the worlds",
+     "value": 49.0,
+     "unit": "points"
+    },
+    {
+     "kind": "overtime",
+     "label": "Overtime",
+     "value": 3,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "boardSpread",
+     "team": "KC",
+     "label": "Board spread, KC",
+     "value": -4.5,
+     "unit": "line"
+    },
+    {
+     "kind": "boardTotal",
+     "label": "Board total",
+     "value": 47.5,
+     "unit": "line"
+    },
+    {
+     "kind": "clock",
+     "team": "KC",
+     "player": "Patrick Mahomes",
+     "playerId": "00-0033873",
+     "label": "Patrick Mahomes, half his throws out by",
+     "value": 2.52,
+     "unit": "seconds",
+     "quick": 48,
+     "leagueQuick": 49
+    },
+    {
+     "kind": "clock",
+     "team": "LV",
+     "player": "Kirk Cousins",
+     "playerId": "00-0029604",
+     "label": "Kirk Cousins, half his throws out by",
+     "value": 2.6,
+     "unit": "seconds",
+     "quick": 43,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Steve Spagnuolo",
+      "seconds": 0.01,
+      "completion": -1.4,
+      "meetings": 7
+     }
+    },
+    {
+     "kind": "prop",
+     "propId": "RUSH_YARDS:00-0038134",
+     "playerId": "00-0038134",
+     "player": "Kenneth Walker III",
+     "team": "KC",
+     "position": "RB",
+     "words": "rush yards",
+     "side": "under",
+     "per100": 66,
+     "label": "Kenneth Walker III rush yards",
+     "value": 90.5,
+     "unit": "under 66 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "PASS_TOUCHDOWNS:00-0033873",
+     "playerId": "00-0033873",
+     "player": "Patrick Mahomes",
+     "team": "KC",
+     "position": "QB",
+     "words": "touchdown passes",
+     "side": "over",
+     "per100": 60,
+     "label": "Patrick Mahomes touchdown passes",
+     "value": 1.5,
+     "unit": "over 60 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "RUSH_YARDS:00-0040122",
+     "playerId": "00-0040122",
+     "player": "Ashton Jeanty",
+     "team": "LV",
+     "position": "RB",
+     "words": "rush yards",
+     "side": "under",
+     "per100": 54,
+     "label": "Ashton Jeanty rush yards",
+     "value": 60.5,
+     "unit": "under 54 in 100"
+    }
+   ],
+   "state": "ahead",
+   "title": "Walker's 90.5 yards and the Chiefs' edge",
+   "body": [
+    "Kenneth Walker III faces a 90.5-yard line with the under hitting 66 times in 100 simulations. The sims expect about 16.8 carries for the Chiefs' back, well below his 21.7 a game this season, and the Raiders' run defense ranks 19th, giving Mahomes and the Chiefs' offense plenty of opportunities to control the clock. Patrick Mahomes's touchdown line sits at 1.5, with the over hitting 60 in 100 when the Chiefs lead at half and 44 when they trail, reflecting the script where KC holds a 43-of-100 half\u2011lead advantage."
+   ]
+  },
+  {
+   "gameId": "2026_04_LAC_SEA",
+   "kicker": "Sunday \u00b7 LAC at SEA",
+   "facts": [
+    {
+     "kind": "win",
+     "team": "LAC",
+     "label": "Chargers win",
+     "value": 36,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "win",
+     "team": "SEA",
+     "label": "Seahawks win",
+     "value": 63,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "total",
+     "label": "Total, middle of the worlds",
+     "value": 44.0,
+     "unit": "points"
+    },
+    {
+     "kind": "overtime",
+     "label": "Overtime",
+     "value": 4,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "boardSpread",
+     "team": "SEA",
+     "label": "Board spread, SEA",
+     "value": -7.0,
+     "unit": "line"
+    },
+    {
+     "kind": "boardTotal",
+     "label": "Board total",
+     "value": 42.5,
+     "unit": "line"
+    },
+    {
+     "kind": "clock",
+     "team": "LAC",
+     "player": "Justin Herbert",
+     "playerId": "00-0036355",
+     "label": "Justin Herbert, half his throws out by",
+     "value": 2.6,
+     "unit": "seconds",
+     "quick": 44,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Mike Macdonald",
+      "seconds": 0.0,
+      "completion": -1.2,
+      "meetings": 1
+     }
+    },
+    {
+     "kind": "clock",
+     "team": "SEA",
+     "player": "Sam Darnold",
+     "playerId": "00-0034869",
+     "label": "Sam Darnold, half his throws out by",
+     "value": 2.63,
+     "unit": "seconds",
+     "quick": 41,
+     "leagueQuick": 49
+    },
+    {
+     "kind": "prop",
+     "propId": "PASS_TOUCHDOWNS:00-0036355",
+     "playerId": "00-0036355",
+     "player": "Justin Herbert",
+     "team": "LAC",
+     "position": "QB",
+     "words": "touchdown passes",
+     "side": "over",
+     "per100": 75,
+     "label": "Justin Herbert touchdown passes",
+     "value": 0.5,
+     "unit": "over 75 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "RUSH_YARDS:00-0038797",
+     "playerId": "00-0038797",
+     "player": "Emanuel Wilson",
+     "team": "SEA",
+     "position": "RB",
+     "words": "rush yards",
+     "side": "under",
+     "per100": 71,
+     "label": "Emanuel Wilson rush yards",
+     "value": 42.5,
+     "unit": "under 71 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "RECEPTIONS:00-0039793",
+     "playerId": "00-0039793",
+     "player": "AJ Barner",
+     "team": "SEA",
+     "position": "TE",
+     "words": "catches",
+     "side": "under",
+     "per100": 68,
+     "label": "AJ Barner catches",
+     "value": 3.5,
+     "unit": "under 68 in 100"
+    }
+   ],
+   "state": "ahead",
+   "title": "Seahawks score first, and the game turns",
+   "body": [
+    "The Seahawks' early lead sets the script, but the Chargers' second-half surge flips the board. With Sam Darnold's clock keeping drives alive and Seattle's pass defense ranked last, Justin Herbert climbs toward 250 yards as the game opens up. The script 'LAC lead at half' appears in 27 of 100 sims, and when it hits, Chargers win 75 \u2014 a tipping point that pushes the total over 42.5. Expect Herbert to clear 0.5 touchdown passes and Omarion Hampton to exceed 46.5 rush yards, while Emanuel Wilson falls under 42.5 on the ground."
+   ]
+  },
+  {
+   "gameId": "2026_04_DET_CAR",
+   "kicker": "Sunday \u00b7 DET at CAR",
+   "facts": [
+    {
+     "kind": "win",
+     "team": "DET",
+     "label": "Lions win",
+     "value": 60,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "win",
+     "team": "CAR",
+     "label": "Panthers win",
+     "value": 39,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "total",
+     "label": "Total, middle of the worlds",
+     "value": 50.0,
+     "unit": "points"
+    },
+    {
+     "kind": "overtime",
+     "label": "Overtime",
+     "value": 3,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "boardSpread",
+     "team": "DET",
+     "label": "Board spread, DET",
+     "value": -3.5,
+     "unit": "line"
+    },
+    {
+     "kind": "boardTotal",
+     "label": "Board total",
+     "value": 50.5,
+     "unit": "line"
+    },
+    {
+     "kind": "clock",
+     "team": "DET",
+     "player": "Jared Goff",
+     "playerId": "00-0033106",
+     "label": "Jared Goff, half his throws out by",
+     "value": 2.6,
+     "unit": "seconds",
+     "quick": 42,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Ejiro Evero",
+      "seconds": -0.01,
+      "completion": 0.8,
+      "meetings": 1
+     }
+    },
+    {
+     "kind": "clock",
+     "team": "CAR",
+     "player": "Bryce Young",
+     "playerId": "00-0039150",
+     "label": "Bryce Young, half his throws out by",
+     "value": 2.5,
+     "unit": "seconds",
+     "quick": 49,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Kelvin Sheppard",
+      "seconds": 0.08,
+      "completion": -1.6,
+      "meetings": 0
+     }
+    },
+    {
+     "kind": "prop",
+     "propId": "RECEIVING_YARDS:00-0037240",
+     "playerId": "00-0037240",
+     "player": "Jameson Williams",
+     "team": "DET",
+     "position": "WR",
+     "words": "receiving yards",
+     "side": "under",
+     "per100": 71,
+     "label": "Jameson Williams receiving yards",
+     "value": 50.5,
+     "unit": "under 71 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "INTERCEPTIONS:00-0033106",
+     "playerId": "00-0033106",
+     "player": "Jared Goff",
+     "team": "DET",
+     "position": "QB",
+     "words": "interceptions thrown",
+     "side": "under",
+     "per100": 70,
+     "label": "Jared Goff interceptions thrown",
+     "value": 0.5,
+     "unit": "under 70 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "RECEIVING_YARDS:00-0040124",
+     "playerId": "00-0040124",
+     "player": "Tetairoa McMillan",
+     "team": "CAR",
+     "position": "WR",
+     "words": "receiving yards",
+     "side": "under",
+     "per100": 70,
+     "label": "Tetairoa McMillan receiving yards",
+     "value": 70.5,
+     "unit": "under 70 in 100"
+    }
+   ],
+   "state": "ahead",
+   "title": "DET lead at half is the script, 44 of 100 sims",
+   "body": [
+    "The Lions' offense leans on the Panthers' 32nd-ranked pass defense, where every passer completes 1.6 fewer throws in 100 attempts against Kelvin Sheppard's unit. Bryce Young's clock releases half his throws after 2.5 seconds, but the Lions' defensive front still forces 0.08 seconds of delay on every dropback, keeping Young from rhythm. Goff counters with 42 of 100 passes leaving before 2.5 seconds, and the Panthers' 5th-ranked pass defense allows just 186 yards a game, yet the volume numbers favor Detroit: 36.7 expected targets against a 33.4 threshold, while Carolina sits at 37.7 expected targets against 33.4.",
+    "The half-time script leans on Detroit's 44 in 100 lead at half, a frequency that flips the game 86 to 13 in Lions' favor when they hold the edge. In the 30 of 100 sims where Carolina leads the break, the Panthers win 76 of those contests, but the tipping point 'Lions score first' sits at 54 in 100, giving Detroit the edge 71 to 29. Goff's touchdown line sits at 1.5 with over hitting 64 in 100, and when Detroit leads at half that number jumps to 77 in 100, while a trailing Goff drops to 48 in 100.",
+    "Jameson Williams' receiving prop sits at 50.5 yards with the under hitting 71 in 100, a line built on just 5.7 targets a game this season against a sim expectation of 4.6. Chuba Hubbard carries 16.5 with the under at 69 in 100, the Panthers expecting 13.9 carries against a"
+   ]
+  },
+  {
+   "gameId": "2026_04_ATL_NO",
+   "kicker": "Monday \u00b7 ATL at NO",
+   "facts": [
+    {
+     "kind": "win",
+     "team": "ATL",
+     "label": "Falcons win",
+     "value": 42,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "win",
+     "team": "NO",
+     "label": "Saints win",
+     "value": 57,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "total",
+     "label": "Total, middle of the worlds",
+     "value": 44.0,
+     "unit": "points"
+    },
+    {
+     "kind": "overtime",
+     "label": "Overtime",
+     "value": 4,
+     "unit": "in 100 sims"
+    },
+    {
+     "kind": "boardSpread",
+     "team": "NO",
+     "label": "Board spread, NO",
+     "value": -2.5,
+     "unit": "line"
+    },
+    {
+     "kind": "boardTotal",
+     "label": "Board total",
+     "value": 48.5,
+     "unit": "line"
+    },
+    {
+     "kind": "clock",
+     "team": "ATL",
+     "player": "Michael Penix Jr.",
+     "playerId": "00-0039917",
+     "label": "Michael Penix Jr., half his throws out by",
+     "value": 2.5,
+     "unit": "seconds",
+     "quick": 46,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Brandon Staley",
+      "seconds": 0.02,
+      "completion": -1.4,
+      "meetings": 0
+     }
+    },
+    {
+     "kind": "clock",
+     "team": "NO",
+     "player": "Tyler Shough",
+     "playerId": "00-0040743",
+     "label": "Tyler Shough, half his throws out by",
+     "value": 2.4,
+     "unit": "seconds",
+     "quick": 52,
+     "leagueQuick": 49,
+     "against": {
+      "name": "Jeff Ulbrich",
+      "seconds": 0.01,
+      "completion": -1.2,
+      "meetings": 2
+     }
+    },
+    {
+     "kind": "prop",
+     "propId": "PASS_TOUCHDOWNS:00-0039917",
+     "playerId": "00-0039917",
+     "player": "Michael Penix Jr.",
+     "team": "ATL",
+     "position": "QB",
+     "words": "touchdown passes",
+     "side": "under",
+     "per100": 66,
+     "label": "Michael Penix Jr. touchdown passes",
+     "value": 1.5,
+     "unit": "under 66 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "PASS_YARDS:00-0039917",
+     "playerId": "00-0039917",
+     "player": "Michael Penix Jr.",
+     "team": "ATL",
+     "position": "QB",
+     "words": "pass yards",
+     "side": "under",
+     "per100": 65,
+     "label": "Michael Penix Jr. pass yards",
+     "value": 224.5,
+     "unit": "under 65 in 100"
+    },
+    {
+     "kind": "prop",
+     "propId": "PASS_YARDS:00-0040743",
+     "playerId": "00-0040743",
+     "player": "Tyler Shough",
+     "team": "NO",
+     "position": "QB",
+     "words": "pass yards",
+     "side": "under",
+     "per100": 55,
+     "label": "Tyler Shough pass yards",
+     "value": 254.5,
+     "unit": "under 55 in 100"
+    }
+   ],
+   "state": "ahead",
+   "title": "Penix under 1.5 tds and the Saints' early edge",
+   "body": [
+    "The Saints' 52-in-100 script to score first sets the tone against a Falcons offense that ranks 27th against the pass. Michael Penix Jr. faces a defense that allows 129 rush yards per game, and the board leans New Orleans -2.5 with a total of 48.5. Penix's touchdown line sits at 1.5, and the under hits 66 in 100 sims; when the Falcons trail at half, that number jumps to 78 in 100, making the early Saints lead the primary reason to expect a quiet passing night.",
+    "The script 'NO lead at half' unfolds in 41 of 100 sims, and inside that scenario Saints win 86 while Falcons win just 14. Tyler Shough's 254.5 pass-yards line sits at under 55 in 100, with a middle of 242, and the Saints' 52-in-100 first-score edge means the board's favorite often builds a cushion before halftime. Penix's own volume \u2014 26.0 dropbacks a game this season, well below his 32.2 last-year average \u2014 further limits his chances to find the end zone against a Saints front that ranks 27th against the pass but 1st against the run.",
+    "Penix's under 224.5 passing yards hits 65 in 100 sims, a number reinforced by his 26.0 dropbacks versus the sims' expectation of 29.9. The Falcons' run game gets some room against a Saints defense that allows 48 yards per game on the ground, but the board's script and the early-score probability point to a Saints lead at the break, which historically slams the under on Penix's touchdown props and keeps"
+   ]
+  }
+ ]
+}

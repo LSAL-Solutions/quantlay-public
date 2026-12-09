@@ -1,0 +1,234 @@
+{
+  "auditDate": "2026-09-18",
+  "kind": "READ_ONLY_IMPLEMENTATION_AUDIT",
+  "sourceRepository": "/home/leoc619/state-trace-sports",
+  "sourceCommit": "4387b979e2fe6aa8c2ee0699b769ff920bc4119b",
+  "installedThreeVersion": "0.171.0",
+  "sourceTests": {
+    "passed": 34,
+    "failed": 0,
+    "files": [
+      "originalUIAlignment.test.mjs",
+      "scene.test.mjs",
+      "pathsLedger.test.mjs",
+      "signature.test.mjs",
+      "gameExpansion.test.mjs",
+      "pathFamilies.test.mjs"
+    ]
+  },
+  "currentBundles": [
+    {
+      "gameId": "2026_01_ARI_LAC",
+      "bundleSha256": "8e1060926579951f7f50caf00d6fc34c761d4fd4eef6cbd93423b7905ed95219",
+      "bytes": 1113588,
+      "N": 8192,
+      "display": 512,
+      "stationsPerPath": 5,
+      "terminalPathsClamped": 49,
+      "pathsWithAnyStationClamped": 55
+    },
+    {
+      "gameId": "2026_01_ATL_PIT",
+      "bundleSha256": "f8951af8c534c70d955079b30ac3ddaf32ba23751ddbdad869778f893c293ec7",
+      "bytes": 1118066,
+      "N": 8192,
+      "display": 512,
+      "stationsPerPath": 5,
+      "terminalPathsClamped": 27,
+      "pathsWithAnyStationClamped": 36
+    },
+    {
+      "gameId": "2026_01_BAL_IND",
+      "bundleSha256": "29da7028f26b6c45e0f010530dba914987d2367cd769ef3dd5a9a4791de062b5",
+      "bytes": 1134803,
+      "N": 8192,
+      "display": 512,
+      "stationsPerPath": 5,
+      "terminalPathsClamped": 34,
+      "pathsWithAnyStationClamped": 39
+    },
+    {
+      "gameId": "2026_01_BUF_HOU",
+      "bundleSha256": "1fa3d59b738c55e11186ac3f6dcf531cc6d5d710df8a98b7de9fde2bf170b2d1",
+      "bytes": 1136043,
+      "N": 8192,
+      "display": 512,
+      "stationsPerPath": 5,
+      "terminalPathsClamped": 43,
+      "pathsWithAnyStationClamped": 48
+    },
+    {
+      "gameId": "2026_01_CHI_CAR",
+      "bundleSha256": "bcddb8044d1bb9186596f01e556b9c64b9e16b60e106fb39fb1958588a6dc1a2",
+      "bytes": 1122480,
+      "N": 8192,
+      "display": 512,
+      "stationsPerPath": 5,
+      "terminalPathsClamped": 18,
+      "pathsWithAnyStationClamped": 19
+    },
+    {
+      "gameId": "2026_01_CLE_JAX",
+      "bundleSha256": "c3e80332d306ada252760e1efb1fefe077dd3c65fe76394fafb2d400b63c1c3e",
+      "bytes": 1126233,
+      "N": 8192,
+      "display": 512,
+      "stationsPerPath": 5,
+      "terminalPathsClamped": 33,
+      "pathsWithAnyStationClamped": 35
+    },
+    {
+      "gameId": "2026_01_DAL_NYG",
+      "bundleSha256": "f581c6192b15ffacb86e72116bbd5988f509a34640eef2f66f4290f31609626c",
+      "bytes": 1132478,
+      "N": 8192,
+      "display": 512,
+      "stationsPerPath": 5,
+      "terminalPathsClamped": 26,
+      "pathsWithAnyStationClamped": 27
+    },
+    {
+      "gameId": "2026_01_DEN_KC",
+      "bundleSha256": "53fc08f8297d5310a888daccf15b771798ec6a996ac2773d28e4b68233be16c1",
+      "bytes": 1120438,
+      "N": 8192,
+      "display": 512,
+      "stationsPerPath": 5,
+      "terminalPathsClamped": 45,
+      "pathsWithAnyStationClamped": 51
+    },
+    {
+      "gameId": "2026_01_GB_MIN",
+      "bundleSha256": "4257092b6550e3f0f71c73d88c87dcdcd597ad51f797ab58ede82c71c73bd19b",
+      "bytes": 1126294,
+      "N": 8192,
+      "display": 512,
+      "stationsPerPath": 5,
+      "terminalPathsClamped": 33,
+      "pathsWithAnyStationClamped": 34
+    },
+    {
+      "gameId": "2026_01_MIA_LV",
+      "bundleSha256": "6a15c8e58c89e78de509ff11a8e5b0822c51e692bffbb1a3240ae849c9df86ad",
+      "bytes": 1131180,
+      "N": 8192,
+      "display": 512,
+      "stationsPerPath": 5,
+      "terminalPathsClamped": 20,
+      "pathsWithAnyStationClamped": 20
+    },
+    {
+      "gameId": "2026_01_NE_SEA",
+      "bundleSha256": "16e171b05d12affc7aaf05b27924f37781117f1deda7a3a1f5e753f90169adde",
+      "bytes": 1132298,
+      "N": 8192,
+      "display": 512,
+      "stationsPerPath": 5,
+      "terminalPathsClamped": 35,
+      "pathsWithAnyStationClamped": 41
+    },
+    {
+      "gameId": "2026_01_NO_DET",
+      "bundleSha256": "9501221c4b8ef289898a4feedd8f251c46c658711599a9fbdc35c2e5328e4441",
+      "bytes": 1213977,
+      "N": 8192,
+      "display": 512,
+      "stationsPerPath": 5,
+      "terminalPathsClamped": 32,
+      "pathsWithAnyStationClamped": 34
+    },
+    {
+      "gameId": "2026_01_NYJ_TEN",
+      "bundleSha256": "60c7c31ef9ea50c4aa317eee5e543065cd19b240e3b781cba5c74bd4b11eb4f2",
+      "bytes": 1130519,
+      "N": 8192,
+      "display": 512,
+      "stationsPerPath": 5,
+      "terminalPathsClamped": 38,
+      "pathsWithAnyStationClamped": 42
+    },
+    {
+      "gameId": "2026_01_SF_LA",
+      "bundleSha256": "3c8222a02d10441d290441a23fa2f7f3798ee08bb87ce9b3d8b747dc306f0676",
+      "bytes": 1153240,
+      "N": 8192,
+      "display": 512,
+      "stationsPerPath": 5,
+      "terminalPathsClamped": 26,
+      "pathsWithAnyStationClamped": 28
+    },
+    {
+      "gameId": "2026_01_TB_CIN",
+      "bundleSha256": "2e70b8ee5d19432f155813b45d84721fcef941eb568f8bcbbe6264c73611737c",
+      "bytes": 1116346,
+      "N": 8192,
+      "display": 512,
+      "stationsPerPath": 5,
+      "terminalPathsClamped": 40,
+      "pathsWithAnyStationClamped": 43
+    },
+    {
+      "gameId": "2026_01_WAS_PHI",
+      "bundleSha256": "f5365b2e6b2a4762c2df2a7e3acdfdad97ad87e995ba08062a9f78a3e7eca326",
+      "bytes": 1125626,
+      "N": 8192,
+      "display": 512,
+      "stationsPerPath": 5,
+      "terminalPathsClamped": 24,
+      "pathsWithAnyStationClamped": 26
+    }
+  ],
+  "thresholdChecks": {
+    "fieldsChecked": 1872,
+    "allMassesSumToOne": true,
+    "allMassesTimesNAreIntegerCounts": true
+  },
+  "legacyBundleCountsByN": {
+    "4096": 137,
+    "8192": 103
+  },
+  "example": {
+    "gameId": "2026_01_DEN_KC",
+    "issueAt": "2026-09-01T15:09:52+00:00",
+    "populationRef": "population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192",
+    "worldRef": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d",
+    "generation": "full_week_r3_v1:37a9bc8f7b90588e7205",
+    "productBettingProbabilityAuthorized": false,
+    "personnelScope": "PUBLISHED_FIXED_PERSONNEL_CONDITIONAL",
+    "rawOverAt42_5": {
+      "current": 0.411376953125,
+      "legacy": 0.3963623046875
+    },
+    "reads": [
+      {
+        "predicate": "total > 42.5",
+        "populationCount": 8192,
+        "matchingPopulationCount": 3370,
+        "populationMass": 0.411376953125,
+        "shownCount": 512,
+        "matchingShownCount": 215,
+        "shownFraction": 0.419921875
+      },
+      {
+        "predicate": "total > 47.5",
+        "populationCount": 8192,
+        "matchingPopulationCount": 2398,
+        "populationMass": 0.292724609375,
+        "shownCount": 512,
+        "matchingShownCount": 150,
+        "shownFraction": 0.29296875
+      }
+    ],
+    "totalSupport": {
+      "max": 206.0,
+      "min": 2.0
+    },
+    "totalDistinctValues": 133
+  },
+  "limitations": [
+    "No new Flutter card or browser bridge implemented.",
+    "No browser/device performance benchmark performed.",
+    "Mechanical playback service operations inspected in source, not exercised live.",
+    "No external news ingestion or inclusion receipt service verified."
+  ]
+}

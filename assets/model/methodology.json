@@ -1,0 +1,63 @@
+{
+  "object": "QuantlayMethodologyV1",
+  "sections": [
+    {
+      "h": "NOT A NEURAL NETWORK",
+      "p": [
+        "The engine is a frozen mechanical world. Typed, persistent team state is accumulated from observed play — strictly prior to issue time — and coupled into a game world. That world is then propagated forward under measured mechanics: inertia M, potential / restoring V, forcing F → Lagrangian → Hamiltonian → propagator U.",
+        "No weights are learned against outcomes. There is no gradient loop from results back into the world, no loss function on wins, no epoch. A generation is a physical run, not a fit."
+      ]
+    },
+    {
+      "h": "TRAINING EXISTS ONLY FOR SENSORS",
+      "p": [
+        "Like satellites reading a planet, the only fitted objects are instruments that observe the world: coverage and route sensors (the trailing κ-state), the calibration lanes (the V3 moneyline map, the 2024 total map), and the availability gates.",
+        "A sensor may be refit under seal. The world it observes is never re-tuned to make a sensor look better. Calibration is applied last and disclosed as a bias map — a correction for known distortion, never a claim of an edge."
+      ]
+    },
+    {
+      "h": "A WORLD THAT EVOLVES — NOT A BACKTEST",
+      "p": [
+        "Each generation is sealed with its seeds and its code hash. New observations advance the state along one feedback path: realized game → new typed observations → next persistent team state. Nothing is re-run to look better in hindsight.",
+        "Corrections create new lineages; sealed records are never rewritten. 2025 is spent as evidence. The only untouched population is the live 2026 lane — that is where any claim is finally adjudicated."
+      ]
+    },
+    {
+      "h": "EACH READ NAMES ITS POPULATION",
+      "p": [
+        "GAME-native reads share the GAME fan. Threshold fields read their own retained football-surface population. FM5 charts carry separate coupled-market populations. Sharing a matchup does not give these populations the same identity.",
+        "Joint events are counted on shared paths, never multiplied from marginals. A line is one read, P(Y > L), of a distribution that already exists. Toggling a leg lights the paths where it happens; it re-estimates nothing."
+      ]
+    },
+    {
+      "h": "HOW THIS DIFFERS FROM MONTE CARLO",
+      "p": [
+        "Classic Monte Carlo draws samples from an assumed distribution and stops at a sample count. Here the population is a propagated ensemble of lawful trajectories under measured mechanics, with adaptive weights — attention is where trajectory compute is spent, not a guess at the answer.",
+        "N is a compute budget; convergence is the scientific stopping rule: registered reads stable, distributional discrepancy stable, route masses stable, effective sample size sufficient, tails populated. Every seed schedule is frozen (1000 / 5000 / 9000 + index), so a generation reproduces bit for bit and a sealed check-set can be replayed exactly."
+      ]
+    },
+    {
+      "h": "WHAT NEVER ENTERS",
+      "p": [
+        "The retained 2025 generation keeps its external market comparison shell. A game with authoritative FM4/FM5 state has a separate market world joined to football by the served GAME propagator. Construction maturity and forecasting claim verdicts remain separate; a closed construction does not grant forecasting authority. Outcome labels never rewrite the retained world. Where an authority does not exist — a missing tensor, a cell below its support floor, a price that is not yet earned — the page says so instead of drawing something in its place."
+      ]
+    },
+    {
+      "h": "HOW A NUMBER EARNS ITS PLACE",
+      "p": [
+        "Strictly prior. Every trailing receipt (who gets the ball, run locations, route families, coverage cells) is built from plays that happened BEFORE the issue time of the world you are looking at. Nothing after kickoff leaks backward; a 2026 world carries 2025 forward only as a declared, weighted carry.",
+        "Floors, not interpolation. A charted cell is read only when it clears its registered support floor (6 targets per coverage cell, 20 carries per gap comb, 30 dropbacks, 4 per shell). Below the floor the page shows the count and withholds the read — “CONDITION EXISTS · RESULT NOT PROMOTED · SUPPORT BELOW FLOOR · n = 4 < 6”. A condition is never quietly widened to a nearer one to produce a prettier number.",
+        "Sealed generations and parity. A simulated population is sealed with its seeds and code hash; anything re-derived from it (the display paths, the per-path allocation, a user world in the Strategy Lab) must reproduce the sealed reads bit-for-bit or it is refused. Corrections are new lineages — a sealed record is never rewritten.",
+        "Retained history. A prior issue is that issue’s own retained document. Standing in it restores exactly what was served then; it is never recomputed with what is known now.",
+        "Calibration last, disclosed. A calibration map is fitted on a sealed check-set and applied as a transform on the read — the population never moves. Its resolution, reliability and support are shown beside it; it is a bias correction, never an edge claim.",
+        "Allocation, conserved. Per-path player allocation runs on the same sealed population (an observer records the engine; a registered Dirichlet law splits each path’s completions across the served committee) and every path’s parts sum exactly to its whole. It is marked development-only until it is judged on untouched 2026 games."
+      ]
+    },
+    {
+      "h": "THE WORDS ON THE PAGES",
+      "p": [
+        "measured (EARNED) — a quantity established by the program’s own gates, on data it did not fit to. fixed (FROZEN) — sealed and immutable; it can be superseded by a new lineage but never edited. from the model (SERVED) — read verbatim from a generated document; the browser only lights membership, it never computes a probability. not yet (OPEN) — the authority for this read does not exist yet; the page says so rather than inventing it. withheld — support exists but sits below its floor, so the read is not promoted. registered — a next step written into the program, with its own gates, awaiting a go. retained — a prior document kept exactly as it was served."
+      ]
+    }
+  ]
+}

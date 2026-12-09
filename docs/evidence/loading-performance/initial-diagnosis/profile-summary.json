@@ -1,0 +1,52 @@
+{
+  "before": {
+    "profileWallMs": 46557.672,
+    "leafSampleMs": {
+      "createImageBitmap": 31153.884000001435,
+      "(idle)": 4501.09599999999,
+      "(program)": 1339.612,
+      "": 458.8309999999993,
+      "getShaderParameter": 377.8620000000001,
+      "visitNode": 354.9419999999998,
+      "chanceAt$1": 307.29,
+      "(garbage collector)": 223.29000000000008,
+      "moveNext$0": 206.273,
+      "transferFromImageBitmap": 146.805,
+      "Ab": 134.60500000000005,
+      "call$1": 119.94600000000004,
+      "getInterceptor$": 99.89100000000005,
+      "_isTestViaProperty": 97.29599999999998,
+      "wasm-function[304]": 89.55600000000001,
+      "toSkPaint$1$defaultBlurTileMode": 86.816,
+      "paint$2": 81.59000000000003,
+      "update$1": 70.415,
+      "updateChild$3": 69.725,
+      "texImage2D": 69.19000000000001
+    }
+  },
+  "after": {
+    "profileWallMs": 24411.403,
+    "leafSampleMs": {
+      "createImageBitmap": 9801.026000000033,
+      "(idle)": 4262.745999999969,
+      "(program)": 1306.6570000000022,
+      "readPixels": 1235.9450000000018,
+      "getShaderParameter": 307.8330000000002,
+      "": 281.077,
+      "chanceAt$1": 252.72700000000012,
+      "visitNode": 247.674,
+      "transferFromImageBitmap": 233.35099999999986,
+      "(garbage collector)": 187.5830000000002,
+      "moveNext$0": 182.99200000000008,
+      "call$1": 122.11500000000011,
+      "_isTestViaProperty": 95.77700000000002,
+      "texImage2D": 81.543,
+      "getInterceptor$": 76.12499999999999,
+      "update$1": 71.482,
+      "$eq": 62.600999999999985,
+      "wasm-function[304]": 57.698999999999984,
+      "get$length": 56.927000000000014,
+      "_collection$_add$1": 55.466999999999985
+    }
+  }
+}

@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quantlay-backend"
+version = "0.1.0"
+description = "quantlay.world's backend: the domain, its Postgres, the workers that fill it, and the services the app calls."
+requires-python = ">=3.12"
+dependencies = [
+    "cryptography>=43",         # the session cookie (quantlay.accounts)
+    "httpx>=0.27",              # the sources (nflverse, ESPN, The Odds API, Open-Meteo), the engine, Stripe, the Desk
+    "nats-py>=2.9",             # the engine's observation lane (quantlay.live)
+    "psycopg[binary]>=3.2",     # Postgres (quantlay.data)
+    "psycopg-pool>=3.2",
+    "pyjwt[crypto]>=2.9",       # Auth0 tokens (quantlay.accounts)
+    "starlette>=0.40",          # the account service and the ticket reader's HTTP
+    "uvicorn>=0.30",
+]
+
+[project.scripts]
+quantlay-worker = "quantlay.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=0.24", "ruff==0.17.0"]
+pipeline = [                      # the producer pipeline (quantlay.pipeline): the `pipeline` image's, beside the above
+    "boto3>=1.35",                # the lake: stored odds reads on S3 (Garage)
+    "dagster==1.13.25",           # the code location (quantlay.pipeline.definitions); the platform's version
+    "dagster-k8s==0.29.25",       # the run pods are launched and configured by the platform's K8sRunLauncher
+    "dagster-postgres==0.29.25",  # and report to its Postgres
+    "pyarrow>=17",                # the frozen nflverse snapshots (parquet)
+    "sqlalchemy>=2.0.54,<2.1",    # Dagster's storage: 2.1 makes psycopg 3 (the backend's driver) the default for
+                                  # postgresql:// and dagster-postgres' `NOTIFY run_events, :id` is a syntax error there
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"quantlay.league" = ["data/*.json"]   # the venues table (sources.nflverse.VenueBook)
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["F", "E", "W", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501"]   # SQL and payloads read best on one line
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+pythonpath = ["src", "tests"]

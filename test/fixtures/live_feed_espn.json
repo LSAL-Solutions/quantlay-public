@@ -1,0 +1,62 @@
+{
+ "object": "QuantlayLiveFeedV1",
+ "lastSuccessAt": "2026-09-18T17:27:25.955Z",
+ "freshForSeconds": 90,
+ "healthy": true,
+ "reports": [],
+ "scores": [
+  {
+   "gameId": "2026_01_NE_SEA",
+   "season": 2026,
+   "away": "NE",
+   "home": "SEA",
+   "awayScore": 10,
+   "homeScore": 13,
+   "phase": "finalScore",
+   "status": "Final",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nfl/game/_/gameId/401872656/patriots-seahawks",
+   "updatedAt": "2026-09-10T00:20:00.000Z"
+  },
+  {
+   "gameId": "2026_01_SF_LA",
+   "season": 2026,
+   "away": "SF",
+   "home": "LA",
+   "awayScore": 27,
+   "homeScore": 7,
+   "phase": "finalScore",
+   "status": "Final",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nfl/game/_/gameId/401872657/49ers-rams",
+   "updatedAt": "2026-09-11T00:35:00.000Z"
+  },
+  {
+   "gameId": "2026_01_TB_CIN",
+   "season": 2026,
+   "away": "TB",
+   "home": "CIN",
+   "awayScore": 27,
+   "homeScore": 33,
+   "phase": "finalScore",
+   "status": "Final",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nfl/game/_/gameId/401872925/buccaneers-bengals",
+   "updatedAt": "2026-09-13T17:00:00.000Z"
+  },
+  {
+   "gameId": "2026_01_NO_DET",
+   "season": 2026,
+   "away": "NO",
+   "home": "DET",
+   "awayScore": 30,
+   "homeScore": 31,
+   "phase": "finalScore",
+   "status": "Final",
+   "source": "ESPN",
+   "url": "https://www.espn.com/nfl/game/_/gameId/401872923/saints-lions",
+   "updatedAt": "2026-09-13T17:00:00.000Z"
+  }
+ ],
+ "prices": []
+}

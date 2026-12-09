@@ -1,0 +1,16 @@
+FAM	den-kc	arch	o	offsetCap	Denver at Kansas City
+FAM	sf-la	asymmetric	x	roundOpposite	San Francisco at Los Angeles
+FAM	buf-mia	asymmetric	o	roundOpposite	Buffalo at Miami
+FAM	gb-chi	arch	x	offsetCap	Green Bay at Chicago
+FAM	bal-cin	arch	x	offsetCap	Baltimore at Cincinnati
+FAM	phi-dal	asymmetric	o	roundOpposite	Philadelphia at Dallas
+FAM	det-min	arch	o	offsetCap	Detroit at Minnesota
+FAM	nyj-ne	asymmetric	x	roundOpposite	New York Jets at New England
+FAM	pit-cle	arch	o	offsetCap	Pittsburgh at Cleveland
+FAM	hou-ind	arch	o	offsetCap	Houston at Indianapolis
+FAM	sea-ari	arch	o	offsetCap	Seattle at Arizona
+FAM	tb-atl	arch	o	offsetCap	Tampa Bay at Atlanta
+FAM	no-car	arch	x	offsetCap	New Orleans at Carolina
+FAM	jax-ten	asymmetric	o	roundOpposite	Jacksonville at Tennessee
+FAM	lac-lv	asymmetric	o	roundOpposite	Los Angeles Chargers at Las Vegas
+FAM	nyg-was	arch	x	offsetCap	New York Giants at Washington

@@ -1,0 +1,26 @@
+{
+  "object": "QuantlayModelInstrumentsV1",
+  "records": {
+    "calibration": {
+      "path": "calibration.json",
+      "sha256": "34422d3a7f98b0cbde0b249a2a71b7cee75632582075dec86d0b047942738385",
+      "sourceRef": "public/runtime/calibration.json",
+      "sourceSha256": "34422d3a7f98b0cbde0b249a2a71b7cee75632582075dec86d0b047942738385",
+      "object": "CALIBRATION_INSTRUMENT_G1"
+    },
+    "backtest": {
+      "path": "backtest.json",
+      "sha256": "2fd09fe771baf3a13e44e975cb5e3508781459f379396715a855587969159e5f",
+      "sourceRef": "public/runtime/backtest.json",
+      "sourceSha256": "2fd09fe771baf3a13e44e975cb5e3508781459f379396715a855587969159e5f",
+      "object": "BACKTEST_V1"
+    },
+    "methodology": {
+      "path": "methodology.json",
+      "sha256": "e1a054360b545bae4cf527d9570d39065070d06b8dc02b6d9d849e8cc15ced37",
+      "sourceRef": "src/panels/MethodologyPanel.jsx",
+      "sourceSha256": "20d5b7f1296615ec42a8839a4d59e96f41a9e12557889838cb1da1651ff9fc33",
+      "object": "QuantlayMethodologyV1"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+- group "DEV · FLUTTER Viewport 844 Expanded 844 × 390 · Expanded":
+  - button "Quantlay, back to the week"
+  - button "Open navigation"
+  - button "Settings"
+  - button "Sign in"
+  - group "Latest updates LATEST All updates":
+    - group:
+      - button "ESPN · 19 Sep 2026 · 01:16 UTC NE 10, SEA 13, Final NE 10 · SEA 13 Final"
+      - button "ESPN · 19 Sep 2026 · 01:16 UTC SF 27, LA 7, Final SF 27 · LA 7 Final"
+      - button "ESPN · 19 Sep 2026 · 01:16 UTC TB 27, CIN 33, Final TB 27 · CIN 33 Final"
+      - button "ESPN · 19 Sep 2026 · 01:16 UTC NO 30, DET 31, Final NO 30 · DET 31 Final"
+      - button "ESPN · 19 Sep 2026 · 01:16 UTC NYJ 23, TEN 10, Final NYJ 23 · TEN 10 Final"
+      - button "ESPN · 19 Sep 2026 · 01:16 UTC BAL 41, IND 23, Final BAL 41 · IND 23 Final"
+      - button "ESPN · 19 Sep 2026 · 01:16 UTC ATL 13, PIT 20, Final ATL 13 · PIT 20 Final"
+      - button "ESPN · 19 Sep 2026 · 01:16 UTC CHI 59, CAR 37, Final CHI 59 · CAR 37 Final"
+      - button "ESPN · 19 Sep 2026 · 01:16 UTC CLE 10, JAX 34, Final CLE 10 · JAX 34 Final"
+      - button "ESPN · 19 Sep 2026 · 01:16 UTC BUF 36, HOU 31, Final BUF 36 · HOU 31 Final"
+      - button "ESPN · 19 Sep 2026 · 01:16 UTC MIA 13, LV 27, Final MIA 13 · LV 27 Final"
+      - button "ESPN · 19 Sep 2026 · 01:16 UTC GB 22, MIN 39, Final GB 22 · MIN 39 Final"
+      - button "ESPN · 19 Sep 2026 · 01:16 UTC WAS 22, PHI 24, Final WAS 22 · PHI 24 Final"
+      - button "ESPN · 19 Sep 2026 · 01:16 UTC ARI 26, LAC 14, Final ARI 26 · LAC 14 Final"
+      - button "ESPN · 19 Sep 2026 · 01:16 UTC DAL 20, NYG 28, Final DAL 20 · NYG 28 Final"
+      - button "ESPN · 19 Sep 2026 · 01:16 UTC DEN 10, KC 31, Final DEN 10 · KC 31 Final"
+      - 'button "Updated bulletin: gusts revised upward for the second half"'
+      - button "KC elevates a receiver from the practice squad"
+      - button "Wind from the south-west, 14–18 mph, expected by kickoff"
+    - button "Pause updates carousel"
+    - button "All updates"
+  - checkbox "Grid"
+  - checkbox "Regions"
+  - button "Preview sizes"
+  - button "Masthead lab"
+  - button "Matchup shape study"
+  - button "Live feed preview"
+  - button "Account flow preview"
+  - button "Game reference"
+  - button "Visual system"
+  - button "Appearance"
+  - checkbox "Breakpoints"
+  - group:
+    - text: No picks · No sportsbook affiliates · Every forecast kept THE GAME EXPLORER W1 · 2026
+    - heading "Every way Sunday can go." [level=2]
+    - text: Denver at Kansas City. Pick a question. Follow a possibility.
+    - button "Try the game explorer"
+    - button "Skip introduction"
+    - text: Saved 1 Sep 2026 · 15:09 UTC · retained simulation Score margin · KC − DEN

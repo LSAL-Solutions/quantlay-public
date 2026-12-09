@@ -1,0 +1,423 @@
+Resolving dependencies...
+Downloading packages...
+  animations 2.2.0 (3.0.0 available)
+  code_assets 1.2.1 (2.1.0 available)
+  hooks 2.0.2 (2.2.0 available)
+  latlong2 0.9.1 (0.10.1 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  meta 1.18.3 (1.19.0 available)
+  objective_c 9.5.0 (9.6.0 available)
+  record_use 0.6.0 (1.1.1 available)
+  test_api 0.7.12 (0.7.14 available)
+  vector_math 2.4.0 (2.4.2 available)
+Got dependencies!
+10 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading /home/leoc619/quantlay/test/adaptation_test.dart
+00:00 +0: /home/leoc619/quantlay/test/adaptation_test.dart: (setUpAll)
+00:00 +0: /home/leoc619/quantlay/test/adaptation_test.dart: window facts distinguish a short workspace from keyboard editing
+00:00 +1: /home/leoc619/quantlay/test/adaptation_test.dart: window facts distinguish a short workspace from keyboard editing
+00:00 +2: /home/leoc619/quantlay/test/adaptation_test.dart: window facts distinguish a short workspace from keyboard editing
+00:00 +3: /home/leoc619/quantlay/test/adaptation_test.dart: window facts distinguish a short workspace from keyboard editing
+00:00 +4: /home/leoc619/quantlay/test/adaptation_test.dart: window facts distinguish a short workspace from keyboard editing
+00:00 +5: /home/leoc619/quantlay/test/adaptation_test.dart: window facts distinguish a short workspace from keyboard editing
+00:00 +6: /home/leoc619/quantlay/test/adaptation_test.dart: window facts distinguish a short workspace from keyboard editing
+00:00 +7: /home/leoc619/quantlay/test/venue_test.dart: with no reading the weather pane keeps its regions and says so
+00:00 +8: /home/leoc619/quantlay/test/venue_test.dart: with no reading the weather pane keeps its regions and says so
+00:00 +9: /home/leoc619/quantlay/test/venue_test.dart: with no reading the weather pane keeps its regions and says so
+00:00 +10: /home/leoc619/quantlay/test/venue_test.dart: with no reading the weather pane keeps its regions and says so
+00:00 +11: /home/leoc619/quantlay/test/adaptation_test.dart: game layout matrix keeps query, path and checkpoints through reflow
+00:00 +12: /home/leoc619/quantlay/test/adaptation_test.dart: game layout matrix keeps query, path and checkpoints through reflow
+00:00 +13: /home/leoc619/quantlay/test/adaptation_test.dart: game layout matrix keeps query, path and checkpoints through reflow
+00:00 +14: /home/leoc619/quantlay/test/adaptation_test.dart: game layout matrix keeps query, path and checkpoints through reflow
+00:00 +15: /home/leoc619/quantlay/test/adaptation_test.dart: game layout matrix keeps query, path and checkpoints through reflow
+00:00 +16: /home/leoc619/quantlay/test/adaptation_test.dart: game layout matrix keeps query, path and checkpoints through reflow
+00:00 +17: /home/leoc619/quantlay/test/adaptation_test.dart: game layout matrix keeps query, path and checkpoints through reflow
+00:00 +17: /home/leoc619/quantlay/test/workspace_test.dart: new replies respect reading position; Latest, resize and drag work
+  [1m[flutter_map][0m
+    We want to help keep OpenStreetMap available for everyone. Our examples
+    and demo app use the public tile servers, but they are NOT free to use by
+    everyone! Please review whether the OpenStreetMap tile servers are suitable
+    for your project.
+    See:
+      * https://operations.osmfoundation.org/policies/tiles (OSM Tile Usage Policy)
+      * https://docs.fleaflet.dev/osm-warn for more information about this warning
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2863.png
+00:02 +17: /home/leoc619/quantlay/test/adaptation_test.dart: game layout matrix keeps query, path and checkpoints through reflow
+  [1m[flutter_map][0m
+    We want to help keep OpenStreetMap available for everyone. Our examples
+    and demo app use the public tile servers, but they are NOT free to use by
+    everyone! Please review whether the OpenStreetMap tile servers are suitable
+    for your project.
+    See:
+      * https://operations.osmfoundation.org/policies/tiles (OSM Tile Usage Policy)
+      * https://docs.fleaflet.dev/osm-warn for more information about this warning
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1945/3129.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1945/3128.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1944/3129.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1946/3129.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1945/3130.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1944/3128.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1946/3128.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1944/3130.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1946/3130.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1945/3127.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1943/3129.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1947/3129.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1945/3131.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1944/3127.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1946/3127.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1943/3128.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1947/3128.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1943/3130.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1947/3130.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1944/3131.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1946/3131.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1943/3127.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1947/3127.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1943/3131.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1947/3131.png
+00:02 +18: /home/leoc619/quantlay/test/adaptation_test.dart: game layout matrix keeps query, path and checkpoints through reflow
+00:02 +18: /home/leoc619/quantlay/test/workspace_test.dart: chat sheet preserves draft and reading position and fits the keyboard at Size(1182.0, 1026.0)
+  [1m[flutter_map][0m
+    We want to help keep OpenStreetMap available for everyone. Our examples
+    and demo app use the public tile servers, but they are NOT free to use by
+    everyone! Please review whether the OpenStreetMap tile servers are suitable
+    for your project.
+    See:
+      * https://operations.osmfoundation.org/policies/tiles (OSM Tile Usage Policy)
+      * https://docs.fleaflet.dev/osm-warn for more information about this warning
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2863.png
+00:03 +18: /home/leoc619/quantlay/test/adaptation_test.dart: game layout matrix keeps query, path and checkpoints through reflow
+  [1m[flutter_map][0m
+    We want to help keep OpenStreetMap available for everyone. Our examples
+    and demo app use the public tile servers, but they are NOT free to use by
+    everyone! Please review whether the OpenStreetMap tile servers are suitable
+    for your project.
+    See:
+      * https://operations.osmfoundation.org/policies/tiles (OSM Tile Usage Policy)
+      * https://docs.fleaflet.dev/osm-warn for more information about this warning
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1945/3129.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1946/3129.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1945/3128.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1946/3128.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1945/3130.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1946/3130.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1944/3129.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1947/3129.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1944/3128.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1947/3128.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1944/3130.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1947/3130.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1945/3127.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1946/3127.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1945/3131.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1946/3131.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1944/3127.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1947/3127.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1944/3131.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1947/3131.png
+00:04 +19: /home/leoc619/quantlay/test/workspace_test.dart: chat sheet preserves draft and reading position and fits the keyboard at Size(1182.0, 1026.0)
+00:05 +20: /home/leoc619/quantlay/test/workspace_test.dart: chat sheet preserves draft and reading position and fits the keyboard at Size(1182.0, 1026.0)
+00:06 +21: /home/leoc619/quantlay/test/adaptation_test.dart: compact chat preserves draft, explicit dismissal and keyboard at 2.0 text
+00:06 +21: /home/leoc619/quantlay/test/workspace_test.dart: chat sheet preserves draft and reading position and fits the keyboard at Size(1440.0, 1100.0)
+  [1m[flutter_map][0m
+    We want to help keep OpenStreetMap available for everyone. Our examples
+    and demo app use the public tile servers, but they are NOT free to use by
+    everyone! Please review whether the OpenStreetMap tile servers are suitable
+    for your project.
+    See:
+      * https://operations.osmfoundation.org/policies/tiles (OSM Tile Usage Policy)
+      * https://docs.fleaflet.dev/osm-warn for more information about this warning
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2863.png
+00:07 +22: /home/leoc619/quantlay/test/workspace_test.dart: chat sheet preserves draft and reading position and fits the keyboard at Size(1440.0, 1100.0)
+00:07 +22: /home/leoc619/quantlay/test/adaptation_test.dart: open market detail becomes full screen on resize and keeps the tab
+  [1m[flutter_map][0m
+    We want to help keep OpenStreetMap available for everyone. Our examples
+    and demo app use the public tile servers, but they are NOT free to use by
+    everyone! Please review whether the OpenStreetMap tile servers are suitable
+    for your project.
+    See:
+      * https://operations.osmfoundation.org/policies/tiles (OSM Tile Usage Policy)
+      * https://docs.fleaflet.dev/osm-warn for more information about this warning
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1945/3129.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1946/3129.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1945/3128.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1946/3128.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1945/3130.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1946/3130.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1944/3129.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1947/3129.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1944/3128.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1947/3128.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1944/3130.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1947/3130.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1945/3127.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1946/3127.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1945/3131.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1946/3131.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1944/3127.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1947/3127.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1944/3131.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1947/3131.png
+00:09 +23: /home/leoc619/quantlay/test/workspace_test.dart: chat sheet preserves draft and reading position and fits the keyboard at Size(1440.0, 1100.0)
+00:09 +24: /home/leoc619/quantlay/test/workspace_test.dart: chat sheet preserves draft and reading position and fits the keyboard at Size(1440.0, 1100.0)
+00:09 +25: /home/leoc619/quantlay/test/adaptation_test.dart: Guild and What if fit compact, short, split and enlarged type
+00:09 +25: /home/leoc619/quantlay/test/workspace_test.dart: chat sheet preserves draft and reading position and fits the keyboard at Size(2560.0, 1440.0)
+  [1m[flutter_map][0m
+    We want to help keep OpenStreetMap available for everyone. Our examples
+    and demo app use the public tile servers, but they are NOT free to use by
+    everyone! Please review whether the OpenStreetMap tile servers are suitable
+    for your project.
+    See:
+      * https://operations.osmfoundation.org/policies/tiles (OSM Tile Usage Policy)
+      * https://docs.fleaflet.dev/osm-warn for more information about this warning
+00:09 +26: /home/leoc619/quantlay/test/workspace_test.dart: chat sheet preserves draft and reading position and fits the keyboard at Size(2560.0, 1440.0)
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2862.png
+00:09 +27: /home/leoc619/quantlay/test/workspace_test.dart: chat sheet preserves draft and reading position and fits the keyboard at Size(2560.0, 1440.0)
+00:10 +28: /home/leoc619/quantlay/test/workspace_test.dart: chat sheet preserves draft and reading position and fits the keyboard at Size(2560.0, 1440.0)
+00:10 +29: /home/leoc619/quantlay/test/workspace_test.dart: chat sheet preserves draft and reading position and fits the keyboard at Size(2560.0, 1440.0)
+00:12 +30: /home/leoc619/quantlay/test/workspace_test.dart: the game tools float over the page, and the title keeps only what the snapshot itself says
+  [1m[flutter_map][0m
+    We want to help keep OpenStreetMap available for everyone. Our examples
+    and demo app use the public tile servers, but they are NOT free to use by
+    everyone! Please review whether the OpenStreetMap tile servers are suitable
+    for your project.
+    See:
+      * https://operations.osmfoundation.org/policies/tiles (OSM Tile Usage Policy)
+      * https://docs.fleaflet.dev/osm-warn for more information about this warning
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2863.png
+00:12 +31: /home/leoc619/quantlay/test/workspace_test.dart: an open conversation dims the game without taking it away
+  [1m[flutter_map][0m
+    We want to help keep OpenStreetMap available for everyone. Our examples
+    and demo app use the public tile servers, but they are NOT free to use by
+    everyone! Please review whether the OpenStreetMap tile servers are suitable
+    for your project.
+    See:
+      * https://operations.osmfoundation.org/policies/tiles (OSM Tile Usage Policy)
+      * https://docs.fleaflet.dev/osm-warn for more information about this warning
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2863.png
+
+Warning: A call to drag() with finder "Found 1 widget with key [<'workspace-scroll'>]: [
+  SingleChildScrollView-[<'workspace-scroll'>](dependencies: [ScrollConfiguration]),
+]" derived an Offset (Offset(700.0, 590.0)) that would not hit test on the specified widget.
+Maybe the widget is actually off-screen, or another widget is obscuring it, or the widget cannot receive pointer events.
+The finder corresponds to this RenderBox: RenderClipRect#d8363
+The hit test result at that offset is: HitTestResult(RenderPointerListener#479ee@Offset(360.0, 2.0), RenderSemanticsAnnotations#c0ed0@Offset(360.0, 2.0), RenderMouseRegion#7422f@Offset(360.0, 2.0), RenderSemanticsAnnotations#38de1@Offset(360.0, 2.0), RenderExcludeSemantics#f8389@Offset(360.0, 2.0), RenderSemanticsAnnotations#a7e11@Offset(360.0, 2.0), RenderPointerListener#0eab7@Offset(360.0, 2.0), RenderFlex#8d2d8@Offset(360.0, 2.0), _RenderInkFeatures#6b6a3@Offset(360.0, 2.0), RenderCustomPaint#e6589@Offset(360.0, 2.0), RenderPhysicalShape#70c9a@Offset(360.0, 2.0), RenderConstrainedBox#73dc4@Offset(360.0, 2.0), RenderPositionedBox#43662@Offset(360.0, 2.0), RenderSemanticsAnnotations#ebe5f@Offset(360.0, 2.0), RenderSemanticsAnnotations#a61b4@Offset(360.0, 2.0), RenderConstrainedBox#377de@Offset(360.0, 2.0), RenderConstrainedBox#954f4@Offset(360.0, 2.0), RenderIgnorePointer#e1459@Offset(360.0, 2.0), RenderExcludeSemantics#443c3@Offset(360.0, 2.0), RenderOffstage#fe6d2@Offset(360.0, 2.0), RenderPositionedBox#c1e03@Offset(688.0, 402.0), RenderClipRect#d1d62@Offset(688.0, 402.0), _RenderLayoutBuilder#09527@Offset(688.0, 402.0), RenderPadding#e05e4@Offset(700.0, 410.0), RenderPadding#ae532@Offset(700.0, 410.0), RenderStack#0b0a3@Offset(700.0, 410.0), _RenderLayoutBuilder#2876b@Offset(700.0, 410.0), _RenderLayoutBuilder#3c193@Offset(700.0, 410.0), RenderCustomMultiChildLayoutBox#6e059@Offset(700.0, 590.0), _RenderInkFeatures#89af8@Offset(700.0, 590.0), RenderPhysicalModel#85deb@Offset(700.0, 590.0), RenderPointerListener#a3641@Offset(700.0, 590.0), RenderStack#3ab77@Offset(700.0, 590.0), RenderFlex#7a263@Offset(700.0, 590.0), _RenderLayoutBuilder#31936@Offset(700.0, 590.0), RenderSemanticsAnnotations#bc4c5@Offset(700.0, 590.0), RenderSemanticsAnnotations#6b0bf@Offset(700.0, 590.0), RenderRepaintBoundary#b3c7d@Offset(700.0, 590.0), RenderIgnorePointer#0b9c1@Offset(700.0, 590.0), RenderRepaintBoundary#2c361@Offset(700.0, 590.0), RenderSemanticsAnnotations#55673@Offset(700.0, 590.0), RenderOffstage#a0906@Offset(700.0, 590.0), RenderSemanticsAnnotations#967ab@Offset(700.0, 590.0), _RenderTheater#7ab90@Offset(700.0, 590.0), RenderAbsorbPointer#3b4fc@Offset(700.0, 590.0), RenderPointerListener#45cbe@Offset(700.0, 590.0), RenderSemanticsAnnotations#4a756@Offset(700.0, 590.0), RenderCustomPaint#7bcff@Offset(700.0, 590.0), RenderSemanticsAnnotations#5b694@Offset(700.0, 590.0), RenderSemanticsAnnotations#edc63@Offset(700.0, 590.0), RenderSemanticsAnnotations#c5ccc@Offset(700.0, 590.0), RenderTapRegionSurface#49525@Offset(700.0, 590.0), RenderSemanticsAnnotations#e8a85@Offset(700.0, 590.0), RenderSemanticsAnnotations#1b1e7@Offset(700.0, 590.0), HitTestEntry<HitTestTarget>#b8913(_ReusableRenderView#35978), HitTestEntry<HitTestTarget>#69fcd(<AutomatedTestWidgetsFlutterBinding>))
+#0      WidgetController._getElementPoint (package:flutter_test/src/controller.dart:2165:25)
+#1      WidgetController.getCenter (package:flutter_test/src/controller.dart:1947:12)
+#2      WidgetController.drag (package:flutter_test/src/controller.dart:1604:7)
+#3      main.<anonymous closure> (file:///home/leoc619/quantlay/test/workspace_test.dart:702:18)
+<asynchronous suspension>
+#4      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#5      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1953:5)
+<asynchronous suspension>
+#6      StackZoneSpecification._registerCallback.<anonymous closure> (package:stack_trace/src/stack_zone_specification.dart:114:42)
+<asynchronous suspension>
+To silence this warning, pass "warnIfMissed: false" to "drag()".
+To make this warning fatal, set WidgetController.hitTestWarningShouldBeFatal to true.
+
+00:12 +32: /home/leoc619/quantlay/test/workspace_test.dart: the games keep their place while the game scrolls under them
+  [1m[flutter_map][0m
+    We want to help keep OpenStreetMap available for everyone. Our examples
+    and demo app use the public tile servers, but they are NOT free to use by
+    everyone! Please review whether the OpenStreetMap tile servers are suitable
+    for your project.
+    See:
+      * https://operations.osmfoundation.org/policies/tiles (OSM Tile Usage Policy)
+      * https://docs.fleaflet.dev/osm-warn for more information about this warning
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2861.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1312/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2860.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2862.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1311/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1313/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2859.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1310/2863.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/1314/2863.png
+  [1m[flutter_map][0m
+    We want to help keep OpenStreetMap available for everyone. Our examples
+    and demo app use the public tile servers, but they are NOT free to use by
+    everyone! Please review whether the OpenStreetMap tile servers are suitable
+    for your project.
+    See:
+      * https://operations.osmfoundation.org/policies/tiles (OSM Tile Usage Policy)
+      * https://docs.fleaflet.dev/osm-warn for more information about this warning
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2206/3030.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2206/3029.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2205/3030.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2207/3030.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2206/3031.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2205/3029.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2207/3029.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2205/3031.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2207/3031.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2206/3028.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2204/3030.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2208/3030.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2206/3032.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2205/3028.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2207/3028.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2204/3029.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2208/3029.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2204/3031.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2208/3031.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2205/3032.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2207/3032.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2204/3028.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2208/3028.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2204/3032.png
+HTTP request failed, statusCode: 400, https://tile.openstreetmap.org/13/2208/3032.png
+00:13 +33: All tests passed!

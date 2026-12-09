@@ -1,0 +1,26 @@
+{
+  "name": "Quantlay",
+  "short_name": "Quantlay",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f0ebe2",
+  "theme_color": "#f0ebe2",
+  "description": "See how likely every player line is and where both teams should land.",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

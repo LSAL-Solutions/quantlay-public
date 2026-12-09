@@ -1,0 +1,1997 @@
+{
+  "object": "QuantlayPassingEvidenceV1",
+  "observationSeason": 2025,
+  "source": {
+    "path": "/home/leoc619/quantmodel-data/experiments/foundation_play_data_seam_v0/player_inner_relational/overnight_20260829_p4m0/BACKFILL_V2_G1/season_2025/events.parquet",
+    "sha256": "9fc91a361f4c7987c2a1cccfd53ea71f572f75f8ac7816b067fa749f8b56721e",
+    "authority": "BACKFILL_V2_G1 \u00b7 bf03 type_code",
+    "cohort": "2025 full season, regular season and postseason",
+    "filter": "Targeted throw = type_code 0, 1 or 3 with nonempty receiver_id. Depth = air_yards; missing/non-finite retained as unknown. Sacks, scrambles and unassigned throws are outside the target denominator."
+  },
+  "teams": {
+    "ARI": {
+      "offense": {
+        "n": 611,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 98
+          },
+          {
+            "id": "short",
+            "count": 330
+          },
+          {
+            "id": "intermediate",
+            "count": 125
+          },
+          {
+            "id": "deep",
+            "count": 58
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 642,
+        "unassigned": 31,
+        "dropbacks": 737,
+        "sacks": 58,
+        "scrambles": 37
+      },
+      "defense": {
+        "n": 539,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 75
+          },
+          {
+            "id": "short",
+            "count": 293
+          },
+          {
+            "id": "intermediate",
+            "count": 123
+          },
+          {
+            "id": "deep",
+            "count": 48
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 564,
+        "unassigned": 25,
+        "dropbacks": 618,
+        "sacks": 30,
+        "scrambles": 24
+      }
+    },
+    "ATL": {
+      "offense": {
+        "n": 515,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 93
+          },
+          {
+            "id": "short",
+            "count": 230
+          },
+          {
+            "id": "intermediate",
+            "count": 132
+          },
+          {
+            "id": "deep",
+            "count": 60
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 538,
+        "unassigned": 23,
+        "dropbacks": 578,
+        "sacks": 25,
+        "scrambles": 15
+      },
+      "defense": {
+        "n": 508,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 80
+          },
+          {
+            "id": "short",
+            "count": 242
+          },
+          {
+            "id": "intermediate",
+            "count": 124
+          },
+          {
+            "id": "deep",
+            "count": 62
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 526,
+        "unassigned": 18,
+        "dropbacks": 623,
+        "sacks": 57,
+        "scrambles": 40
+      }
+    },
+    "BAL": {
+      "offense": {
+        "n": 407,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 57
+          },
+          {
+            "id": "short",
+            "count": 204
+          },
+          {
+            "id": "intermediate",
+            "count": 99
+          },
+          {
+            "id": "deep",
+            "count": 47
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 419,
+        "unassigned": 12,
+        "dropbacks": 501,
+        "sacks": 45,
+        "scrambles": 37
+      },
+      "defense": {
+        "n": 593,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 99
+          },
+          {
+            "id": "short",
+            "count": 277
+          },
+          {
+            "id": "intermediate",
+            "count": 135
+          },
+          {
+            "id": "deep",
+            "count": 82
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 623,
+        "unassigned": 30,
+        "dropbacks": 692,
+        "sacks": 30,
+        "scrambles": 39
+      }
+    },
+    "BUF": {
+      "offense": {
+        "n": 548,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 114
+          },
+          {
+            "id": "short",
+            "count": 249
+          },
+          {
+            "id": "intermediate",
+            "count": 123
+          },
+          {
+            "id": "deep",
+            "count": 62
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 563,
+        "unassigned": 15,
+        "dropbacks": 663,
+        "sacks": 44,
+        "scrambles": 56
+      },
+      "defense": {
+        "n": 501,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 97
+          },
+          {
+            "id": "short",
+            "count": 228
+          },
+          {
+            "id": "intermediate",
+            "count": 111
+          },
+          {
+            "id": "deep",
+            "count": 65
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 533,
+        "unassigned": 32,
+        "dropbacks": 605,
+        "sacks": 37,
+        "scrambles": 35
+      }
+    },
+    "CAR": {
+      "offense": {
+        "n": 516,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 95
+          },
+          {
+            "id": "short",
+            "count": 253
+          },
+          {
+            "id": "intermediate",
+            "count": 122
+          },
+          {
+            "id": "deep",
+            "count": 46
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 552,
+        "unassigned": 36,
+        "dropbacks": 625,
+        "sacks": 37,
+        "scrambles": 36
+      },
+      "defense": {
+        "n": 527,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 83
+          },
+          {
+            "id": "short",
+            "count": 258
+          },
+          {
+            "id": "intermediate",
+            "count": 126
+          },
+          {
+            "id": "deep",
+            "count": 60
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 545,
+        "unassigned": 18,
+        "dropbacks": 604,
+        "sacks": 31,
+        "scrambles": 28
+      }
+    },
+    "CHI": {
+      "offense": {
+        "n": 614,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 100
+          },
+          {
+            "id": "short",
+            "count": 286
+          },
+          {
+            "id": "intermediate",
+            "count": 131
+          },
+          {
+            "id": "deep",
+            "count": 97
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 655,
+        "unassigned": 41,
+        "dropbacks": 730,
+        "sacks": 25,
+        "scrambles": 50
+      },
+      "defense": {
+        "n": 576,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 77
+          },
+          {
+            "id": "short",
+            "count": 293
+          },
+          {
+            "id": "intermediate",
+            "count": 129
+          },
+          {
+            "id": "deep",
+            "count": 77
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 610,
+        "unassigned": 34,
+        "dropbacks": 677,
+        "sacks": 39,
+        "scrambles": 28
+      }
+    },
+    "CIN": {
+      "offense": {
+        "n": 608,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 105
+          },
+          {
+            "id": "short",
+            "count": 310
+          },
+          {
+            "id": "intermediate",
+            "count": 123
+          },
+          {
+            "id": "deep",
+            "count": 70
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 637,
+        "unassigned": 29,
+        "dropbacks": 687,
+        "sacks": 36,
+        "scrambles": 14
+      },
+      "defense": {
+        "n": 511,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 101
+          },
+          {
+            "id": "short",
+            "count": 243
+          },
+          {
+            "id": "intermediate",
+            "count": 111
+          },
+          {
+            "id": "deep",
+            "count": 56
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 533,
+        "unassigned": 22,
+        "dropbacks": 607,
+        "sacks": 35,
+        "scrambles": 39
+      }
+    },
+    "CLE": {
+      "offense": {
+        "n": 522,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 106
+          },
+          {
+            "id": "short",
+            "count": 260
+          },
+          {
+            "id": "intermediate",
+            "count": 100
+          },
+          {
+            "id": "deep",
+            "count": 56
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 556,
+        "unassigned": 34,
+        "dropbacks": 639,
+        "sacks": 51,
+        "scrambles": 32
+      },
+      "defense": {
+        "n": 463,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 92
+          },
+          {
+            "id": "short",
+            "count": 221
+          },
+          {
+            "id": "intermediate",
+            "count": 86
+          },
+          {
+            "id": "deep",
+            "count": 64
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 485,
+        "unassigned": 22,
+        "dropbacks": 562,
+        "sacks": 53,
+        "scrambles": 24
+      }
+    },
+    "DAL": {
+      "offense": {
+        "n": 598,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 100
+          },
+          {
+            "id": "short",
+            "count": 300
+          },
+          {
+            "id": "intermediate",
+            "count": 133
+          },
+          {
+            "id": "deep",
+            "count": 65
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 611,
+        "unassigned": 13,
+        "dropbacks": 668,
+        "sacks": 29,
+        "scrambles": 28
+      },
+      "defense": {
+        "n": 506,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 88
+          },
+          {
+            "id": "short",
+            "count": 248
+          },
+          {
+            "id": "intermediate",
+            "count": 109
+          },
+          {
+            "id": "deep",
+            "count": 61
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 540,
+        "unassigned": 34,
+        "dropbacks": 616,
+        "sacks": 34,
+        "scrambles": 42
+      }
+    },
+    "DEN": {
+      "offense": {
+        "n": 642,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 135
+          },
+          {
+            "id": "short",
+            "count": 320
+          },
+          {
+            "id": "intermediate",
+            "count": 108
+          },
+          {
+            "id": "deep",
+            "count": 79
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 678,
+        "unassigned": 36,
+        "dropbacks": 746,
+        "sacks": 26,
+        "scrambles": 42
+      },
+      "defense": {
+        "n": 602,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 97
+          },
+          {
+            "id": "short",
+            "count": 305
+          },
+          {
+            "id": "intermediate",
+            "count": 114
+          },
+          {
+            "id": "deep",
+            "count": 86
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 636,
+        "unassigned": 34,
+        "dropbacks": 754,
+        "sacks": 76,
+        "scrambles": 42
+      }
+    },
+    "DET": {
+      "offense": {
+        "n": 550,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 104
+          },
+          {
+            "id": "short",
+            "count": 291
+          },
+          {
+            "id": "intermediate",
+            "count": 116
+          },
+          {
+            "id": "deep",
+            "count": 39
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 580,
+        "unassigned": 30,
+        "dropbacks": 624,
+        "sacks": 39,
+        "scrambles": 5
+      },
+      "defense": {
+        "n": 530,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 70
+          },
+          {
+            "id": "short",
+            "count": 230
+          },
+          {
+            "id": "intermediate",
+            "count": 146
+          },
+          {
+            "id": "deep",
+            "count": 84
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 549,
+        "unassigned": 19,
+        "dropbacks": 627,
+        "sacks": 48,
+        "scrambles": 30
+      }
+    },
+    "GB": {
+      "offense": {
+        "n": 488,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 86
+          },
+          {
+            "id": "short",
+            "count": 217
+          },
+          {
+            "id": "intermediate",
+            "count": 108
+          },
+          {
+            "id": "deep",
+            "count": 77
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 523,
+        "unassigned": 35,
+        "dropbacks": 588,
+        "sacks": 29,
+        "scrambles": 36
+      },
+      "defense": {
+        "n": 551,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 96
+          },
+          {
+            "id": "short",
+            "count": 285
+          },
+          {
+            "id": "intermediate",
+            "count": 111
+          },
+          {
+            "id": "deep",
+            "count": 59
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 586,
+        "unassigned": 35,
+        "dropbacks": 655,
+        "sacks": 36,
+        "scrambles": 33
+      }
+    },
+    "HOU": {
+      "offense": {
+        "n": 630,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 63
+          },
+          {
+            "id": "short",
+            "count": 355
+          },
+          {
+            "id": "intermediate",
+            "count": 143
+          },
+          {
+            "id": "deep",
+            "count": 69
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 658,
+        "unassigned": 28,
+        "dropbacks": 730,
+        "sacks": 37,
+        "scrambles": 35
+      },
+      "defense": {
+        "n": 565,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 112
+          },
+          {
+            "id": "short",
+            "count": 245
+          },
+          {
+            "id": "intermediate",
+            "count": 132
+          },
+          {
+            "id": "deep",
+            "count": 76
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 597,
+        "unassigned": 32,
+        "dropbacks": 689,
+        "sacks": 56,
+        "scrambles": 36
+      }
+    },
+    "IND": {
+      "offense": {
+        "n": 528,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 84
+          },
+          {
+            "id": "short",
+            "count": 268
+          },
+          {
+            "id": "intermediate",
+            "count": 123
+          },
+          {
+            "id": "deep",
+            "count": 53
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 543,
+        "unassigned": 15,
+        "dropbacks": 597,
+        "sacks": 29,
+        "scrambles": 25
+      },
+      "defense": {
+        "n": 593,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 82
+          },
+          {
+            "id": "short",
+            "count": 316
+          },
+          {
+            "id": "intermediate",
+            "count": 127
+          },
+          {
+            "id": "deep",
+            "count": 68
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 617,
+        "unassigned": 24,
+        "dropbacks": 685,
+        "sacks": 38,
+        "scrambles": 30
+      }
+    },
+    "JAX": {
+      "offense": {
+        "n": 574,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 84
+          },
+          {
+            "id": "short",
+            "count": 268
+          },
+          {
+            "id": "intermediate",
+            "count": 144
+          },
+          {
+            "id": "deep",
+            "count": 78
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 587,
+        "unassigned": 13,
+        "dropbacks": 674,
+        "sacks": 42,
+        "scrambles": 45
+      },
+      "defense": {
+        "n": 634,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 109
+          },
+          {
+            "id": "short",
+            "count": 312
+          },
+          {
+            "id": "intermediate",
+            "count": 136
+          },
+          {
+            "id": "deep",
+            "count": 77
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 658,
+        "unassigned": 24,
+        "dropbacks": 725,
+        "sacks": 31,
+        "scrambles": 36
+      }
+    },
+    "KC": {
+      "offense": {
+        "n": 546,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 141
+          },
+          {
+            "id": "short",
+            "count": 243
+          },
+          {
+            "id": "intermediate",
+            "count": 90
+          },
+          {
+            "id": "deep",
+            "count": 72
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 578,
+        "unassigned": 32,
+        "dropbacks": 683,
+        "sacks": 47,
+        "scrambles": 58
+      },
+      "defense": {
+        "n": 485,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 104
+          },
+          {
+            "id": "short",
+            "count": 235
+          },
+          {
+            "id": "intermediate",
+            "count": 94
+          },
+          {
+            "id": "deep",
+            "count": 52
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 508,
+        "unassigned": 23,
+        "dropbacks": 581,
+        "sacks": 35,
+        "scrambles": 38
+      }
+    },
+    "LA": {
+      "offense": {
+        "n": 680,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 63
+          },
+          {
+            "id": "short",
+            "count": 354
+          },
+          {
+            "id": "intermediate",
+            "count": 156
+          },
+          {
+            "id": "deep",
+            "count": 107
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 695,
+        "unassigned": 15,
+        "dropbacks": 733,
+        "sacks": 29,
+        "scrambles": 9
+      },
+      "defense": {
+        "n": 661,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 97
+          },
+          {
+            "id": "short",
+            "count": 343
+          },
+          {
+            "id": "intermediate",
+            "count": 145
+          },
+          {
+            "id": "deep",
+            "count": 76
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 686,
+        "unassigned": 25,
+        "dropbacks": 768,
+        "sacks": 51,
+        "scrambles": 31
+      }
+    },
+    "LAC": {
+      "offense": {
+        "n": 573,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 87
+          },
+          {
+            "id": "short",
+            "count": 305
+          },
+          {
+            "id": "intermediate",
+            "count": 107
+          },
+          {
+            "id": "deep",
+            "count": 74
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 595,
+        "unassigned": 22,
+        "dropbacks": 723,
+        "sacks": 66,
+        "scrambles": 62
+      },
+      "defense": {
+        "n": 501,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 108
+          },
+          {
+            "id": "short",
+            "count": 236
+          },
+          {
+            "id": "intermediate",
+            "count": 101
+          },
+          {
+            "id": "deep",
+            "count": 56
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 525,
+        "unassigned": 24,
+        "dropbacks": 619,
+        "sacks": 50,
+        "scrambles": 44
+      }
+    },
+    "LV": {
+      "offense": {
+        "n": 489,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 100
+          },
+          {
+            "id": "short",
+            "count": 258
+          },
+          {
+            "id": "intermediate",
+            "count": 81
+          },
+          {
+            "id": "deep",
+            "count": 50
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 507,
+        "unassigned": 18,
+        "dropbacks": 591,
+        "sacks": 63,
+        "scrambles": 21
+      },
+      "defense": {
+        "n": 502,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 106
+          },
+          {
+            "id": "short",
+            "count": 243
+          },
+          {
+            "id": "intermediate",
+            "count": 99
+          },
+          {
+            "id": "deep",
+            "count": 54
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 520,
+        "unassigned": 18,
+        "dropbacks": 589,
+        "sacks": 37,
+        "scrambles": 32
+      }
+    },
+    "MIA": {
+      "offense": {
+        "n": 462,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 106
+          },
+          {
+            "id": "short",
+            "count": 210
+          },
+          {
+            "id": "intermediate",
+            "count": 100
+          },
+          {
+            "id": "deep",
+            "count": 46
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 477,
+        "unassigned": 15,
+        "dropbacks": 530,
+        "sacks": 38,
+        "scrambles": 15
+      },
+      "defense": {
+        "n": 497,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 82
+          },
+          {
+            "id": "short",
+            "count": 267
+          },
+          {
+            "id": "intermediate",
+            "count": 99
+          },
+          {
+            "id": "deep",
+            "count": 49
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 513,
+        "unassigned": 16,
+        "dropbacks": 590,
+        "sacks": 39,
+        "scrambles": 38
+      }
+    },
+    "MIN": {
+      "offense": {
+        "n": 468,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 92
+          },
+          {
+            "id": "short",
+            "count": 207
+          },
+          {
+            "id": "intermediate",
+            "count": 110
+          },
+          {
+            "id": "deep",
+            "count": 59
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 483,
+        "unassigned": 15,
+        "dropbacks": 571,
+        "sacks": 60,
+        "scrambles": 28
+      },
+      "defense": {
+        "n": 425,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 79
+          },
+          {
+            "id": "short",
+            "count": 223
+          },
+          {
+            "id": "intermediate",
+            "count": 85
+          },
+          {
+            "id": "deep",
+            "count": 38
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 446,
+        "unassigned": 21,
+        "dropbacks": 525,
+        "sacks": 49,
+        "scrambles": 30
+      }
+    },
+    "NE": {
+      "offense": {
+        "n": 596,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 76
+          },
+          {
+            "id": "short",
+            "count": 304
+          },
+          {
+            "id": "intermediate",
+            "count": 123
+          },
+          {
+            "id": "deep",
+            "count": 93
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 623,
+        "unassigned": 27,
+        "dropbacks": 768,
+        "sacks": 69,
+        "scrambles": 76
+      },
+      "defense": {
+        "n": 641,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 107
+          },
+          {
+            "id": "short",
+            "count": 329
+          },
+          {
+            "id": "intermediate",
+            "count": 133
+          },
+          {
+            "id": "deep",
+            "count": 72
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 672,
+        "unassigned": 31,
+        "dropbacks": 762,
+        "sacks": 48,
+        "scrambles": 42
+      }
+    },
+    "NO": {
+      "offense": {
+        "n": 566,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 89
+          },
+          {
+            "id": "short",
+            "count": 277
+          },
+          {
+            "id": "intermediate",
+            "count": 129
+          },
+          {
+            "id": "deep",
+            "count": 71
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 585,
+        "unassigned": 19,
+        "dropbacks": 670,
+        "sacks": 49,
+        "scrambles": 36
+      },
+      "defense": {
+        "n": 462,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 90
+          },
+          {
+            "id": "short",
+            "count": 216
+          },
+          {
+            "id": "intermediate",
+            "count": 92
+          },
+          {
+            "id": "deep",
+            "count": 64
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 486,
+        "unassigned": 24,
+        "dropbacks": 565,
+        "sacks": 45,
+        "scrambles": 34
+      }
+    },
+    "NYG": {
+      "offense": {
+        "n": 492,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 98
+          },
+          {
+            "id": "short",
+            "count": 218
+          },
+          {
+            "id": "intermediate",
+            "count": 107
+          },
+          {
+            "id": "deep",
+            "count": 69
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 514,
+        "unassigned": 22,
+        "dropbacks": 610,
+        "sacks": 46,
+        "scrambles": 50
+      },
+      "defense": {
+        "n": 523,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 94
+          },
+          {
+            "id": "short",
+            "count": 263
+          },
+          {
+            "id": "intermediate",
+            "count": 101
+          },
+          {
+            "id": "deep",
+            "count": 65
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 542,
+        "unassigned": 19,
+        "dropbacks": 614,
+        "sacks": 38,
+        "scrambles": 34
+      }
+    },
+    "NYJ": {
+      "offense": {
+        "n": 472,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 76
+          },
+          {
+            "id": "short",
+            "count": 274
+          },
+          {
+            "id": "intermediate",
+            "count": 80
+          },
+          {
+            "id": "deep",
+            "count": 42
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 491,
+        "unassigned": 19,
+        "dropbacks": 608,
+        "sacks": 60,
+        "scrambles": 57
+      },
+      "defense": {
+        "n": 491,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 92
+          },
+          {
+            "id": "short",
+            "count": 240
+          },
+          {
+            "id": "intermediate",
+            "count": 109
+          },
+          {
+            "id": "deep",
+            "count": 50
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 514,
+        "unassigned": 23,
+        "dropbacks": 577,
+        "sacks": 26,
+        "scrambles": 37
+      }
+    },
+    "PHI": {
+      "offense": {
+        "n": 491,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 64
+          },
+          {
+            "id": "short",
+            "count": 256
+          },
+          {
+            "id": "intermediate",
+            "count": 102
+          },
+          {
+            "id": "deep",
+            "count": 69
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 523,
+        "unassigned": 32,
+        "dropbacks": 603,
+        "sacks": 36,
+        "scrambles": 44
+      },
+      "defense": {
+        "n": 543,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 93
+          },
+          {
+            "id": "short",
+            "count": 263
+          },
+          {
+            "id": "intermediate",
+            "count": 114
+          },
+          {
+            "id": "deep",
+            "count": 73
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 569,
+        "unassigned": 26,
+        "dropbacks": 660,
+        "sacks": 43,
+        "scrambles": 48
+      }
+    },
+    "PIT": {
+      "offense": {
+        "n": 553,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 139
+          },
+          {
+            "id": "short",
+            "count": 268
+          },
+          {
+            "id": "intermediate",
+            "count": 90
+          },
+          {
+            "id": "deep",
+            "count": 56
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 581,
+        "unassigned": 28,
+        "dropbacks": 629,
+        "sacks": 35,
+        "scrambles": 13
+      },
+      "defense": {
+        "n": 616,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 96
+          },
+          {
+            "id": "short",
+            "count": 336
+          },
+          {
+            "id": "intermediate",
+            "count": 133
+          },
+          {
+            "id": "deep",
+            "count": 51
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 640,
+        "unassigned": 24,
+        "dropbacks": 718,
+        "sacks": 51,
+        "scrambles": 27
+      }
+    },
+    "SEA": {
+      "offense": {
+        "n": 536,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 68
+          },
+          {
+            "id": "short",
+            "count": 282
+          },
+          {
+            "id": "intermediate",
+            "count": 124
+          },
+          {
+            "id": "deep",
+            "count": 62
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 562,
+        "unassigned": 26,
+        "dropbacks": 611,
+        "sacks": 33,
+        "scrambles": 16
+      },
+      "defense": {
+        "n": 671,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 145
+          },
+          {
+            "id": "short",
+            "count": 311
+          },
+          {
+            "id": "intermediate",
+            "count": 129
+          },
+          {
+            "id": "deep",
+            "count": 86
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 701,
+        "unassigned": 30,
+        "dropbacks": 811,
+        "sacks": 56,
+        "scrambles": 54
+      }
+    },
+    "SF": {
+      "offense": {
+        "n": 601,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 76
+          },
+          {
+            "id": "short",
+            "count": 326
+          },
+          {
+            "id": "intermediate",
+            "count": 139
+          },
+          {
+            "id": "deep",
+            "count": 60
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 628,
+        "unassigned": 27,
+        "dropbacks": 691,
+        "sacks": 29,
+        "scrambles": 34
+      },
+      "defense": {
+        "n": 608,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 106
+          },
+          {
+            "id": "short",
+            "count": 302
+          },
+          {
+            "id": "intermediate",
+            "count": 127
+          },
+          {
+            "id": "deep",
+            "count": 73
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 627,
+        "unassigned": 19,
+        "dropbacks": 681,
+        "sacks": 23,
+        "scrambles": 31
+      }
+    },
+    "TB": {
+      "offense": {
+        "n": 541,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 111
+          },
+          {
+            "id": "short",
+            "count": 228
+          },
+          {
+            "id": "intermediate",
+            "count": 136
+          },
+          {
+            "id": "deep",
+            "count": 66
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 557,
+        "unassigned": 16,
+        "dropbacks": 638,
+        "sacks": 38,
+        "scrambles": 43
+      },
+      "defense": {
+        "n": 547,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 77
+          },
+          {
+            "id": "short",
+            "count": 291
+          },
+          {
+            "id": "intermediate",
+            "count": 119
+          },
+          {
+            "id": "deep",
+            "count": 60
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 563,
+        "unassigned": 16,
+        "dropbacks": 640,
+        "sacks": 37,
+        "scrambles": 40
+      }
+    },
+    "TEN": {
+      "offense": {
+        "n": 530,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 110
+          },
+          {
+            "id": "short",
+            "count": 249
+          },
+          {
+            "id": "intermediate",
+            "count": 117
+          },
+          {
+            "id": "deep",
+            "count": 54
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 567,
+        "unassigned": 37,
+        "dropbacks": 646,
+        "sacks": 56,
+        "scrambles": 23
+      },
+      "defense": {
+        "n": 491,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 78
+          },
+          {
+            "id": "short",
+            "count": 245
+          },
+          {
+            "id": "intermediate",
+            "count": 105
+          },
+          {
+            "id": "deep",
+            "count": 63
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 514,
+        "unassigned": 23,
+        "dropbacks": 596,
+        "sacks": 42,
+        "scrambles": 40
+      }
+    },
+    "WAS": {
+      "offense": {
+        "n": 424,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 84
+          },
+          {
+            "id": "short",
+            "count": 170
+          },
+          {
+            "id": "intermediate",
+            "count": 117
+          },
+          {
+            "id": "deep",
+            "count": 53
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 455,
+        "unassigned": 31,
+        "dropbacks": 555,
+        "sacks": 37,
+        "scrambles": 63
+      },
+      "defense": {
+        "n": 508,
+        "entries": [
+          {
+            "id": "behind",
+            "count": 92
+          },
+          {
+            "id": "short",
+            "count": 231
+          },
+          {
+            "id": "intermediate",
+            "count": 133
+          },
+          {
+            "id": "deep",
+            "count": 52
+          },
+          {
+            "id": "unknown",
+            "count": 0
+          }
+        ],
+        "attempts": 535,
+        "unassigned": 27,
+        "dropbacks": 612,
+        "sacks": 42,
+        "scrambles": 35
+      }
+    }
+  }
+}

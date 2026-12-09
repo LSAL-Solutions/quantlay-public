@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-09-24T09:10:13.191Z",
+  "url": "http://localhost:5180",
+  "evidence": [
+    {
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "errors": [
+        {
+          "phase": "load",
+          "message": "══╡ EXCEPTION CAUGHT BY RENDERING LIBRARY ╞═════════════════════════════════════════════════════════\nThe following assertion was thrown during layout:\nA RenderFlex overflowed by 6.0 pixels on the bottom.\n\nThe relevant error-causing widget was:\n  Column Column:file:///home/leoc619/quantlay/lib/widgets/pigment_game_card.dart:170:21\n\nThe overflowing RenderFlex has an orientation of Axis.vertical.\nThe edge of the RenderFlex that is overflowing has been marked in the rendering with a yellow and\nblack striped pattern. This is usually caused by the contents being too big for the RenderFlex.\nConsider applying a flex factor (e.g. using an Expanded widget) to force the children of the\nRenderFlex to fit within the available space instead of being sized to their natural size.\nThis is considered an error condition because it indicates that there is content that cannot be\nseen. If the content is legitimately bigger than the available space, consider clipping it with a\nClipRect widget before putting it in the flex, or using a scrollable container rather than a Flex,\nlike a ListView.\nThe specific RenderFlex in question is: RenderFlex#7878e relayoutBoundary=up15 OVERFLOWING:\n  needs compositing\n  creator: Column ← Listener ← RawGestureDetector ← GestureDetector ← Semantics ←\n    DefaultSelectionStyle ← Builder ← MouseRegion ← Semantics ← _FocusInheritedScope ← Focus ←\n    _ActionsScope ← ⋯\n  parentData: <none> (can use size)\n  constraints: BoxConstraints(0.0<=w<=312.0, h=238.0)\n  size: Size(312.0, 238.0)\n  direction: vertical\n  mainAxisAlignment: start\n  mainAxisSize: max\n  crossAxisAlignment: stretch\n  verticalDirection: down\n  spacing: 0.0\n◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤◢◤\n════════════════════════════════════════════════════════════════════════════════════════════════════"
+        }
+      ],
+      "phase": "games navigation",
+      "openButtons": [
+        "Builds",
+        "Saved answers and history",
+        "Expand chat",
+        "Close chat"
+      ],
+      "draftRetained": true,
+      "gamesChatOpens": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "errors": [],
+      "phase": "chat"
+    }
+  ]
+}

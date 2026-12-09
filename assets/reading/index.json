@@ -1,0 +1,158 @@
+{
+ "object": "QuantlayGameReadingIndexV1",
+ "games": [
+  {
+   "gameId": "2026_03_PHI_CHI",
+   "path": "2026_03_PHI_CHI.json",
+   "sha256": "a16e545b3d86888a3163304c0974440f3293380d68cdbe48941d6418e4f06ca6",
+   "bytes": 146947,
+   "populationSha256": "9797bd8ed6124eb1dd112dc08c35caba7de06b212ada31268d4ad40981c768e2",
+   "forecastDigest": "3bc8c8916915d0fcb131fdd395262c215abc37510d993fdd9088caa4438ffbd8",
+   "week": 3
+  },
+  {
+   "gameId": "2026_04_ARI_NYG",
+   "path": "2026_04_ARI_NYG.json",
+   "sha256": "3691df9c57d424924fb9ab1c34587f7e5c69569ae66e333d70474e7907995de6",
+   "bytes": 223719,
+   "populationSha256": "3a5f25751a61155931dbb2240ec09e0dad82ded5615bd441b2925dc44520d25f",
+   "forecastDigest": "75cf1da4a3b5b5fb8127be4841fb34d3fe5fff7bc6ecd0bea3bef6d49897dfee",
+   "week": 4
+  },
+  {
+   "gameId": "2026_04_ATL_NO",
+   "path": "2026_04_ATL_NO.json",
+   "sha256": "9eab96c8fd058f7d83ed0fb1f9c8ffdbe48e7d4b2ccaa39869a3b81988d7c6ed",
+   "bytes": 146947,
+   "populationSha256": "a8d93a7ca67d2b81513c7e7c2e3a988508bd352ec20ca0cbc8ae9ed93ca73128",
+   "forecastDigest": "56a6a2a5e2c24c26e6a09bbbf641c452f904b0e684e758492c70550643c694d6",
+   "week": 4
+  },
+  {
+   "gameId": "2026_04_DAL_HOU",
+   "path": "2026_04_DAL_HOU.json",
+   "sha256": "220f85664d1fe8e536d0759ca5591db155198938fad15c39df9358656f259faf",
+   "bytes": 212936,
+   "populationSha256": "406fed91611545a978968aacb38ae7a2039dabab9dbcb5865416f3f1f93d4fc4",
+   "forecastDigest": "039f1bf8b9dcfc5731229b10ff584148fd7524a6b12f1a0eb9b36ac18a757812",
+   "week": 4
+  },
+  {
+   "gameId": "2026_04_DEN_SF",
+   "path": "2026_04_DEN_SF.json",
+   "sha256": "8790bce7b8b2a3721c14f2b23dab50e7b09267b524875c3aaf485084f8d7c2b5",
+   "bytes": 206104,
+   "populationSha256": "fcc5121ec9ca298c9fa43860cbaf203d344650f52fb5a153438d44879b5f3f61",
+   "forecastDigest": "853c144dbebb7da9e473c846475e437fbd58f2c13652430248fa989c1d36e065",
+   "week": 4
+  },
+  {
+   "gameId": "2026_04_DET_CAR",
+   "path": "2026_04_DET_CAR.json",
+   "sha256": "ce37b033a4f96a723ab6d1c56755b143a145b5968482b5eac4aa8dff9d9f79b4",
+   "bytes": 216313,
+   "populationSha256": "2d19f23f9cfaa8a66f27383c75b4b01c71662fa319b18be45dfc71282b70c704",
+   "forecastDigest": "380843b70bd439a95774746e3dfeca753a53ef6e6d0fb1a9af4530f08ec9365a",
+   "week": 4
+  },
+  {
+   "gameId": "2026_04_GB_TB",
+   "path": "2026_04_GB_TB.json",
+   "sha256": "82776c6644ac61ae77a1fa2830548cf8278e1cd49aa3bbf4bf7ca7e82a5a8ea7",
+   "bytes": 158041,
+   "populationSha256": "378265a7dc9a0424a4b7e49eb82cd9681fad487026765368d26904c0942ac86e",
+   "forecastDigest": "59461955c1e828e9de574776e3695fafc5c7655314c19ada93c46215d195f637",
+   "week": 4
+  },
+  {
+   "gameId": "2026_04_IND_WAS",
+   "path": "2026_04_IND_WAS.json",
+   "sha256": "4b351c2a9f7b8ad88d50a8aa143c2da54a29aa3766485f4b832c274b24b45156",
+   "bytes": 193649,
+   "populationSha256": "a28d661241c3b113599ec0191e3d399c2e8d6f6fe28c4fe3b42b9c4950c59fc1",
+   "forecastDigest": "9ecc40be9fc03e7c7a4629c8119dd042f7ebd488a1019b1d4d34cb4fd1647a59",
+   "week": 4
+  },
+  {
+   "gameId": "2026_04_JAX_CIN",
+   "path": "2026_04_JAX_CIN.json",
+   "sha256": "a6ddbda6b8891bbd0b40c8332be892c2e00826536583cf739295cd8b896a9f6f",
+   "bytes": 191087,
+   "populationSha256": "e0012c1ceca1f7e34d22a0ec66abe57461563d931834c827327e760e83bc23a6",
+   "forecastDigest": "fecc39ab87ef2602e4b2ac521e1298d38aab331840bf8b0d7816128d310d9cb6",
+   "week": 4
+  },
+  {
+   "gameId": "2026_04_KC_LV",
+   "path": "2026_04_KC_LV.json",
+   "sha256": "7b5c4f81d092ea1b63a23914432fc365cda99e42ea9cc996e4380d23e553b974",
+   "bytes": 158166,
+   "populationSha256": "3ea00919113cf235e98f347de31560fed70d84c0d6bd7821a7d958283819eeb0",
+   "forecastDigest": "d29b88dd50cfa45bdeccca2362bb6b0189c3cb80341845021bbc7cbb7240f6df",
+   "week": 4
+  },
+  {
+   "gameId": "2026_04_LAC_SEA",
+   "path": "2026_04_LAC_SEA.json",
+   "sha256": "cf5a1d986873e6a74b8510de92ea242df2476ed589b7dedb6f9bef4d981b7010",
+   "bytes": 190864,
+   "populationSha256": "baa766693e2964a3e40b5a46fa2f9539c683bb685ee0b079bcd8d442ddaec8f7",
+   "forecastDigest": "cbd24742fbcb07497c641be4dbfed9bfff64ff43e12f1f5b4b1807e2fdfb26b5",
+   "week": 4
+  },
+  {
+   "gameId": "2026_04_LA_PHI",
+   "path": "2026_04_LA_PHI.json",
+   "sha256": "67bf6b4ff8cc555b303132dea820ed3c457ccae08a0d533441ff392fb7ca2d07",
+   "bytes": 207637,
+   "populationSha256": "7d024c4828a4f234cd1b3f36726fa3e3d2c2e559161fc5395ddccb699fe03ba2",
+   "forecastDigest": "33ac255bb0a02622a3ad43b13633d87c03b916db0d26cc9ed5cda09ec71eef38",
+   "week": 4
+  },
+  {
+   "gameId": "2026_04_MIA_MIN",
+   "path": "2026_04_MIA_MIN.json",
+   "sha256": "ef8dcc04aa78598987ad221b7abba34fd66e4cba0c77ac2011594bfac064a96c",
+   "bytes": 155239,
+   "populationSha256": "c4c5347e9cb065b35e63bee8e612f46de67876df562e38f0ce3630bb206b88b1",
+   "forecastDigest": "82b8f0b5fcd6245b295fc17ba26ad081e49fcc7db42bf6dc256b6b4906734c84",
+   "week": 4
+  },
+  {
+   "gameId": "2026_04_NE_BUF",
+   "path": "2026_04_NE_BUF.json",
+   "sha256": "15fabf8d4c1390b9812feeda5428f04e0622889f1d068252f4d25a687b98f032",
+   "bytes": 247467,
+   "populationSha256": "56b60d5c45f92f832b1412c1a0ef54cef1bb91d6e6a5786b1464c5aeb641d2d2",
+   "forecastDigest": "c3ffb7b772b475402c2b17abe9b2f74879e59432dc8a4b8e2a3c32eb272874d4",
+   "week": 4
+  },
+  {
+   "gameId": "2026_04_NYJ_CHI",
+   "path": "2026_04_NYJ_CHI.json",
+   "sha256": "13a4038837551bd5ffd91b931399a65a4dc764611303c615d263a559931e67e9",
+   "bytes": 168024,
+   "populationSha256": "54cdc6de73ab391098f7d6c1d9041df785f28c054824df8b0ba760c76bcfbf23",
+   "forecastDigest": "dd6400ff38bb769f4e709e891ebb1ceb49299347062862ff408421ba2ea25b47",
+   "week": 4
+  },
+  {
+   "gameId": "2026_04_PIT_CLE",
+   "path": "2026_04_PIT_CLE.json",
+   "sha256": "49af87d1aaef9b6996a8282ed93f9078eccbc615fa39fbf598574e2e9e90c1de",
+   "bytes": 256121,
+   "populationSha256": "f794c3cbaaabceaa09c9693dcb097558a0eaad66b848283a714a3b38a046cf3c",
+   "forecastDigest": "6452d883b17750747581e59ac1ad69ccd70de17a697218bde6a065461c19390a",
+   "week": 4
+  },
+  {
+   "gameId": "2026_04_TEN_BAL",
+   "path": "2026_04_TEN_BAL.json",
+   "sha256": "b09f91d2ebd1defeaf89e140860281faae89bdc7a4ee98d64f60e688059d9cb3",
+   "bytes": 153061,
+   "populationSha256": "e8acf39597f65d726f59ea9fc3c498c9b95c4ac82ce1f0378c0996af8a01758f",
+   "forecastDigest": "01dbbcfdab5841dae0f7b966db6035dc581eee098a53c3127984d5a164e849e2",
+   "week": 4
+  }
+ ]
+}

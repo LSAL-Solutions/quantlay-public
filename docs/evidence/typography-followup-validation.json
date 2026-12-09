@@ -1,0 +1,1041 @@
+{
+  "verifiedAt": "2026-09-22T06:18:06.129123+00:00",
+  "deployment": "held at user request; local verification only",
+  "typographyTests": 34,
+  "focusedIntegrationTests": 28,
+  "scopedAnalyzer": "pass",
+  "browserChecks": {
+    "chromium": [
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/games?game=2026_01_DEN_KC",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/what-if",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/what-happened",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/guild",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/support",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/model",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/sign-in",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/account",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/games?game=2026_01_DEN_KC",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/what-if",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/what-happened",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/guild",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/support",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/model",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/sign-in",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/account",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "light",
+        "route": "/games?game=2026_01_DEN_KC",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "light",
+        "route": "/what-if",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "light",
+        "route": "/what-happened",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "light",
+        "route": "/guild",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "light",
+        "route": "/support",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "light",
+        "route": "/model",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "light",
+        "route": "/sign-in",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "light",
+        "route": "/account",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "light",
+        "route": "/",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "dark",
+        "route": "/games?game=2026_01_DEN_KC",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "dark",
+        "route": "/what-if",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "dark",
+        "route": "/what-happened",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "dark",
+        "route": "/guild",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "dark",
+        "route": "/support",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "dark",
+        "route": "/model",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "dark",
+        "route": "/sign-in",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "dark",
+        "route": "/account",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 768,
+        "height": 900,
+        "theme": "dark",
+        "route": "/",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "route": "/games?game=2026_01_DEN_KC",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "route": "/what-if",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "route": "/what-happened",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "route": "/guild",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "route": "/support",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "route": "/model",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "route": "/sign-in",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "route": "/account",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "route": "/",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "dark",
+        "route": "/games?game=2026_01_DEN_KC",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "dark",
+        "route": "/what-if",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "dark",
+        "route": "/what-happened",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "dark",
+        "route": "/guild",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "dark",
+        "route": "/support",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "dark",
+        "route": "/model",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "dark",
+        "route": "/sign-in",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "dark",
+        "route": "/account",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "height": 900,
+        "theme": "dark",
+        "route": "/",
+        "status": "PASS",
+        "documentUnchanged": true
+      }
+    ],
+    "webkit": [
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/games?game=2026_01_DEN_KC",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/what-if",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/what-happened",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/guild",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/support",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/model",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/sign-in",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/account",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "route": "/",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/games?game=2026_01_DEN_KC",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/what-if",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/what-happened",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/guild",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/support",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/model",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/sign-in",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/account",
+        "status": "PASS",
+        "documentUnchanged": true
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "height": 844,
+        "theme": "dark",
+        "route": "/",
+        "status": "PASS",
+        "documentUnchanged": true
+      }
+    ],
+    "html": [
+      {
+        "engine": "chromium",
+        "width": 390,
+        "errors": [],
+        "hostFont": "Archivo",
+        "hostSize": "13px",
+        "labelFont": "Archivo",
+        "labelSize": "13.5px",
+        "labelWeight": "600",
+        "features": "lining-nums tabular-nums",
+        "loaded": [
+          [
+            {
+              "family": "Archivo",
+              "status": "loaded",
+              "weight": "100 900"
+            }
+          ],
+          [
+            {
+              "family": "Archivo",
+              "status": "loaded",
+              "weight": "100 900"
+            }
+          ],
+          [
+            {
+              "family": "Newsreader",
+              "status": "loaded",
+              "weight": "200 800"
+            }
+          ],
+          [
+            {
+              "family": "QuantlayMono",
+              "status": "loaded",
+              "weight": "600"
+            }
+          ]
+        ]
+      },
+      {
+        "engine": "chromium",
+        "width": 1440,
+        "errors": [],
+        "hostFont": "Archivo",
+        "hostSize": "13px",
+        "labelFont": "Archivo",
+        "labelSize": "13.5px",
+        "labelWeight": "600",
+        "features": "lining-nums tabular-nums",
+        "loaded": [
+          [
+            {
+              "family": "Archivo",
+              "status": "loaded",
+              "weight": "100 900"
+            }
+          ],
+          [
+            {
+              "family": "Archivo",
+              "status": "loaded",
+              "weight": "100 900"
+            }
+          ],
+          [
+            {
+              "family": "Newsreader",
+              "status": "loaded",
+              "weight": "200 800"
+            }
+          ],
+          [
+            {
+              "family": "QuantlayMono",
+              "status": "loaded",
+              "weight": "600"
+            }
+          ]
+        ]
+      },
+      {
+        "engine": "webkit",
+        "width": 390,
+        "errors": [],
+        "hostFont": "Archivo",
+        "hostSize": "13px",
+        "labelFont": "Archivo",
+        "labelSize": "13.5px",
+        "labelWeight": "600",
+        "features": "lining-nums tabular-nums",
+        "loaded": [
+          [
+            {
+              "family": "Archivo",
+              "status": "loaded",
+              "weight": "100 900"
+            }
+          ],
+          [
+            {
+              "family": "Archivo",
+              "status": "loaded",
+              "weight": "100 900"
+            }
+          ],
+          [
+            {
+              "family": "Newsreader",
+              "status": "loaded",
+              "weight": "200 800"
+            }
+          ],
+          [
+            {
+              "family": "QuantlayMono",
+              "status": "loaded",
+              "weight": "600"
+            }
+          ]
+        ]
+      },
+      {
+        "engine": "webkit",
+        "width": 1440,
+        "errors": [],
+        "hostFont": "Archivo",
+        "hostSize": "13px",
+        "labelFont": "Archivo",
+        "labelSize": "13.5px",
+        "labelWeight": "600",
+        "features": "lining-nums tabular-nums",
+        "loaded": [
+          [
+            {
+              "family": "Archivo",
+              "status": "loaded",
+              "weight": "100 900"
+            }
+          ],
+          [
+            {
+              "family": "Archivo",
+              "status": "loaded",
+              "weight": "100 900"
+            }
+          ],
+          [
+            {
+              "family": "Newsreader",
+              "status": "loaded",
+              "weight": "200 800"
+            }
+          ],
+          [
+            {
+              "family": "QuantlayMono",
+              "status": "loaded",
+              "weight": "600"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "physicalIPhoneTested": false,
+  "browserSourceNote": "Page layout files changed concurrently during the live browser checks; these checks are observations of the development session, not a frozen build certification. The shared typography inputs remained unchanged.",
+  "changedDuringBrowserChecks": [
+    "lib/features/explorer/explorer_page.dart",
+    "lib/features/explorer/game_outcome_explorer.dart",
+    "lib/features/workspace/game_support_row.dart",
+    "lib/layout/compact_layout.dart"
+  ],
+  "typographyInputs": [
+    {
+      "path": "assets/fonts/Archivo-OFL.txt",
+      "sha256": "108b4e57c9c796d3d38d0428ca7ee39de47ad93187302718d9b2d8864b9b716b"
+    },
+    {
+      "path": "assets/fonts/Archivo.ttf",
+      "sha256": "0e094a7d3c7c4c25cf1310c4b30014f1dae9332220b1c2c88f4fa996f0b05053"
+    },
+    {
+      "path": "lib/features/explorer/explorer_controls.dart",
+      "sha256": "d96e5407a6e941ddc2b9f90034b9e530184324f5469da31014cf30319d8df4d3"
+    },
+    {
+      "path": "lib/features/explorer/game_question_controls.dart",
+      "sha256": "5b073365b69780fba122e2371f810cc3ec64d91d9041467e83d5d182678f3dad"
+    },
+    {
+      "path": "lib/features/live/forecast_run_indicator.dart",
+      "sha256": "719e5db8b4edceaf2ada85d9617f641298ac9920ddb0c1491f3222fd53867861"
+    },
+    {
+      "path": "lib/theme/quantlay_action_tokens.dart",
+      "sha256": "f99d4d93fdfc1382e81ca0715ff5b92078efe3f03ba59f4161be395c8b01af6b"
+    },
+    {
+      "path": "lib/theme/quantlay_arrival.dart",
+      "sha256": "583cb5460949324a06612d417d4f60114bdf75d297bc7e6d165ca64d22873a58"
+    },
+    {
+      "path": "lib/theme/quantlay_carousel_theme.dart",
+      "sha256": "de9685314a56405789023a7ccf497d2bf036ed7a8371c8e03bf364be2457a3eb"
+    },
+    {
+      "path": "lib/theme/quantlay_chart_theme.dart",
+      "sha256": "6c5cf8946f0e2f365e1945d1ecded906567a9813e4d4c2b253f91e0bf8c74d50"
+    },
+    {
+      "path": "lib/theme/quantlay_chat_theme.dart",
+      "sha256": "ba8b07c3861ab994486ec4bb4ecc9eb797f4b59bdd7e4e8c313a980dd411dd9f"
+    },
+    {
+      "path": "lib/theme/quantlay_colors.dart",
+      "sha256": "d114e71bce71e98583cc058686c083adf3c672f39d0c0a08d456edee4bbf301b"
+    },
+    {
+      "path": "lib/theme/quantlay_component_themes.dart",
+      "sha256": "8de005d0ec38762e846b9adf3fc956d80ec9e0dcb615f922d510ed3ec892752c"
+    },
+    {
+      "path": "lib/theme/quantlay_extensions.dart",
+      "sha256": "7764467b6ab93c95469f4d13786800f416c0f2707d7139abd0e1464ae9eefe0d"
+    },
+    {
+      "path": "lib/theme/quantlay_guidance.dart",
+      "sha256": "4814675f1b14c86e9d727bfd70f597624d76d2f3d62f7911fc0c1073e13faea9"
+    },
+    {
+      "path": "lib/theme/quantlay_hero_header_theme.dart",
+      "sha256": "a9c2f6efcbdfa893c147da8a975586917cab77a536af9a8dcdc9f61b3f66357f"
+    },
+    {
+      "path": "lib/theme/quantlay_matchup_shapes.dart",
+      "sha256": "284c160512c37291f6d185ba256f9e12d77353953a8469d8dc60e50a94fbff71"
+    },
+    {
+      "path": "lib/theme/quantlay_motion.dart",
+      "sha256": "85b8408dc218f873d62ebfbd41d2e36a30733c779c5b0222257936f086936a27"
+    },
+    {
+      "path": "lib/theme/quantlay_navigation_colors.dart",
+      "sha256": "65623cd8201c03645ea95eebb1245b6eabd5937f205288e55f9a6eaa2f9bb563"
+    },
+    {
+      "path": "lib/theme/quantlay_population_type.dart",
+      "sha256": "c3b874a5c613edb550c513b6ca57a4dc75b513ce8229f84c4b1a955e1bc08a2a"
+    },
+    {
+      "path": "lib/theme/quantlay_reader_theme.dart",
+      "sha256": "b451a783091800e0421cc69eb4bd5d714f3572a0856aec4367a9d011c0d2a366"
+    },
+    {
+      "path": "lib/theme/quantlay_register_theme.dart",
+      "sha256": "022197f5b51e5d31c38e1d115548ad62428566810820144e4ed6828d391954fd"
+    },
+    {
+      "path": "lib/theme/quantlay_render_palette.dart",
+      "sha256": "a5d5b3e8fae54ec51d69598e7868125c9ec3b84aca1a5360a75888dfacf9fa8a"
+    },
+    {
+      "path": "lib/theme/quantlay_scroll_theme.dart",
+      "sha256": "0f2e1c59aa3af065cb37700877ab470b919fb5d934ddedc8eaf5b232e1f370ba"
+    },
+    {
+      "path": "lib/theme/quantlay_spacing.dart",
+      "sha256": "bf99722f64c0fa95ec1dfa906089f208509cabb662b269253a5515a66a0c0434"
+    },
+    {
+      "path": "lib/theme/quantlay_surface_shapes.dart",
+      "sha256": "ee647b39ff8ea057ab0edb68dd75ce4ea17537bfda5ec1f4038d81137659bc12"
+    },
+    {
+      "path": "lib/theme/quantlay_surfaces.dart",
+      "sha256": "d9990200097322b477ec1fd25bcde5e306c83530d85f01b3d319d2e5a06c9025"
+    },
+    {
+      "path": "lib/theme/quantlay_tactile.dart",
+      "sha256": "5e37c9fbbe31a56d3e24fc53b814aa9ead255ea8a110c5e49230ca91287a9018"
+    },
+    {
+      "path": "lib/theme/quantlay_team_identity.dart",
+      "sha256": "a4707253c4d952e7be91cfbb0920efc8ef266179e6b4488f92174050d9993e76"
+    },
+    {
+      "path": "lib/theme/quantlay_team_plaster.dart",
+      "sha256": "10dc7f6bd833b65649a26bde714311f6ff57f720aeb717d723cae58e3aea506c"
+    },
+    {
+      "path": "lib/theme/quantlay_theme.dart",
+      "sha256": "6cbe44e729c14594438b6db53781ea26501d43823c2e2196c99a5b05367d0bfe"
+    },
+    {
+      "path": "lib/theme/quantlay_theme_mode.dart",
+      "sha256": "89f5ce39a4ecd3b6bb02053f91f117114b0de838c27e703347ecf7c73e4861aa"
+    },
+    {
+      "path": "lib/theme/quantlay_type_tokens.dart",
+      "sha256": "3e32b62bab4ad2f07423ea4b1a329f823e32294b2167345ef6abc8bc7e2da303"
+    },
+    {
+      "path": "lib/theme/quantlay_typography.dart",
+      "sha256": "6b136414d7ccd6ca7056a27f48fa0ba8e976cf3579ba2cd924a6aff861b774f8"
+    },
+    {
+      "path": "lib/theme/quantlay_typography_scope.dart",
+      "sha256": "771d885dda1f24cc139bcaf4f1032a222cbec5d007ba046f49a4e0537ca9f4e0"
+    },
+    {
+      "path": "lib/theme/quantlay_workspace_theme.dart",
+      "sha256": "4ddec70529de46e0c3b07935e374dcbd7ebe1a4de3cac01a7ff33e453d2230ae"
+    },
+    {
+      "path": "lib/theme/tactile_raster_cache.dart",
+      "sha256": "bfbccc301f613f1b17f0a926a9965dab9eb2aa716ca47d83add26725a2aba7ae"
+    },
+    {
+      "path": "lib/widgets/action.dart",
+      "sha256": "c049fd6377fd1fe271d06a2a93a590e06cd86dfc12fb3db54cca0e3b4699ac25"
+    },
+    {
+      "path": "lib/widgets/common.dart",
+      "sha256": "6337dbb7791e3eb8f0d76ab7cb70ffbe3182df1548e4182d48bd9d1e12aa9ccf"
+    },
+    {
+      "path": "lib/widgets/population_label.dart",
+      "sha256": "31a998c8d54af729524f51d83036781dd62a27bc3aeccdeea2da81874710b1b6"
+    },
+    {
+      "path": "lib/widgets/slate_rail.dart",
+      "sha256": "e8d640ba2b37178b95bba69f034e5794c619c90bd07c864d5c142273cfbf5664"
+    },
+    {
+      "path": "pubspec.yaml",
+      "sha256": "54e7dfc66d8ba28828f93a793aaa282089bf7a2d95bf673055ca9630fac4f090"
+    },
+    {
+      "path": "renderer/typography.css",
+      "sha256": "965e261d538dfb391139498985aa3dab242097f2e73a46c65efb68ed44659f5c"
+    },
+    {
+      "path": "renderer/typography_bridge.js",
+      "sha256": "8442cb92365dbcae9646df093244c2fa5729d9dd80e8fcf82b2129e99ed96ade"
+    }
+  ],
+  "additionalLayoutSuite": {
+    "passed": 33,
+    "failed": 5,
+    "failures": [
+      {
+        "test": "test/player_cards_test.dart",
+        "case": "three qualifying cards per team, original portraits, no nested scroll",
+        "failure": "The mobile branch expects PlayerReadingCard widgets; the compact layout now uses PlayersLeadList."
+      },
+      {
+        "test": "test/market_workspace_test.dart",
+        "case": "market picker applies real counts and preserves sheet/tab state phone",
+        "failure": "The test targets the removed mobile-question-action key."
+      },
+      {
+        "test": "test/market_workspace_test.dart",
+        "case": "quick outcomes and the field remain on page and update an open brief",
+        "failure": "The test targets the previous game-question-homeBySeven key."
+      },
+      {
+        "test": "test/market_workspace_test.dart",
+        "case": "path button and matching-game readout use the edge sheet with only inside corners rounded",
+        "failure": "The test targets the removed Open one of these games button."
+      },
+      {
+        "test": "test/market_workspace_test.dart",
+        "case": "selected checkpoint has keyboard controls and closes when filtering removes its path",
+        "failure": "The test expects the small checkpoint-detail panel that was removed in favor of the side sheet."
+      }
+    ],
+    "log": "typography-additional-layout.log"
+  }
+}

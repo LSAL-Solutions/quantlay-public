@@ -1,0 +1,16 @@
+[WebServer] (node:638243) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Wasm dry run succeeded. Consider building and testing your application with the `--wasm` flag. See docs for more info: https://docs.flutter.dev/platform-integration/web/wasm
+[WebServer] Use --no-wasm-dry-run to disable these warnings.
+
+Running 5 tests using 1 worker
+
+(node:639383) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/adaptation.spec.mjs:13:1 › release viewport matrix and compact destinations (21.6s)
+  ✓  2 tests/adaptation.spec.mjs:34:1 › compact market draft, full-screen readout, checkpoint and rotation retain identity (14.3s)
+  ✓  3 tests/adaptation.spec.mjs:55:1 › touch scroll, lazy chart work and measured release performance (15.8s)
+  ✓  4 tests/player-analysis.spec.mjs:27:1 › player modal: real data, conditional comparison, expansion, chapters and returning from paths (41.0s)
+  ✓  5 tests/player-analysis.spec.mjs:62:1 › player analysis survives phone resize, exact custom editing, analyst handoff and What if navigation (20.1s)
+
+  5 passed (2.3m)

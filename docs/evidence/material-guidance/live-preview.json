@@ -1,0 +1,26 @@
+{
+  "url": "http://192.168.4.85:5180/",
+  "viewport": {
+    "width": 1356,
+    "height": 820
+  },
+  "deviceScaleFactor": 2,
+  "first": {
+    "x": 48,
+    "y": 360,
+    "width": 320,
+    "height": 208
+  },
+  "next": {
+    "x": 48,
+    "y": 384,
+    "width": 320,
+    "height": 185
+  },
+  "errors": [],
+  "verified": [
+    "anchored tooltip served by live preview",
+    "Next moves explanation to result",
+    "Escape dismisses guide"
+  ]
+}

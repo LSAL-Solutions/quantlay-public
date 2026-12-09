@@ -1,0 +1,97 @@
+# The web app from git to the cluster (owner 2026-10-01: "hook the automation up"):
+#   pull request  → analyze + tests (a failure not on ci/known-failing-tests.txt fails the run)
+#   development   → build, image to registry.local:5000, digest proposed in a quantlay-infra lab PR
+#   main          → production overlay: the digest lab ran when main's tree is the tree lab built,
+#                   else a fresh build. Off until vars.PROMOTE_PROD is 'true': production cells serve
+#                   /assets/assets data from the image, so a git build would ship committed (stale) data
+#                   until those paths come from the data plane (plan phase 3).
+# Flux applies quantlay-infra; CI never touches the cluster. Runners: ARC scale set "quantlay".
+name: web
+
+on:
+  pull_request:
+    branches: [development, main]
+  push:
+    branches: [development, main]
+  workflow_dispatch: {}   # Actions tab → Run workflow (on development: build and promote to lab)
+
+concurrency:
+  group: web-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
+
+env:
+  IMAGE: registry.local:5000/quantlay/web
+  # The live résumé's origin(s), where the guided tour may send a visitor back (?demo=tour&return=…): the repository
+  # variable DEMO_EMBED_ORIGINS, the same one axis-study and estate-dashboard read (https://lcoleman.myliveresi.com).
+  DEMO_EMBED_ORIGINS: ${{ vars.DEMO_EMBED_ORIGINS }}
+  BUILDKIT_HOST: tcp://tensorlens-buildkit.arc-runners.svc.cluster.local:1234
+
+jobs:
+  test:
+    runs-on: quantlay
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dependencies
+        run: |
+          npm ci --no-audit --no-fund
+          flutter pub get
+      - name: Analyze
+        run: flutter analyze --no-fatal-infos --no-fatal-warnings
+      - name: Promotion opens pull requests without changing main
+        run: python3 -m unittest discover -s ci -p 'test_promote*.py'
+      - name: Tests (ratchet against ci/known-failing-tests.txt)
+        run: |
+          flutter test --reporter json > test-results.jsonl || true
+          python3 ci/test_gate.py test-results.jsonl
+
+  lab:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/development'
+    needs: test
+    runs-on: quantlay
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the site
+        id: build
+        run: |
+          echo "release=$(./ci/web/build.sh | tail -1)" >> "$GITHUB_OUTPUT"
+          echo "tree=$(git rev-parse HEAD^{tree})" >> "$GITHUB_OUTPUT"
+      - name: Image
+        id: image
+        run: |
+          buildctl build --frontend dockerfile.v0 --local context=. --local dockerfile=ci/web \
+            --opt build-arg:RELEASE=${{ steps.build.outputs.release }} --opt build-arg:REVISION=${{ github.sha }} \
+            --output type=image,name=${IMAGE}:${{ github.sha }},push=true,registry.insecure=true \
+            --metadata-file image.json
+          echo "digest=$(python3 -c "import json;print(json.load(open('image.json'))['containerimage.digest'])")" >> "$GITHUB_OUTPUT"
+      - name: Propose lab image PR
+        run: python3 ci/promote.py --app quantlay --image "$IMAGE" --env lab --digest ${{ steps.image.outputs.digest }} --tree ${{ steps.build.outputs.tree }}
+
+  prod:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.PROMOTE_PROD == 'true'
+    needs: test
+    runs-on: quantlay
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Take the digest lab ran
+        id: lab
+        run: python3 ci/promote.py --app quantlay --image "$IMAGE" --env prod --from-lab --tree $(git rev-parse HEAD^{tree})
+      - name: Build (main's tree is not the tree lab ran)
+        if: steps.lab.outputs.candidate_ready != 'true'
+        id: build
+        run: |
+          release=$(./ci/web/build.sh | tail -1)
+          buildctl build --frontend dockerfile.v0 --local context=. --local dockerfile=ci/web \
+            --opt build-arg:RELEASE=$release --opt build-arg:REVISION=${{ github.sha }} \
+            --output type=image,name=${IMAGE}:${{ github.sha }},push=true,registry.insecure=true \
+            --metadata-file image.json
+          echo "digest=$(python3 -c "import json;print(json.load(open('image.json'))['containerimage.digest'])")" >> "$GITHUB_OUTPUT"
+      - name: Propose production image PR
+        if: steps.lab.outputs.candidate_ready != 'true'
+        run: python3 ci/promote.py --app quantlay --image "$IMAGE" --env prod --digest ${{ steps.build.outputs.digest }} --tree $(git rev-parse HEAD^{tree})
+

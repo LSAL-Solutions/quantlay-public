@@ -1,0 +1,33 @@
+{
+  "object": "QuantlayPlayerImplementationReceiptV1",
+  "inspectedDate": "2026-09-18",
+  "sourceCommit": "4387b979e2fe6aa8c2ee0699b769ff920bc4119b",
+  "flutterVersion": "3.47.4",
+  "dartVersion": "3.13.3",
+  "files": {
+    "lib/features/players/player_evidence.dart": "05ba073b84c1cb72e6bdb2d356802a59399a602deca5ea767d1b1aecde4f732e",
+    "lib/features/players/player_controller.dart": "370e443424fd185ac5b7ea412f139fe3901d9fdb734e02c2fdc50c3c7d41b726",
+    "lib/features/players/player_brief.dart": "756329894db5b7dd18b7057e22ba239c6739f729af48da1c8ce46f05ebd582e6",
+    "lib/features/workspace/game_brief.dart": "a6bc8c876778e595c7be59656c57d1d1c1ae8c4f7aebe3e193ab7b202adb698e",
+    "lib/features/explorer/explorer_page.dart": "2e965f67920d11d01cddf118eb8e85e08419051f122f06637110390c0721515f",
+    "lib/features/workspace/analyst_controller.dart": "b71f6b42d37fc51348a6acb5e4ef1fd7eb316a3b08976c042ea580274e336610",
+    "lib/features/workspace/analyst_panel.dart": "e9669c29964c9a34e8e9735ae53f141a9c40dec8fac8223792248ef4fb3399b9",
+    "lib/features/workspace/workspace_data.dart": "3a0e986cb03e92451f39256964eec6363cc23424ab140fbdb7b7ddfa0405f63f",
+    "lib/features/workspace/player_detail_sheet.dart": "c10f442a640e4cae7e369e2bcbe63e01a483f36cdeab5b28c2322a6bcc4ee869",
+    "lib/features/markets/market_readout.dart": "7d3cd67c58ec39eb0cc409f05f547913d40bc08e1288447380bf9e1874e30a96",
+    "lib/features/workspace/market_model_panel.dart": "c9682d403c0bd0692db134e88fe8b3720f4d2790740b267e74052cf94a2e0efc",
+    "scripts/export_players.mjs": "321d3a314e72fa7db3747ef066db36768cee9110d3a42202d22007521f69629b",
+    "assets/homepage/player_history.json": "ad8badb6bb42dc1fb65273eaabf988a3c9b9fb156ffbb78aa934c34d7854e85e",
+    "assets/homepage/player_history_index.json": "22cd84272107a1a9cb6a3ba7a31e711c40b97379120c913544713f9e71c7672b",
+    "test/player_analysis_test.dart": "f5c301d0ee4736630be0bf1a27d5f86e4d957d070c48fb8b8045a48acc301b25",
+    "tests/player-analysis.spec.mjs": "23c80e61ce0452f9fdab52792ca12e3af2a25aeb89002c527b23399006cc73c2"
+  },
+  "validation": {
+    "flutterTests": 40,
+    "browserFlows": 2,
+    "staticAnalysis": "no issues",
+    "webBuild": "passed",
+    "sourceViewParity": 1808,
+    "withheldCellsPreserved": 1084
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "captured": "2026-09-19T01:17:12.448Z",
+  "browser": "153.0.8010.12",
+  "target": "Flutter web, shared development preview",
+  "url": "http://192.168.4.85:5180/",
+  "entries": [
+    {
+      "route": "week",
+      "width": 390,
+      "height": 844,
+      "screenshot": "before-week-390x844.png",
+      "errors": []
+    },
+    {
+      "route": "week",
+      "width": 844,
+      "height": 390,
+      "screenshot": "before-week-844x390.png",
+      "errors": []
+    },
+    {
+      "route": "game",
+      "width": 320,
+      "height": 568,
+      "screenshot": "before-game-320x568.png",
+      "errors": []
+    },
+    {
+      "route": "game",
+      "width": 390,
+      "height": 844,
+      "screenshot": "before-game-390x844.png",
+      "errors": []
+    },
+    {
+      "route": "game",
+      "width": 844,
+      "height": 390,
+      "screenshot": "before-game-844x390.png",
+      "errors": []
+    },
+    {
+      "route": "game",
+      "width": 568,
+      "height": 320,
+      "screenshot": "before-game-568x320.png",
+      "errors": []
+    },
+    {
+      "route": "game",
+      "width": 1280,
+      "height": 800,
+      "screenshot": "before-game-1280x800.png",
+      "errors": []
+    }
+  ]
+}

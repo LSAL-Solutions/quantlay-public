@@ -1,0 +1,139 @@
+- button "Quantlay, back to the week"
+- group "Primary navigation":
+  - button "The week"
+  - button "Games"
+  - button "What if"
+  - button "What happened"
+  - button "The guild"
+- button "Support the work"
+- button "Appearance"
+- button "Sign in"
+- group "Switch saved game":
+  - group "Week schedule. Times Eastern. Left and right move by game; Shift moves by kickoff slot.":
+    - group:
+      - button "Jump to THU 8:15"
+      - button "Jump to SUN 1:00"
+      - button "Jump to SUN 4:05"
+      - button "Jump to SUN 4:25"
+      - button "Jump to SUN 8:20"
+      - button "Jump to MON 8:15"
+    - text: 16 GAMES
+    - textbox "Find a team or a player"
+    - text: Ctrl K
+    - button "Previous games"
+    - group "SUN 4:05 PM":
+      - group:
+        - text: THU 8:15 PM
+        - button "Atlanta at Green Bay · THU 8:15 PM ET Atlanta at Green Bay. THU 8:15 PM Eastern. 9/24 - 8:15 PM EDT"
+        - text: SUN 1:00 PM
+        - button "Carolina at Cleveland · SUN 1:00 PM ET Carolina at Cleveland. SUN 1:00 PM Eastern. 9/27 - 1:00 PM EDT"
+        - button "Cincinnati at Pittsburgh · SUN 1:00 PM ET Cincinnati at Pittsburgh. SUN 1:00 PM Eastern. 9/27 - 1:00 PM EDT"
+        - button "Houston at Indianapolis · SUN 1:00 PM ET Houston at Indianapolis. SUN 1:00 PM Eastern. 9/27 - 1:00 PM EDT"
+        - button "Kansas City at Miami · SUN 1:00 PM ET Kansas City at Miami. SUN 1:00 PM Eastern. 9/27 - 1:00 PM EDT"
+        - button "Los Angeles Chargers at Buffalo · SUN 1:00 PM ET Los Angeles Chargers at Buffalo. SUN 1:00 PM Eastern. 9/27 - 1:00 PM EDT"
+        - button "New England at Jacksonville · SUN 1:00 PM ET New England at Jacksonville. SUN 1:00 PM Eastern. 9/27 - 1:00 PM EDT"
+        - button "New York Jets at Detroit · SUN 1:00 PM ET New York Jets at Detroit. SUN 1:00 PM Eastern. 9/27 - 1:00 PM EDT"
+        - button "Seattle at Washington · SUN 1:00 PM ET Seattle at Washington. SUN 1:00 PM Eastern. 9/27 - 1:00 PM EDT"
+        - button "Tennessee at New York Giants · SUN 1:00 PM ET Tennessee at New York Giants. SUN 1:00 PM Eastern. 9/27 - 1:00 PM EDT"
+        - text: SUN 4:05 PM
+        - button "Arizona at San Francisco · SUN 4:05 PM ET Arizona at San Francisco. SUN 4:05 PM Eastern. 9/27 - 4:05 PM EDT"
+        - button "Minnesota at Tampa Bay. 9/27 - 4:05 PM EDT"
+        - text: SUN 4:25 PM
+        - button "Baltimore at Dallas · SUN 4:25 PM ET Baltimore at Dallas. SUN 4:25 PM Eastern. 9/27 - 4:25 PM EDT"
+        - button "Las Vegas at New Orleans · SUN 4:25 PM ET Las Vegas at New Orleans. SUN 4:25 PM Eastern. 9/27 - 4:25 PM EDT"
+        - text: SUN 8:20 PM
+        - button "Los Angeles at Denver · SUN 8:20 PM ET Los Angeles at Denver, current game. SUN 8:20 PM Eastern. 9/27 - 8:20 PM EDT"
+        - text: MON 8:15 PM
+        - button "Philadelphia at Chicago · MON 8:15 PM ET Philadelphia at Chicago. MON 8:15 PM Eastern. 9/28 - 8:15 PM EDT"
+    - button "Next games" [disabled]
+- group:
+  - heading "Games" [level=1]
+  - button "How it works · 6 steps"
+  - text: LA Empower Field at Mile High · Sun Sep 27 · 6:20 PM MDT Empower Field at Mile High · Sun 18:20 Open air · 81°F · Overcast · First 4h
+  - switch "Overcast"
+  - switch "Night"
+  - text: Night
+  - 'button "How to read: The sky is a weather timeline."'
+  - text: DEN +87 0 -71
+  - button "64 recorded display paths. DEN ahead above zero; LA ahead below."
+  - text: DENVER AHEAD LOS ANGELES AHEAD Q1 HALF Q3 FINAL
+  - img "The shape of the final margins from the saved original-weight summary."
+  - text: THE SHAPE
+  - button "Selection controls"
+  - text: 25,600 of 25,600 25,600 All games of 25,600
+  - group:
+    - button "Moneyline · DEN wins. All games Unresolved. Moneyline · DEN wins ALL 25,600 PRICE GAP IF IT HOLDS — 44.4% — —"
+    - button "Margin · DEN +2. All games Unresolved. Margin · DEN +2 ALL 25,600 PRICE GAP IF IT HOLDS — 50.0% — —"
+    - button "Total over 45.5. All games Unresolved. Total over 45.5 ALL 25,600 PRICE GAP IF IT HOLDS — 50.0% — —"
+    - button "DEN total over 21.5. All games Unresolved. DEN total over 21.5 ALL 25,600 PRICE GAP IF IT HOLDS — 50.0% — —"
+    - button "LA total over 23.5. All games Unresolved. LA total over 23.5 ALL 25,600 PRICE GAP IF IT HOLDS — 52.4% — —"
+    - button "Exact score. All games Unresolved. Exact score ALL 25,600 PRICE GAP IF IT HOLDS Unresolved 0.6% — —"
+    - button "Halftime / full time · LA / LA. All games Unavailable. Halftime / full time · LA / LA ALL 25,600 PRICE GAP IF IT HOLDS — 41.7% — —"
+    - button "Overtime over 0.5. All games Unavailable. Overtime over 0.5 ALL 25,600 PRICE GAP IF IT HOLDS — 7.1% — —"
+    - button "Both teams score · First half. All games Unavailable. Both teams score · First half ALL 25,600 PRICE GAP IF IT HOLDS — 91.7% — —"
+    - button "Total odd. All games Unavailable. Total odd ALL 25,600 PRICE GAP IF IT HOLDS — 57.4% — —"
+    - button "Trautman · 0.5 td. All games Unavailable. Trautman · 0.5 td ALL 25,600 PRICE GAP IF IT HOLDS — 10.0% — —"
+    - button "Corum · 11.5 rush att. All games Unavailable. Corum · 11.5 rush att ALL 25,600 PRICE GAP IF IT HOLDS — 49.0% — —"
+    - button "Nix · 21.5 cmp. All games Unavailable. Nix · 21.5 cmp ALL 25,600 PRICE GAP IF IT HOLDS — 48.8% — —"
+    - button "Daniels · 0.5 scorer. All games Unavailable. Daniels · 0.5 scorer ALL 25,600 PRICE GAP IF IT HOLDS — 5.0% — —"
+    - button "Parkinson · 0.5 td. All games Unavailable. Parkinson · 0.5 td ALL 25,600 PRICE GAP IF IT HOLDS — 20.0% — —"
+    - button "Sutton · 3.5 rec. All games Unavailable. Sutton · 3.5 rec ALL 25,600 PRICE GAP IF IT HOLDS — 51.2% — —"
+    - button "DEN scores first. All games Unavailable. DEN scores first ALL 25,600 PRICE GAP IF IT HOLDS — 50.7% — —"
+    - button "DEN scores last. All games Unavailable. DEN scores last ALL 25,600 PRICE GAP IF IT HOLDS — 51.2% — —"
+    - button "Bentley · 0.5 scorer. All games Unavailable. Bentley · 0.5 scorer ALL 25,600 PRICE GAP IF IT HOLDS — 3.2% — —"
+    - button "Adams · 0.5 td. All games Unavailable. Adams · 0.5 td ALL 25,600 PRICE GAP IF IT HOLDS — 47.6% — —"
+    - button "Allen · 0.5 scorer. All games Unavailable. Allen · 0.5 scorer ALL 25,600 PRICE GAP IF IT HOLDS — 6.7% — —"
+    - button "Engram · 0.5 scorer. All games Unavailable. Engram · 0.5 scorer ALL 25,600 PRICE GAP IF IT HOLDS — 18.2% — —"
+    - button "Touchdowns over 4.5. All games Unavailable. Touchdowns over 4.5 ALL 25,600 PRICE GAP IF IT HOLDS — 59.2% — —"
+    - button "Mevis · 7.5 kick pts. All games Unavailable. Mevis · 7.5 kick pts ALL 25,600 PRICE GAP IF IT HOLDS — 53.5% — —"
+    - button "Dobbins · 0.5 td. All games Unavailable. Dobbins · 0.5 td ALL 25,600 PRICE GAP IF IT HOLDS — 50.0% — —"
+    - button "Waddle · 21.5 long rec. All games Unavailable. Waddle · 21.5 long rec ALL 25,600 PRICE GAP IF IT HOLDS — 51.7% — —"
+    - button "Coleman · 0.5 scorer. All games Unavailable. Coleman · 0.5 scorer ALL 25,600 PRICE GAP IF IT HOLDS — 47.6% — —"
+    - button "Whittington · 0.5 scorer. All games Unavailable. Whittington · 0.5 scorer ALL 25,600 PRICE GAP IF IT HOLDS — 11.8% — —"
+    - button "Mumpfield · 0.5 td. All games Unavailable. Mumpfield · 0.5 td ALL 25,600 PRICE GAP IF IT HOLDS — 12.5% — —"
+    - button "Williams · 12.5 rush att. All games Unavailable. Williams · 12.5 rush att ALL 25,600 PRICE GAP IF IT HOLDS — 51.9% — —"
+    - button "Humphrey · 0.5 scorer. All games Unavailable. Humphrey · 0.5 scorer ALL 25,600 PRICE GAP IF IT HOLDS — 9.1% — —"
+    - button "Mims Jr. · 0.5 td. All games Unavailable. Mims Jr. · 0.5 td ALL 25,600 PRICE GAP IF IT HOLDS — 14.3% — —"
+    - button "Stafford · 0.5 int. All games Unavailable. Stafford · 0.5 int ALL 25,600 PRICE GAP IF IT HOLDS — 48.8% — —"
+    - button "Klare · 0.5 scorer. All games Unavailable. Klare · 0.5 scorer ALL 25,600 PRICE GAP IF IT HOLDS — 7.1% — —"
+    - button "Adkins · 0.5 scorer. All games Unavailable. Adkins · 0.5 scorer ALL 25,600 PRICE GAP IF IT HOLDS — 5.0% — —"
+    - button "Bryant · 0.5 td. All games Unavailable. Bryant · 0.5 td ALL 25,600 PRICE GAP IF IT HOLDS — 22.2% — —"
+    - button "Nacua · 0.5 td. All games Unavailable. Nacua · 0.5 td ALL 25,600 PRICE GAP IF IT HOLDS — 47.6% — —"
+    - button "Harvey · 0.5 td. All games Unavailable. Harvey · 0.5 td ALL 25,600 PRICE GAP IF IT HOLDS — 33.3% — —"
+    - button "Rivers · 0.5 scorer. All games Unavailable. Rivers · 0.5 scorer ALL 25,600 PRICE GAP IF IT HOLDS — 6.7% — —"
+    - button "Ferguson · 0.5 td. All games Unavailable. Ferguson · 0.5 td ALL 25,600 PRICE GAP IF IT HOLDS — 28.6% — —"
+    - button "Franklin · 0.5 scorer. All games Unavailable. Franklin · 0.5 scorer ALL 25,600 PRICE GAP IF IT HOLDS — 15.4% — —"
+    - button "Atwell · 0.5 scorer. All games Unavailable. Atwell · 0.5 scorer ALL 25,600 PRICE GAP IF IT HOLDS — 5.0% — —"
+    - button "Badie · 0.5 scorer. All games Unavailable. Badie · 0.5 scorer ALL 25,600 PRICE GAP IF IT HOLDS — 27.4% — —"
+    - button "Higbee · 0.5 td. All games Unavailable. Higbee · 0.5 td ALL 25,600 PRICE GAP IF IT HOLDS — 11.1% — —"
+    - button "Lutz · 1.5 fg. All games Unavailable. Lutz · 1.5 fg ALL 25,600 PRICE GAP IF IT HOLDS — 55.0% — —"
+    - button "Smith · 0.5 scorer. All games Unavailable. Smith · 0.5 scorer ALL 25,600 PRICE GAP IF IT HOLDS — 6.7% — —"
+  - text: 46 questions · Quantlay counts
+  - button "Filter markets All"
+  - text: MARKET & MODEL HOW THE POINTS ARRIVE
+  - button "Rates"
+  - button "Zones"
+  - text: How the count moves with the threshold
+  - 'button "How to read: How the count moves with the threshold"'
+  - text: RECORDED 2025 · HISTORICAL CONTEXT Los Angeles’s attack · Denver’s answer
+  - 'button "How to read: These are recorded ways of attacking."'
+  - text: DEN BY 7 OR MORE
+  - button "How the count moves with the threshold. At DEN by 7 or more, 1 to 99 in every 100 saved games. 17 quoted lines on this curve. Price as of 20:17."
+  - checkbox "LA with the ball" [checked]
+  - text: "RUN · ACROSS THE LINE Los Angeles: 31.9% of carries (160/501). Denver: 26.3% of rushes faced (110/419)."
+  - checkbox "DEN with the ball"
+  - text: "PASS · DEPTH UP THE FIELD Los Angeles: 52.1% of targeted throws (354/680) travel 0–9 yd in the air. Denver: 50.7% of targets faced (305/602) in the same depth group. QUOTED · 20:17 17 quoted lines on this curve. Price as of 20:17. DENVER MARGIN THRESHOLD"
+  - 'button "Run shares. Los Angeles: 6.2% of carries (31/501). Denver: 8.8% of rushes faced (37/419). Los Angeles: 12.2% of carries (61/501). Denver: 11.9% of rushes faced (50/419). Los Angeles: 13.2% of carries (66/501). Denver: 12.6% of rushes faced (53/419). Los Angeles: 31.9% of carries (160/501). Denver: 26.3% of rushes faced (110/419). Los Angeles: 13.6% of carries (68/501). Denver: 15.5% of rushes faced (65/419). Los Angeles: 13.6% of carries (68/501). Denver: 15.3% of rushes faced (64/419). Los Angeles: 8.8% of carries (44/501). Denver: 9.1% of rushes faced (38/419)."'
+  - 'button "Pass shares. Los Angeles: 15.7% of targeted throws (107/680) travel 20+ yd in the air. Denver: 14.3% of targets faced (86/602) in the same depth group. Los Angeles: 22.9% of targeted throws (156/680) travel 10–19 yd in the air. Denver: 18.9% of targets faced (114/602) in the same depth group. Los Angeles: 52.1% of targeted throws (354/680) travel 0–9 yd in the air. Denver: 50.7% of targets faced (305/602) in the same depth group. Los Angeles: 9.3% of targeted throws (63/680) travel < 0 yd in the air. Denver: 16.1% of targets faced (97/602) in the same depth group."'
+- group "LA @ DEN":
+  - button "New conversation"
+  - button "Builds"
+  - button "Saved answers and history"
+  - button "Expand chat"
+  - button "Close chat"
+  - group: Chat needs a complete saved game. This game has a partial forecast. You can keep a draft here.
+  - textbox "Ask about this game"
+  - button "Send question" [disabled]
+- button "Go to The count, 1 of 3"
+- button "Go to Market & model · How the points arrive, 2 of 3"
+- button "Go to Players & updates, 3 of 3"

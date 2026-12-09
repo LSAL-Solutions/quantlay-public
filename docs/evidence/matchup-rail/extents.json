@@ -1,0 +1,444 @@
+[
+  {
+    "render": "saved-1848-dark",
+    "viewport": [
+      1848.0,
+      560.0
+    ],
+    "devicePixelRatio": 1,
+    "textScale": 1.0,
+    "railWidth": 1800.0,
+    "mediaHeight": 176.0,
+    "glyph": 128.0,
+    "gap": 12.0,
+    "fittedExtents": [
+      360.0,
+      360.0,
+      360.0,
+      360.0,
+      144.0,
+      144.0
+    ],
+    "slots": [
+      {
+        "game": "den-kc",
+        "openness": 1.0,
+        "left": 6.0,
+        "width": 360.0
+      },
+      {
+        "game": "sf-la",
+        "openness": 1.0,
+        "left": 378.0,
+        "width": 360.0
+      },
+      {
+        "game": "buf-mia",
+        "openness": 1.0,
+        "left": 750.0,
+        "width": 360.0
+      },
+      {
+        "game": "gb-chi",
+        "openness": 1.0,
+        "left": 1122.0,
+        "width": 360.0
+      },
+      {
+        "game": "bal-cin",
+        "openness": 0.0,
+        "left": 1494.0,
+        "width": 144.0
+      },
+      {
+        "game": "phi-dal",
+        "openness": 0.0,
+        "left": 1650.0,
+        "width": 144.0
+      }
+    ]
+  },
+  {
+    "render": "saved-1280-dark",
+    "viewport": [
+      1280.0,
+      560.0
+    ],
+    "devicePixelRatio": 1,
+    "textScale": 1.0,
+    "railWidth": 1232.0,
+    "mediaHeight": 176.0,
+    "glyph": 128.0,
+    "gap": 12.0,
+    "fittedExtents": [
+      294.6666666666667,
+      294.6666666666667,
+      294.6666666666667,
+      144.0,
+      144.0
+    ],
+    "slots": [
+      {
+        "game": "den-kc",
+        "openness": 1.0,
+        "left": 6.0,
+        "width": 294.75101378751015
+      },
+      {
+        "game": "sf-la",
+        "openness": 1.0,
+        "left": 312.75101378751015,
+        "width": 294.75101378751015
+      },
+      {
+        "game": "buf-mia",
+        "openness": 1.0,
+        "left": 619.5020275750203,
+        "width": 294.75101378751015
+      },
+      {
+        "game": "gb-chi",
+        "openness": 0.0,
+        "left": 926.2530413625304,
+        "width": 143.87347931873478
+      },
+      {
+        "game": "bal-cin",
+        "openness": 0.0,
+        "left": 1082.1265206812652,
+        "width": 143.87347931873478
+      }
+    ]
+  },
+  {
+    "render": "saved-1024-dark",
+    "viewport": [
+      1024.0,
+      560.0
+    ],
+    "devicePixelRatio": 1,
+    "textScale": 1.0,
+    "railWidth": 976.0,
+    "mediaHeight": 160.0,
+    "glyph": 100.0,
+    "gap": 12.0,
+    "fittedExtents": [
+      400.0,
+      400.0,
+      116.0
+    ],
+    "slots": [
+      {
+        "game": "den-kc",
+        "openness": 1.0,
+        "left": 6.0,
+        "width": 400.0
+      },
+      {
+        "game": "sf-la",
+        "openness": 1.0,
+        "left": 418.0,
+        "width": 400.0
+      },
+      {
+        "game": "buf-mia",
+        "openness": 0.0,
+        "left": 830.0,
+        "width": 116.0
+      }
+    ]
+  },
+  {
+    "render": "saved-390-dark",
+    "viewport": [
+      390.0,
+      560.0
+    ],
+    "devicePixelRatio": 1,
+    "textScale": 1.0,
+    "railWidth": 342.0,
+    "mediaHeight": 140.0,
+    "glyph": 64.0,
+    "gap": 8.0,
+    "fittedExtents": [
+      246.0,
+      80.0
+    ],
+    "slots": [
+      {
+        "game": "den-kc",
+        "openness": 1.0,
+        "left": 4.0,
+        "width": 246.0
+      },
+      {
+        "game": "sf-la",
+        "openness": 0.0,
+        "left": 258.0,
+        "width": 80.0
+      }
+    ]
+  },
+  {
+    "render": "saved-320-dark",
+    "viewport": [
+      320.0,
+      560.0
+    ],
+    "devicePixelRatio": 1,
+    "textScale": 1.0,
+    "railWidth": 272.0,
+    "mediaHeight": 140.0,
+    "glyph": 64.0,
+    "gap": 8.0,
+    "fittedExtents": [
+      264.0
+    ],
+    "slots": [
+      {
+        "game": "den-kc",
+        "openness": 1.0,
+        "left": 4.0,
+        "width": 264.0
+      }
+    ]
+  },
+  {
+    "render": "saved-844x390-dark",
+    "viewport": [
+      844.0,
+      390.0
+    ],
+    "devicePixelRatio": 1,
+    "textScale": 1.0,
+    "railWidth": 796.0,
+    "mediaHeight": 160.0,
+    "glyph": 100.0,
+    "gap": 12.0,
+    "fittedExtents": [
+      322.0,
+      322.0,
+      116.0
+    ],
+    "slots": [
+      {
+        "game": "den-kc",
+        "openness": 1.0,
+        "left": 6.0,
+        "width": 322.0
+      },
+      {
+        "game": "sf-la",
+        "openness": 1.0,
+        "left": 340.0,
+        "width": 322.0
+      },
+      {
+        "game": "buf-mia",
+        "openness": 0.0,
+        "left": 674.0,
+        "width": 116.0
+      }
+    ]
+  },
+  {
+    "render": "saved-rail-599-dark",
+    "viewport": [
+      647.0,
+      560.0
+    ],
+    "devicePixelRatio": 1,
+    "textScale": 1.0,
+    "railWidth": 599.0,
+    "mediaHeight": 140.0,
+    "glyph": 64.0,
+    "gap": 8.0,
+    "fittedExtents": [
+      400.0,
+      80.0
+    ],
+    "slots": [
+      {
+        "game": "den-kc",
+        "openness": 1.0,
+        "left": 4.0,
+        "width": 400.0
+      },
+      {
+        "game": "sf-la",
+        "openness": 0.0,
+        "left": 412.0,
+        "width": 80.0
+      }
+    ]
+  },
+  {
+    "render": "saved-rail-600-dark",
+    "viewport": [
+      648.0,
+      560.0
+    ],
+    "devicePixelRatio": 1,
+    "textScale": 1.0,
+    "railWidth": 600.0,
+    "mediaHeight": 160.0,
+    "glyph": 100.0,
+    "gap": 12.0,
+    "fittedExtents": [
+      400.0,
+      116.0
+    ],
+    "slots": [
+      {
+        "game": "den-kc",
+        "openness": 1.0,
+        "left": 6.0,
+        "width": 400.0
+      },
+      {
+        "game": "sf-la",
+        "openness": 0.0,
+        "left": 418.0,
+        "width": 116.0
+      }
+    ]
+  },
+  {
+    "render": "saved-rail-1099-dark",
+    "viewport": [
+      1147.0,
+      560.0
+    ],
+    "devicePixelRatio": 1,
+    "textScale": 1.0,
+    "railWidth": 1099.0,
+    "mediaHeight": 160.0,
+    "glyph": 100.0,
+    "gap": 12.0,
+    "fittedExtents": [
+      311.6666666666667,
+      311.6666666666667,
+      311.6666666666667,
+      116.0
+    ],
+    "slots": [
+      {
+        "game": "den-kc",
+        "openness": 1.0,
+        "left": 6.0,
+        "width": 311.7054545454546
+      },
+      {
+        "game": "sf-la",
+        "openness": 1.0,
+        "left": 329.7054545454546,
+        "width": 311.7054545454546
+      },
+      {
+        "game": "buf-mia",
+        "openness": 1.0,
+        "left": 653.4109090909092,
+        "width": 311.7054545454546
+      },
+      {
+        "game": "gb-chi",
+        "openness": 0.0,
+        "left": 977.1163636363638,
+        "width": 115.88363636363647
+      }
+    ]
+  },
+  {
+    "render": "saved-rail-1100-dark",
+    "viewport": [
+      1148.0,
+      560.0
+    ],
+    "devicePixelRatio": 1,
+    "textScale": 1.0,
+    "railWidth": 1100.0,
+    "mediaHeight": 176.0,
+    "glyph": 128.0,
+    "gap": 12.0,
+    "fittedExtents": [
+      302.6666666666667,
+      302.6666666666667,
+      302.6666666666667,
+      144.0
+    ],
+    "slots": [
+      {
+        "game": "den-kc",
+        "openness": 1.0,
+        "left": 6.0,
+        "width": 302.71389645776566
+      },
+      {
+        "game": "sf-la",
+        "openness": 1.0,
+        "left": 320.71389645776566,
+        "width": 302.71389645776566
+      },
+      {
+        "game": "buf-mia",
+        "openness": 1.0,
+        "left": 635.4277929155313,
+        "width": 302.7138964577656
+      },
+      {
+        "game": "gb-chi",
+        "openness": 0.0,
+        "left": 950.1416893732969,
+        "width": 143.8583106267031
+      }
+    ]
+  },
+  {
+    "render": "saved-320-dark-200pct",
+    "viewport": [
+      320.0,
+      760.0
+    ],
+    "devicePixelRatio": 1,
+    "textScale": 2.0,
+    "railWidth": 288.0,
+    "mediaHeight": 140.0,
+    "glyph": 64.0,
+    "gap": 8.0,
+    "fittedExtents": [
+      280.0
+    ],
+    "slots": [
+      {
+        "game": "den-kc",
+        "openness": 1.0,
+        "left": 4.0,
+        "width": 280.0
+      }
+    ]
+  },
+  {
+    "render": "saved-390-dark-200pct",
+    "viewport": [
+      390.0,
+      760.0
+    ],
+    "devicePixelRatio": 1,
+    "textScale": 2.0,
+    "railWidth": 358.0,
+    "mediaHeight": 140.0,
+    "glyph": 64.0,
+    "gap": 8.0,
+    "fittedExtents": [
+      350.0
+    ],
+    "slots": [
+      {
+        "game": "den-kc",
+        "openness": 1.0,
+        "left": 4.0,
+        "width": 350.0
+      }
+    ]
+  }
+]

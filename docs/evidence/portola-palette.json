@@ -1,0 +1,2012 @@
+{
+ "source": "https://portolapaints.com/collections/new-standard-1-2",
+ "sampledAt": "2026-09-18",
+ "method": "Median RGB of the central 50% of the official digital swatch (first product image, 240px). Every chip sampled flat (channel spread <= 6). Display references, not paint specifications. Companion to roman-clay-palette.json; together they are the 263-shade pigment library the team plaster is laid from.",
+ "gates": {
+  "recognition": "pigment OKLCh hue within 12 deg of the team's published colour; laid within 26 L* deeper or 32 L* lighter of that colour (15 L* lighter for warm reds, which turn pink); chroma floor = min(.62 x max chroma sRGB holds at that luminance, .52 x min(anchor Lab C*, 34)); neutral identities instead get a Lab C* ceiling of 7",
+  "text": "the surface's ink (bone or charcoal, chosen per surface) clears 4.5:1 at alpha .9 over the finished texture, including the grain extremes and all three player-chip variations",
+  "finish": "the grain may not wash out more than 45% of the pigment's chroma",
+  "ground": "dE2000 >= 10 from every tone the site chrome wears (dark and light surface ramps, tools-bar clay)",
+  "rule": "the hue window is never widened by a solver. A team with no passing pigment is reported and takes an explicitly recorded team-derived family."
+ },
+ "teamDerived": {
+  "MIN": {
+   "reason": "of 263 shades exactly one sits within 25 deg of Vikings purple (Magic Potion #B9B5BD) and it is near neutral at C* 4.6",
+   "anchor": "#4F2683",
+   "status": "ACCEPTED",
+   "family": [
+    {
+     "role": "base",
+     "hex": "#553B7F",
+     "ink": "bone",
+     "worstUnderShippedPlaster": 4.59,
+     "note": "the preferred #674D93 measures 3.70:1 under the shipped bone pooling (conservative stack) and the texture is not to change; #553B7F is the smallest in-family lightness step that clears it. #674D93 and #5F3896 kept on record"
+    },
+    {
+     "role": "lighter",
+     "hex": "#B8A6DE",
+     "ink": "carbon"
+    },
+    {
+     "role": "deeper",
+     "hex": "#472A71",
+     "ink": "bone"
+    }
+   ],
+   "fallback": {
+    "hex": "#5F3896",
+    "ink": "bone",
+    "texturedContrast": {
+     "matte": 5.76,
+     "trowel": 5.42
+    },
+    "why": "the lightest bone-ink purple that survived the louder trowel; kept as the measured fallback"
+   }
+  },
+  "GB": {
+   "kind": "digital exception",
+   "identityAnchor": "#203731",
+   "decorativeAnchor": "#2F573C",
+   "hueRangeDeg": "152.5\u2013153.3 (OKLCh)",
+   "status": "INSTALLED \u2014 awaiting composite review",
+   "reason": "no dark chromatic green at the identity anchor hue (176 deg) survives the grain; raising chroma there reads sea-green",
+   "family": [
+    {
+     "role": "deeper",
+     "hex": "#1B3824",
+     "ink": "bone",
+     "texturedContrast": {
+      "trowelBefore": 7.72,
+      "matte": 8.65
+     }
+    },
+    {
+     "role": "base",
+     "hex": "#285036",
+     "ink": "bone",
+     "worstUnderShippedPlaster": 4.6,
+     "note": "one step deeper than the specified #2F573C (4.25 under the shipped pooling)"
+    },
+    {
+     "role": "lighter",
+     "hex": "#9DC2A7",
+     "ink": "carbon",
+     "texturedContrast": {
+      "trowelBefore": 5.88,
+      "matte": 6.38
+     }
+    }
+   ],
+   "fallback": {
+    "hex": "#0B372E",
+    "why": "the earlier provisional sea-green at the identity hue"
+   }
+  }
+ },
+ "assignment": {
+  "ARI": {
+   "anchor": "#97233F",
+   "pigment": "Foxy",
+   "pigmentHex": "#A5454E",
+   "collection": "NewStandard",
+   "base": "#872332",
+   "lighter": "#872332",
+   "deeper": "#490E17",
+   "ink": "bone",
+   "texturedContrast": 4.6,
+   "siteDE2000": 13.61
+  },
+  "ATL": {
+   "anchor": "#A71930",
+   "pigment": "Toro Rosso",
+   "pigmentHex": "#8D2E2E",
+   "collection": "NewStandard",
+   "base": "#892325",
+   "lighter": "#892325",
+   "deeper": "#4A0E0F",
+   "ink": "bone",
+   "texturedContrast": 4.6,
+   "siteDE2000": 14.61
+  },
+  "BAL": {
+   "anchor": "#241773",
+   "pigment": "Nightlife",
+   "pigmentHex": "#242A46",
+   "collection": "NewStandard",
+   "base": "#3E476E",
+   "lighter": "#3E476E",
+   "deeper": "#1E233D",
+   "ink": "bone",
+   "texturedContrast": 4.73,
+   "siteDE2000": 15.53
+  },
+  "BUF": {
+   "anchor": "#00338D",
+   "pigment": "Cobalt",
+   "pigmentHex": "#234E89",
+   "collection": "NewStandard",
+   "base": "#2D4A72",
+   "lighter": "#2D4A72",
+   "deeper": "#02234F",
+   "ink": "bone",
+   "texturedContrast": 4.61,
+   "siteDE2000": 15.62
+  },
+  "CAR": {
+   "anchor": "#0085CA",
+   "pigment": "Illusion",
+   "pigmentHex": "#ADC7DE",
+   "collection": "NewStandard",
+   "base": "#99BBD9",
+   "lighter": "#BBD7F0",
+   "deeper": "#25435B",
+   "ink": "carbon",
+   "texturedContrast": 4.77,
+   "siteDE2000": 22.1,
+   "note": "pigment step #90B1CF gave 4.33:1 for charcoal ink under the shipped carbon pooling; lifted one OKLab lightness step on the same hue to 4.71:1"
+  },
+  "CHI": {
+   "anchor": "#0B162A",
+   "pigment": "Cobalt",
+   "pigmentHex": "#234E89",
+   "collection": "NewStandard",
+   "base": "#003576",
+   "lighter": "#2D4A72",
+   "deeper": "#082449",
+   "ink": "bone",
+   "texturedContrast": 5.74,
+   "siteDE2000": 19.85
+  },
+  "CIN": {
+   "anchor": "#FB4F14",
+   "pigment": "Hopper",
+   "pigmentHex": "#B25A42",
+   "collection": "NewStandard",
+   "base": "#FE997D",
+   "lighter": "#FE997E",
+   "deeper": "#EEA08A",
+   "ink": "carbon",
+   "texturedContrast": 4.89,
+   "siteDE2000": 16.55,
+   "shippedPlasterSteps": [
+    {
+     "role": "base",
+     "was": "#F79377",
+     "now": "#FE997D",
+     "ink": "carbon",
+     "worstUnderShippedPlaster": 4.6,
+     "oklabDeltaL": 0.02,
+     "siteDE2000": 16.3
+    },
+    {
+     "role": "deeper",
+     "was": "#E2957F",
+     "now": "#EEA08A",
+     "ink": "carbon",
+     "worstUnderShippedPlaster": 4.58,
+     "oklabDeltaL": 0.036,
+     "siteDE2000": 13.1
+    }
+   ]
+  },
+  "CLE": {
+   "anchor": "#311D00",
+   "pigment": "Academy",
+   "pigmentHex": "#E1BD8F",
+   "collection": "NewStandard",
+   "base": "#553500",
+   "lighter": "#513C20",
+   "deeper": "#443014",
+   "ink": "bone",
+   "texturedContrast": 4.63,
+   "siteDE2000": 19.53
+  },
+  "DAL": {
+   "anchor": "#041E42",
+   "pigment": "Cobalt",
+   "pigmentHex": "#234E89",
+   "collection": "NewStandard",
+   "base": "#002352",
+   "lighter": "#11478D",
+   "deeper": "#002352",
+   "ink": "bone",
+   "texturedContrast": 7.73,
+   "siteDE2000": 18.68
+  },
+  "DEN": {
+   "anchor": "#00234c",
+   "pigment": "Illusion",
+   "pigmentHex": "#ADC7DE",
+   "collection": "NewStandard",
+   "base": "#18364E",
+   "lighter": "#2C475D",
+   "deeper": "#0F2A3F",
+   "ink": "bone",
+   "texturedContrast": 6.04,
+   "siteDE2000": 12.04
+  },
+  "DET": {
+   "anchor": "#004e89",
+   "pigment": "Cobalt",
+   "pigmentHex": "#234E89",
+   "collection": "NewStandard",
+   "base": "#00428E",
+   "lighter": "#2D4A72",
+   "deeper": "#082449",
+   "ink": "bone",
+   "texturedContrast": 4.75,
+   "siteDE2000": 20.89
+  },
+  "GB": {
+   "anchor": "#203731",
+   "pigment": "Packers Forest (digital exception)",
+   "pigmentHex": "#203731",
+   "collection": "DigitalException",
+   "base": "#285036",
+   "lighter": "#9DC2A7",
+   "deeper": "#1B3824",
+   "ink": "bone",
+   "texturedContrast": 5.36,
+   "siteDE2000": 15.34,
+   "shippedPlasterSteps": [
+    {
+     "role": "base",
+     "was": "#2F573C",
+     "now": "#285036",
+     "ink": "bone",
+     "worstUnderShippedPlaster": 4.6,
+     "oklabDeltaL": -0.024,
+     "siteDE2000": 18.7
+    }
+   ]
+  },
+  "HOU": {
+   "anchor": "#03202F",
+   "pigment": "Kimono",
+   "pigmentHex": "#14566B",
+   "collection": "NewStandard",
+   "base": "#004254",
+   "lighter": "#224957",
+   "deeper": "#06303D",
+   "ink": "bone",
+   "texturedContrast": 4.57,
+   "siteDE2000": 13.58
+  },
+  "IND": {
+   "anchor": "#002C5F",
+   "pigment": "Illusion",
+   "pigmentHex": "#ADC7DE",
+   "collection": "NewStandard",
+   "base": "#294760",
+   "lighter": "#294760",
+   "deeper": "#0B2A41",
+   "ink": "bone",
+   "texturedContrast": 4.79,
+   "siteDE2000": 12.06
+  },
+  "JAX": {
+   "anchor": "#006778",
+   "pigment": "Kimono",
+   "pigmentHex": "#14566B",
+   "collection": "NewStandard",
+   "base": "#6BBFDE",
+   "lighter": "#91BACA",
+   "deeper": "#06303D",
+   "ink": "carbon",
+   "texturedContrast": 4.72,
+   "siteDE2000": 28.01,
+   "shippedPlasterSteps": [
+    {
+     "role": "base",
+     "was": "#5EB2D1",
+     "now": "#6BBFDE",
+     "ink": "carbon",
+     "worstUnderShippedPlaster": 4.61,
+     "oklabDeltaL": 0.04,
+     "siteDE2000": 26.6
+    },
+    {
+     "role": "lighter",
+     "was": "#8BB4C4",
+     "now": "#91BACA",
+     "ink": "carbon",
+     "worstUnderShippedPlaster": 4.6,
+     "oklabDeltaL": 0.02,
+     "siteDE2000": 21.3
+    }
+   ]
+  },
+  "KC": {
+   "anchor": "#E31837",
+   "pigment": "Foxy",
+   "pigmentHex": "#A5454E",
+   "collection": "NewStandard",
+   "base": "#75001F",
+   "lighter": "#7B3037",
+   "deeper": "#75001F",
+   "ink": "bone",
+   "texturedContrast": 5.44,
+   "siteDE2000": 15.6
+  },
+  "LAC": {
+   "anchor": "#007BC7",
+   "pigment": "Cobalt",
+   "pigmentHex": "#234E89",
+   "collection": "NewStandard",
+   "base": "#82B7FF",
+   "lighter": "#A7C8F8",
+   "deeper": "#203C64",
+   "ink": "carbon",
+   "texturedContrast": 4.73,
+   "siteDE2000": 27.64,
+   "shippedPlasterSteps": [
+    {
+     "role": "base",
+     "was": "#78B0FE",
+     "now": "#82B7FF",
+     "ink": "carbon",
+     "worstUnderShippedPlaster": 4.61,
+     "oklabDeltaL": 0.02,
+     "siteDE2000": 26.4
+    }
+   ]
+  },
+  "LAR": {
+   "anchor": "#003594",
+   "pigment": "Cobalt",
+   "pigmentHex": "#234E89",
+   "collection": "NewStandard",
+   "base": "#18345A",
+   "lighter": "#11478D",
+   "deeper": "#002352",
+   "ink": "bone",
+   "texturedContrast": 6.27,
+   "siteDE2000": 15.95
+  },
+  "LV": {
+   "anchor": "#A5ACAF",
+   "pigment": "Magic Potion",
+   "pigmentHex": "#B9B5BD",
+   "collection": "NewStandard",
+   "base": "#B1ACB6",
+   "lighter": "#B1ACB6",
+   "deeper": "#B1ACB6",
+   "ink": "carbon",
+   "texturedContrast": 4.73,
+   "siteDE2000": 10.42,
+   "note": "kept at the pigment step by user ruling 19 Sep"
+  },
+  "MIA": {
+   "anchor": "#005778",
+   "pigment": "Kimono",
+   "pigmentHex": "#14566B",
+   "collection": "NewStandard",
+   "base": "#06303D",
+   "lighter": "#224957",
+   "deeper": "#06303D",
+   "ink": "bone",
+   "texturedContrast": 6.05,
+   "siteDE2000": 11.64
+  },
+  "MIN": {
+   "anchor": "#4F2683",
+   "pigment": "Vikings Purple (team-derived)",
+   "pigmentHex": "#4F2683",
+   "collection": "TeamDerived",
+   "base": "#553B7F",
+   "lighter": "#BDABE3",
+   "deeper": "#472A71",
+   "ink": "bone",
+   "texturedContrast": 4.54,
+   "siteDE2000": 19.65,
+   "shippedPlasterSteps": [
+    {
+     "role": "base",
+     "was": "#674D93",
+     "now": "#553B7F",
+     "ink": "bone",
+     "worstUnderShippedPlaster": 4.59,
+     "oklabDeltaL": -0.064,
+     "siteDE2000": 18.9
+    },
+    {
+     "role": "lighter",
+     "was": "#B8A6DE",
+     "now": "#BDABE3",
+     "ink": "carbon",
+     "worstUnderShippedPlaster": 4.6,
+     "oklabDeltaL": 0.016,
+     "siteDE2000": 20.7
+    }
+   ]
+  },
+  "NE": {
+   "anchor": "#002244",
+   "pigment": "Illusion",
+   "pigmentHex": "#ADC7DE",
+   "collection": "NewStandard",
+   "base": "#0F2639",
+   "lighter": "#334B60",
+   "deeper": "#0F2639",
+   "ink": "bone",
+   "texturedContrast": 7.55,
+   "siteDE2000": 11.0
+  },
+  "NO": {
+   "anchor": "#9f8958",
+   "pigment": "Roma",
+   "pigmentHex": "#EBBA44",
+   "collection": "NewStandard",
+   "base": "#FDD57C",
+   "lighter": "#FEDC92",
+   "deeper": "#D1AF66",
+   "ink": "carbon",
+   "texturedContrast": 7.96,
+   "siteDE2000": 17.31,
+   "shippedPlasterSteps": [
+    {
+     "role": "deeper",
+     "was": "#C5A45B",
+     "now": "#D1AF66",
+     "ink": "carbon",
+     "worstUnderShippedPlaster": 4.58,
+     "oklabDeltaL": 0.036,
+     "siteDE2000": 15.0
+    }
+   ]
+  },
+  "NYG": {
+   "anchor": "#0B2265",
+   "pigment": "Nightlife",
+   "pigmentHex": "#242A46",
+   "collection": "NewStandard",
+   "base": "#1B2246",
+   "lighter": "#414764",
+   "deeper": "#1B2246",
+   "ink": "bone",
+   "texturedContrast": 8.28,
+   "siteDE2000": 16.9
+  },
+  "NYJ": {
+   "anchor": "#003F2D",
+   "pigment": "Gypsy Eyes",
+   "pigmentHex": "#AFC5B7",
+   "collection": "NewStandard",
+   "base": "#304A3B",
+   "lighter": "#304A3B",
+   "deeper": "#1E3427",
+   "ink": "bone",
+   "texturedContrast": 4.6,
+   "siteDE2000": 13.74
+  },
+  "PHI": {
+   "anchor": "#004C54",
+   "pigment": "Playa",
+   "pigmentHex": "#C6E7E8",
+   "collection": "NewStandard",
+   "base": "#1E4647",
+   "lighter": "#2E494A",
+   "deeper": "#193435",
+   "ink": "bone",
+   "texturedContrast": 4.64,
+   "siteDE2000": 12.77
+  },
+  "PIT": {
+   "anchor": "#FFB612",
+   "pigment": "Dylan",
+   "pigmentHex": "#E3B64C",
+   "collection": "NewStandard",
+   "base": "#D3AE5E",
+   "lighter": "#FCDD98",
+   "deeper": "#D3AE5E",
+   "ink": "carbon",
+   "texturedContrast": 4.62,
+   "siteDE2000": 17.35,
+   "shippedPlasterSteps": [
+    {
+     "role": "base",
+     "was": "#C7A352",
+     "now": "#D3AE5E",
+     "ink": "carbon",
+     "worstUnderShippedPlaster": 4.56,
+     "oklabDeltaL": 0.036,
+     "siteDE2000": 16.1
+    },
+    {
+     "role": "deeper",
+     "was": "#C7A352",
+     "now": "#D3AE5E",
+     "ink": "carbon",
+     "worstUnderShippedPlaster": 4.56,
+     "oklabDeltaL": 0.036,
+     "siteDE2000": 16.1
+    }
+   ]
+  },
+  "SEA": {
+   "anchor": "#69be28",
+   "pigment": "Pioneer",
+   "pigmentHex": "#546C45",
+   "collection": "NewStandard",
+   "base": "#C7EBB1",
+   "lighter": "#C7EBB1",
+   "deeper": "#A5BB98",
+   "ink": "carbon",
+   "texturedContrast": 8.25,
+   "siteDE2000": 19.24,
+   "shippedPlasterSteps": [
+    {
+     "role": "deeper",
+     "was": "#99AE8C",
+     "now": "#A5BB98",
+     "ink": "carbon",
+     "worstUnderShippedPlaster": 4.61,
+     "oklabDeltaL": 0.04,
+     "siteDE2000": 16.9
+    }
+   ]
+  },
+  "SF": {
+   "anchor": "#AA0000",
+   "pigment": "Copper Rose",
+   "pigmentHex": "#BB7C68",
+   "collection": "NewStandard",
+   "base": "#772D14",
+   "lighter": "#733825",
+   "deeper": "#421E12",
+   "ink": "bone",
+   "texturedContrast": 4.73,
+   "siteDE2000": 15.02
+  },
+  "TB": {
+   "anchor": "#D50A0A",
+   "pigment": "Hopper",
+   "pigmentHex": "#B25A42",
+   "collection": "NewStandard",
+   "base": "#6C1900",
+   "lighter": "#713929",
+   "deeper": "#541F10",
+   "ink": "bone",
+   "texturedContrast": 5.48,
+   "siteDE2000": 17.16
+  },
+  "TEN": {
+   "anchor": "#4495D2",
+   "pigment": "Illusion",
+   "pigmentHex": "#ADC7DE",
+   "collection": "NewStandard",
+   "base": "#BBDEFD",
+   "lighter": "#BBDEFD",
+   "deeper": "#96B7D6",
+   "ink": "carbon",
+   "texturedContrast": 7.36,
+   "siteDE2000": 19.63,
+   "shippedPlasterSteps": [
+    {
+     "role": "deeper",
+     "was": "#90B1CF",
+     "now": "#96B7D6",
+     "ink": "carbon",
+     "worstUnderShippedPlaster": 4.58,
+     "oklabDeltaL": 0.02,
+     "siteDE2000": 21.5
+    }
+   ]
+  },
+  "WAS": {
+   "anchor": "#5A1414",
+   "pigment": "Toro Rosso",
+   "pigmentHex": "#8D2E2E",
+   "collection": "NewStandard",
+   "base": "#60000B",
+   "lighter": "#7C302F",
+   "deeper": "#4A0E0F",
+   "ink": "bone",
+   "texturedContrast": 6.52,
+   "siteDE2000": 16.44
+  }
+ },
+ "samples": [
+  {
+   "name": "White Cliffs",
+   "reference": "https://portolapaints.com/products/white-cliffs-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-1-White-Cliffs_e57ea295-05f3-4e81-98bb-eac7b9ce1dfc.png?v=1646140444",
+   "sample": "#FDFCF8"
+  },
+  {
+   "name": "Crisp",
+   "reference": "https://portolapaints.com/products/crisp-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-Crisp.png?v=1646177822",
+   "sample": "#FCFAF5"
+  },
+  {
+   "name": "Pure White",
+   "reference": "https://portolapaints.com/products/pure-white-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-10-Sea-Salt_69e3276f-17ae-46e7-8820-f32c1d785f4e.png?v=1646809270",
+   "sample": "#F1EDE9"
+  },
+  {
+   "name": "Trinket",
+   "reference": "https://portolapaints.com/products/trinket-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/4_PORTOLA-PAINTS-Trinket_1c3712e4-8466-4e83-bdc0-0b369512cde3.png?v=1646809274",
+   "sample": "#F9F6F2"
+  },
+  {
+   "name": "Appointment Only",
+   "reference": "https://portolapaints.com/products/appointment-only-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-4-Appointment-Only_6eb487fe-3609-42f8-8856-4637682e65ab.png?v=1646809279",
+   "sample": "#F7F4F1"
+  },
+  {
+   "name": "Mont Blanc",
+   "reference": "https://portolapaints.com/products/mont-blanc-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-2-Pure-White_fc5ce39e-974b-4a40-90b2-c7d10464f124.png?v=1646809285",
+   "sample": "#F9F8F7"
+  },
+  {
+   "name": "Coconut Oil",
+   "reference": "https://portolapaints.com/products/coconut-oil-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/7_PORTOLA-PAINTS-Coconut_Oil_201cb027-f366-4f3c-ac0f-4703ba66e6bc.png?v=1646809293",
+   "sample": "#F8F4ED"
+  },
+  {
+   "name": "Disco",
+   "reference": "https://portolapaints.com/products/disco-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Disco_3e1ca502-4bbb-45aa-9bb7-0e98713e772e.png?v=1646809298",
+   "sample": "#FAF9F0"
+  },
+  {
+   "name": "Sea Salt",
+   "reference": "https://portolapaints.com/products/sea-salt-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-10-Sea-Salt_24d70f42-8bdd-4f1e-97cc-e4c46ce856e4.png?v=1646809304",
+   "sample": "#F1EDE9"
+  },
+  {
+   "name": "Origami",
+   "reference": "https://portolapaints.com/products/origami-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-9-Origami_84bd7915-164e-4f17-baa0-4a484ff66640.png?v=1646996656",
+   "sample": "#F1EEE9"
+  },
+  {
+   "name": "Full Circle",
+   "reference": "https://portolapaints.com/products/full-circle-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-7-Full-Circle_88c181e2-1990-49bd-b902-603d4be624fd.png?v=1646809309",
+   "sample": "#EEEBE8"
+  },
+  {
+   "name": "Dimly Lit",
+   "reference": "https://portolapaints.com/products/dimly-lit-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/12_PORTOLA-PAINTS-Dimly_Lit_d83da4f5-f20a-46bf-a527-a8e026d55be3.png?v=1646809317",
+   "sample": "#EFE8E1"
+  },
+  {
+   "name": "Chateau",
+   "reference": "https://portolapaints.com/products/chateau-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-34-Chateu_ebe4bb2e-d396-4b20-9c82-81dc9de1e3a1.png?v=1646809322",
+   "sample": "#EAE5DF"
+  },
+  {
+   "name": "Snow Leopard",
+   "reference": "https://portolapaints.com/products/snow-leopard-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-3-Snow-Leopard_68ad86d4-6483-4a0a-a676-e831aadffd20.png?v=1646809329",
+   "sample": "#FFFCF4"
+  },
+  {
+   "name": "Table Linen",
+   "reference": "https://portolapaints.com/products/table-linen-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-53-Table-Linen_62650751-0f07-4d96-a70a-ebbaab1b3fc5.png?v=1646809334",
+   "sample": "#FCF8EA"
+  },
+  {
+   "name": "White Rabbit",
+   "reference": "https://portolapaints.com/products/white-rabbit-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_White-Rabbit_a3efe3cf-9966-4a9f-adff-5d3bb0247793.png?v=1646809339",
+   "sample": "#FDFAEF"
+  },
+  {
+   "name": "Canvas Bag",
+   "reference": "https://portolapaints.com/products/canvas-bag-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/33_PORTOLA-PAINTS-Canvas_Bag_27faa2ca-497f-4e37-9029-965181a0eb93.png?v=1646809345",
+   "sample": "#F3E8DE"
+  },
+  {
+   "name": "Cherokee",
+   "reference": "https://portolapaints.com/products/cherokee-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/9_PORTOLA-PAINTS-Cherokee_3325a565-4843-42c7-b381-a7bc5faa5bee.png?v=1646809356",
+   "sample": "#F1E7D8"
+  },
+  {
+   "name": "Shepherd",
+   "reference": "https://portolapaints.com/products/shepherd-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Shepherd_1b264942-3fb7-476f-9888-6b7d0f1444f0.png?v=1646809360",
+   "sample": "#F2E7D2"
+  },
+  {
+   "name": "Kinfolk",
+   "reference": "https://portolapaints.com/products/kinfolk-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Kinfolk_8155fca1-c95e-4e4d-9101-4d037d7c73b3.png?v=1646809367",
+   "sample": "#E4D7C1"
+  },
+  {
+   "name": "County Line",
+   "reference": "https://portolapaints.com/products/county-line-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_County-Line_83ed5eab-1e24-4735-8cc9-938a267045ab.png?v=1646809372",
+   "sample": "#F2E9DA"
+  },
+  {
+   "name": "Angelino",
+   "reference": "https://portolapaints.com/products/angelino-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Angelino_ab78778a-fec7-41f0-b9d9-50511df74dd6.png?v=1646809376",
+   "sample": "#E9DFCD"
+  },
+  {
+   "name": "Raffia",
+   "reference": "https://portolapaints.com/products/raffia-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Raffia_b54e873a-5f24-4c26-8182-f53dd725c60c.png?v=1646809380",
+   "sample": "#E1D6BD"
+  },
+  {
+   "name": "Gaspar",
+   "reference": "https://portolapaints.com/products/gaspar-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Gaspar_4f26a564-2af9-4884-b164-84ba0da07f9a.jpg?v=1646809385",
+   "sample": "#DCD1B7"
+  },
+  {
+   "name": "Scrimshaw",
+   "reference": "https://portolapaints.com/products/scrimshaw-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/32_PORTOLA-PAINTS-Scrimshaw_332e1167-8ab5-4a04-9431-a85b17debb8a.png?v=1646809389",
+   "sample": "#EDE6DC"
+  },
+  {
+   "name": "Figueroa",
+   "reference": "https://portolapaints.com/products/figueroa-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Figueroa_bcc7c085-07ac-4c43-9070-fd273ea7ab0e.png?v=1646809395",
+   "sample": "#F1EBDE"
+  },
+  {
+   "name": "Piano Room",
+   "reference": "https://portolapaints.com/products/piano-room-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Piano-Room-Acrylic.png?v=1641328213",
+   "sample": "#E7E0D7"
+  },
+  {
+   "name": "Chalet",
+   "reference": "https://portolapaints.com/products/chalet-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/32_PORTOLA-PAINTS-Chalet_4be78966-1e90-494d-9264-f7a9dbb6b00c.png?v=1646809401",
+   "sample": "#FBF4E3"
+  },
+  {
+   "name": "Pablo",
+   "reference": "https://portolapaints.com/products/pablo-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Pablo_2c78e63a-f820-4e6b-be03-dbc80660fa83.png?v=1646809405",
+   "sample": "#F8F0DB"
+  },
+  {
+   "name": "Wicker",
+   "reference": "https://portolapaints.com/products/wicker-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Wicker_21052dc7-08d0-4df8-b57e-1169f537f320.png?v=1646809409",
+   "sample": "#E9D7AC"
+  },
+  {
+   "name": "Millstone",
+   "reference": "https://portolapaints.com/products/millstone-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Millstone_7b4261e6-2035-4791-b218-d0d17bfaad6e.png?v=1646809411",
+   "sample": "#EDE0C2"
+  },
+  {
+   "name": "Sandlot",
+   "reference": "https://portolapaints.com/products/sandlot-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Sandlot_186cbaa4-4360-47c5-b400-d37b58ae1897.jpg?v=1646809415",
+   "sample": "#F0E9CF"
+  },
+  {
+   "name": "Doheny",
+   "reference": "https://portolapaints.com/products/doheny-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Doheny_bea66cd4-2cb7-4ffb-95da-ab48bd04bfa9.jpg?v=1646809419",
+   "sample": "#E6DBBB"
+  },
+  {
+   "name": "Plaster Of Paris",
+   "reference": "https://portolapaints.com/products/plaster-of-paris-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-17-Plaster-of-Paris_ba8e089f-edde-4f87-99c2-0244294f3a30.png?v=1646809423",
+   "sample": "#EEEDE7"
+  },
+  {
+   "name": "Drop Out",
+   "reference": "https://portolapaints.com/products/drop-out-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Drop-Out_252d3c0f-7c7b-4239-a3b2-d3c022c14985.jpg?v=1646809427",
+   "sample": "#F5F4EF"
+  },
+  {
+   "name": "Pumice",
+   "reference": "https://portolapaints.com/products/pumice-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-18-Pumice_6b9fe123-8179-4b16-a172-f80b7ac40c50.png?v=1646809431",
+   "sample": "#EAE8E0"
+  },
+  {
+   "name": "Nantucket",
+   "reference": "https://portolapaints.com/products/nantucket-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-19-Nantucket_79fe72a4-3e2b-4302-9250-a41b38e0dfa3.png?v=1646809435",
+   "sample": "#D1CAB7"
+  },
+  {
+   "name": "Cadet",
+   "reference": "https://portolapaints.com/products/cadet-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/40_PORTOLA-PAINTS-Cadet_7d1cdfc8-26b8-4e29-b896-5b170d97c41c.png?v=1646809440",
+   "sample": "#B0A897"
+  },
+  {
+   "name": "French Beige",
+   "reference": "https://portolapaints.com/products/french-beige-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-31-French-Beige_c2ea8af8-9d71-46fe-835b-d234a3852196.png?v=1646809445",
+   "sample": "#BFB9AB"
+  },
+  {
+   "name": "Pindari",
+   "reference": "https://portolapaints.com/products/pindari-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-32-Pindari_96d7e986-e9f7-4a60-828b-8a98e803d8a7.png?v=1646809449",
+   "sample": "#888378"
+  },
+  {
+   "name": "Search Party",
+   "reference": "https://portolapaints.com/products/search-party-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Search-Party_f904e613-00bb-4505-be3e-12e072a0fec2.jpg?v=1646809453",
+   "sample": "#A49F8C"
+  },
+  {
+   "name": "Tintype",
+   "reference": "https://portolapaints.com/products/tintype-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Tintype_b132c12d-a5c8-4435-ae76-e282684dd9a8.jpg?v=1646809459",
+   "sample": "#A7A39A"
+  },
+  {
+   "name": "Night Ride",
+   "reference": "https://portolapaints.com/products/night-ride-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Night-Ride_e59a5894-e443-4392-891f-b8310ffbb141.jpg?v=1646809465",
+   "sample": "#81807B"
+  },
+  {
+   "name": "Home Again",
+   "reference": "https://portolapaints.com/products/home-again-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Home-Again_54149476-b3a3-4c96-b071-ee510afbd8a4.jpg?v=1646809469",
+   "sample": "#E8E6DD"
+  },
+  {
+   "name": "Hope Ranch",
+   "reference": "https://portolapaints.com/products/hope-ranch-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-27-Hope-Ranch_802ca93f-1fd5-4082-a388-345dd54310dc.png?v=1646809473",
+   "sample": "#D0CDC4"
+  },
+  {
+   "name": "Dry Ground",
+   "reference": "https://portolapaints.com/products/dry-ground-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-30-Dry-Ground_b5b581a7-a8fd-49cf-9d88-17833019f342.png?v=1646809478",
+   "sample": "#BDB9AF"
+  },
+  {
+   "name": "Druid's Cape",
+   "reference": "https://portolapaints.com/products/druids-cape-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-20-Druids-Cape_09df5e86-ef51-4604-8c54-ab998dce44b4.png?v=1646809483",
+   "sample": "#B1ACA3"
+  },
+  {
+   "name": "Oh Deer!",
+   "reference": "https://portolapaints.com/products/oh-deer-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-57-Oh-Deer_003c9819-5389-4146-b3cd-5437e72fe310.png?v=1646809488",
+   "sample": "#9F9C95"
+  },
+  {
+   "name": "Base Camp",
+   "reference": "https://portolapaints.com/products/base-camp-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Base-Camp_e40f3df5-853c-4bf5-8096-008bfb5b121f.jpg?v=1646809492",
+   "sample": "#A4A49C"
+  },
+  {
+   "name": "Beachwood",
+   "reference": "https://portolapaints.com/products/beachwood-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-55-Beachwood_4ad3586a-4dc2-42c9-9990-8463093dd8e9.png?v=1646809496",
+   "sample": "#757570"
+  },
+  {
+   "name": "Quinn",
+   "reference": "https://portolapaints.com/products/quinn-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-56-Quinn_3fdc2518-ee75-41eb-be08-0ee51ed292d8.png?v=1646809501",
+   "sample": "#52534F"
+  },
+  {
+   "name": "Gem",
+   "reference": "https://portolapaints.com/products/gem-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-14-Gem_b817bc5a-6f7c-4b58-9c35-c0bb8d633431.png?v=1646809505",
+   "sample": "#EFEDE9"
+  },
+  {
+   "name": "Bishop",
+   "reference": "https://portolapaints.com/products/bishop-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Bishop_3c0dd874-249e-424c-8178-0a7c868534b3.jpg?v=1646809509",
+   "sample": "#F7F3EC"
+  },
+  {
+   "name": "River Rock",
+   "reference": "https://portolapaints.com/products/river-rock-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/46_PORTOLA-PAINTS-River_Rock_a4a66739-1a51-4fee-a639-0e8ab3253b8f.png?v=1646809515",
+   "sample": "#EDE5D9"
+  },
+  {
+   "name": "High Cliff",
+   "reference": "https://portolapaints.com/products/high-cliff-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-1-High-Cliffs_3f41b97d-ebc2-4dc4-b2ed-f6c5ecc81325.png?v=1646996370",
+   "sample": "#D1CAC4"
+  },
+  {
+   "name": "Dune Shack",
+   "reference": "https://portolapaints.com/products/dune-shack-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-33-Dune-Shack_f0e8ede8-dd3e-487b-b749-673de8ca139c.png?v=1646809519",
+   "sample": "#D7D0CA"
+  },
+  {
+   "name": "Harpoon",
+   "reference": "https://portolapaints.com/products/harpoon-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Harpoon_992bb9b7-f36c-4a2a-9cd0-336ecb19bfdb.jpg?v=1646809525",
+   "sample": "#DDD7CA"
+  },
+  {
+   "name": "White Smoke",
+   "reference": "https://portolapaints.com/products/white-smoke-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-36-White-Smoke_937d6c43-e3cd-4ed6-abd2-32b3c2fa637f.png?v=1646809534",
+   "sample": "#CBC1BA"
+  },
+  {
+   "name": "Ipanema",
+   "reference": "https://portolapaints.com/products/ipanema-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/47_PORTOLA-PAINTS-Ipanema_1dedf939-e5e7-439a-91a1-084cccf4cf51.png?v=1646809545",
+   "sample": "#D0C4B8"
+  },
+  {
+   "name": "Antlers",
+   "reference": "https://portolapaints.com/products/antlers-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-37-Antlers_a11c2d7c-f23e-400d-840b-07757653c272.png?v=1646809554",
+   "sample": "#C4B7AA"
+  },
+  {
+   "name": "Mouse",
+   "reference": "https://portolapaints.com/products/mouse-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-38-Mouse_62348bb1-1abe-4ba6-94f8-e006c7742049.png?v=1646809563",
+   "sample": "#A79D9A"
+  },
+  {
+   "name": "Brown Belt",
+   "reference": "https://portolapaints.com/products/brown-belt-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-39-Brown-Belt_622fa405-f1d0-48b0-b473-32d97ef4d8de.png?v=1646809570",
+   "sample": "#82726B"
+  },
+  {
+   "name": "Whitney Portal",
+   "reference": "https://portolapaints.com/products/whitney-portal-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/52_PORTOLA-PAINTS-Whitney_Portal_80faaeb7-cc62-4a83-b55f-e88dfaedbaa4.png?v=1646809580",
+   "sample": "#493B34"
+  },
+  {
+   "name": "Training Wheels",
+   "reference": "https://portolapaints.com/products/training-wheels-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/54_PORTOLA-PAINTS-Training_Wheels_4c5ae8aa-7fed-47e9-af6b-2ff15670f8a1.png?v=1646809590",
+   "sample": "#38332E"
+  },
+  {
+   "name": "Skyline",
+   "reference": "https://portolapaints.com/products/skyline-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/24_PORTOLA-PAINTS-Skyline_209cb3bf-f201-4ab4-a06c-9b97ddeabaa0.png?v=1646809598",
+   "sample": "#E5E3DC"
+  },
+  {
+   "name": "Soapstone",
+   "reference": "https://portolapaints.com/products/soapstone-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-8-Soapstone_4b52db2e-5d15-4e2c-89d6-35ab26f864f4.png?v=1646809607",
+   "sample": "#EAE9E4"
+  },
+  {
+   "name": "Wool",
+   "reference": "https://portolapaints.com/products/wool-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/23_PORTOLA-PAINTS-Wool_94c7e771-f9e4-4b20-a7ba-172cd3a6f48b.png?v=1646809614",
+   "sample": "#E4E2DE"
+  },
+  {
+   "name": "Stone 1",
+   "reference": "https://portolapaints.com/products/stone-1-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-21-Stone1_1545acbe-9011-445f-bb48-c7eefff47973.png?v=1646809625",
+   "sample": "#E4E1DB"
+  },
+  {
+   "name": "Stone 2",
+   "reference": "https://portolapaints.com/products/stone-2-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-22-Stone2_3f2fc3a4-5074-4a0e-be4d-9a228680b8ef.png?v=1646809635",
+   "sample": "#DCD9D3"
+  },
+  {
+   "name": "Stone 3",
+   "reference": "https://portolapaints.com/products/stone-3-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-23-Stone3_46d0aee9-31a3-4065-b811-dfa94f5b2b47.png?v=1646809646",
+   "sample": "#D3D1CB"
+  },
+  {
+   "name": "Stone 4",
+   "reference": "https://portolapaints.com/products/stone-4-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-24-Stone4_58f00908-f814-47e9-981c-5c215dbb5767.png?v=1646809654",
+   "sample": "#C7C4C0"
+  },
+  {
+   "name": "Dolphin",
+   "reference": "https://portolapaints.com/products/dolphin-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-26-Dolphin_3a47e2b6-6143-4457-b132-85c461c404fc.png?v=1646809663",
+   "sample": "#C1C1B9"
+  },
+  {
+   "name": "Mendo Morning",
+   "reference": "https://portolapaints.com/products/mendo-morning-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-13-Mendo-Morning_59e9d2f3-d48b-4c6a-863b-e9e9d7cf5cfc.png?v=1646809671",
+   "sample": "#EFECEA"
+  },
+  {
+   "name": "Dust Ruffle",
+   "reference": "https://portolapaints.com/products/dust-ruffle-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-12-Dust-Ruffle_6a639352-ccbc-463a-a187-1f624b337dff.png?v=1646809678",
+   "sample": "#E6E2DE"
+  },
+  {
+   "name": "Stockholm Sky",
+   "reference": "https://portolapaints.com/products/stockholm-sky-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-15-Stockholm-Sky_3c8ec4a3-2489-44b2-8202-b7463cd0b5ab.png?v=1646809686",
+   "sample": "#DEDDDB"
+  },
+  {
+   "name": "Skipping Stone",
+   "reference": "https://portolapaints.com/products/skipping-stone-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-25-Skipping-Stone_ba531887-920c-47a3-9cb9-b23571326f1a.png?v=1646809694",
+   "sample": "#C8C6C3"
+  },
+  {
+   "name": "Wings",
+   "reference": "https://portolapaints.com/products/wings-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-5-Wings_bff5d014-d11a-434a-9e80-1e2393b5effd.png?v=1646809702",
+   "sample": "#F6F6F4"
+  },
+  {
+   "name": "Cornice",
+   "reference": "https://portolapaints.com/products/cornice-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/17_PORTOLA-PAINTS-Cornice_32961da8-256d-436e-b38c-182c7371d7eb.png?v=1646809709",
+   "sample": "#EEECE8"
+  },
+  {
+   "name": "Window Pane",
+   "reference": "https://portolapaints.com/products/window-pane-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-11-Window-Pane_343ec8d3-f677-45d5-a981-cbc62dabac4d.png?v=1646809718",
+   "sample": "#F1F0EF"
+  },
+  {
+   "name": "Territory",
+   "reference": "https://portolapaints.com/products/territory-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-93-Territory_ceb84469-6cc0-4476-8985-350e8a985331.png?v=1646809724",
+   "sample": "#E0E0DE"
+  },
+  {
+   "name": "Elegance",
+   "reference": "https://portolapaints.com/products/elegance-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-94-Elegance_f42a5170-a3b4-4c1b-b201-abc13ec0edcc.png?v=1646809732",
+   "sample": "#C4C4C4"
+  },
+  {
+   "name": "Malmo",
+   "reference": "https://portolapaints.com/products/malmo-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-95-Malmo_f401889c-6dfb-4598-97d9-78a6d724611a.png?v=1646809741",
+   "sample": "#A9A8A7"
+  },
+  {
+   "name": "Boulder",
+   "reference": "https://portolapaints.com/products/boulder-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/LWM-Boulder.png?v=1666733546",
+   "sample": "#949494"
+  },
+  {
+   "name": "Albert Park",
+   "reference": "https://portolapaints.com/products/albert-park-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-97-Albert-Park_bc11e1d3-2ee8-4675-b24c-0cf40b22b5ed.png?v=1646809758",
+   "sample": "#A4A4A0"
+  },
+  {
+   "name": "Storm",
+   "reference": "https://portolapaints.com/products/storm-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-103-Storm_2e81bc35-5bd2-426e-b7c8-7ca1bb7ece05.png?v=1646809766",
+   "sample": "#5E5E61"
+  },
+  {
+   "name": "Carlin",
+   "reference": "https://portolapaints.com/products/carlin-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Carlin_8ff239be-1f08-4144-abec-c5132e700048.jpg?v=1646809773",
+   "sample": "#EEEBE6"
+  },
+  {
+   "name": "Birch",
+   "reference": "https://portolapaints.com/products/birch-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/61_PORTOLA-PAINTS-Birch_0f24f518-87ed-4d63-aae7-9a8f3096c16e.png?v=1646809781",
+   "sample": "#DBD7D3"
+  },
+  {
+   "name": "El Capitan",
+   "reference": "https://portolapaints.com/products/el-capitan-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/62_PORTOLA-PAINTS-El_Capitan_8d93708c-c854-474d-887a-14e7dacaa83d.png?v=1646809788",
+   "sample": "#C9C6C2"
+  },
+  {
+   "name": "Timber",
+   "reference": "https://portolapaints.com/products/timber-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/55_PORTOLA-PAINTS-Timber_ca714e69-a324-4f73-b8bb-9b4bf34bc86c.png?v=1646809796",
+   "sample": "#918D86"
+  },
+  {
+   "name": "Carbon",
+   "reference": "https://portolapaints.com/products/carbon-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-101-Carbon_6529c202-42da-4057-8641-06e46cbddb28.png?v=1646809804",
+   "sample": "#8C8888"
+  },
+  {
+   "name": "Pepper Sam",
+   "reference": "https://portolapaints.com/products/pepper-sam-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-40-Pepper-Sam_5656f920-a47b-4593-9ef0-e12a9ac149db.png?v=1646809816",
+   "sample": "#484141"
+  },
+  {
+   "name": "Half Life",
+   "reference": "https://portolapaints.com/products/half-life-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-102-Half-Life_516fe000-52f7-46fc-b3a1-dd7d974b418e.png?v=1646809824",
+   "sample": "#6E6A68"
+  },
+  {
+   "name": "Klamath",
+   "reference": "https://portolapaints.com/products/klamath-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/59_PORTOLA-PAINTS-Klamath_1087534e-ee36-4ee9-b6f4-5be79308f0fe.png?v=1646809834",
+   "sample": "#69625B"
+  },
+  {
+   "name": "Obey Grey",
+   "reference": "https://portolapaints.com/products/obey-grey-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-104-Obey-Grey_274e41ec-005a-4a5e-b1be-26e0bde776c1.png?v=1646809842",
+   "sample": "#4D4B4A"
+  },
+  {
+   "name": "Dark Secret",
+   "reference": "https://portolapaints.com/products/dark-secret-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-99-Dark-Secret_625b1753-fe23-4b81-86b3-c76f6ecdc9db.png?v=1646809851",
+   "sample": "#5F5E5C"
+  },
+  {
+   "name": "Oliver",
+   "reference": "https://portolapaints.com/products/oliver-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-100-Oliver_4ab0d54b-bf0f-4baf-a087-5c815dda6497.png?v=1646809861",
+   "sample": "#514F4D"
+  },
+  {
+   "name": "Rock Store",
+   "reference": "https://portolapaints.com/products/rock-store-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-98-Rock-Store_ca313298-ab79-4ee6-9559-5753a9e8a739.png?v=1646809868",
+   "sample": "#777978"
+  },
+  {
+   "name": "Underground",
+   "reference": "https://portolapaints.com/products/underground-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-109-Underground_a438ab57-2f57-4f48-837e-d3e3a258507c.png?v=1646809877",
+   "sample": "#575752"
+  },
+  {
+   "name": "Moonlight Drive",
+   "reference": "https://portolapaints.com/products/moonlight-drive-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-105-Moonlight-Drive_59ead569-e0cf-4229-9c1a-a32ea94f0ba6.png?v=1646809885",
+   "sample": "#4D4D4B"
+  },
+  {
+   "name": "Fade To Black",
+   "reference": "https://portolapaints.com/products/fade-to-black-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-110-Fade-To-Black_481746ba-8239-484c-80ae-287b5b18b327.png?v=1646809896",
+   "sample": "#434341"
+  },
+  {
+   "name": "Black Flag",
+   "reference": "https://portolapaints.com/products/black-flag-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-111-Black-Flag_7c52b01c-4c22-4256-9861-5cc9c83147e9.png?v=1646809903",
+   "sample": "#3E3E3E"
+  },
+  {
+   "name": "Mamba",
+   "reference": "https://portolapaints.com/products/mamba-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-112-Cobra_a4414109-932b-44ad-9e52-e88de2993335.png?v=1646809920",
+   "sample": "#2C2C2D"
+  },
+  {
+   "name": "Slipper",
+   "reference": "https://portolapaints.com/products/slipper-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-41-Slipper_5613438e-e881-4ea2-8818-b616b367fc02.png?v=1641329880",
+   "sample": "#F3EEEC"
+  },
+  {
+   "name": "Happenstance",
+   "reference": "https://portolapaints.com/products/happenstance-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/2_PORTOLA-PAINTS-Happenstance.png?v=1641328896",
+   "sample": "#E8DBD5"
+  },
+  {
+   "name": "El Mirage",
+   "reference": "https://portolapaints.com/products/el-mirage-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-43-El-Mirage_a40f557b-b8c8-4963-8ad2-c1805d6e6247.png?v=1646889124",
+   "sample": "#EADAD6"
+  },
+  {
+   "name": "Paris Pink",
+   "reference": "https://portolapaints.com/products/paris-pink-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-42-Paris-Pink_58da1fe5-534d-437e-a9f7-082828055030.png?v=1641329878",
+   "sample": "#FFF1F2"
+  },
+  {
+   "name": "White Elephant",
+   "reference": "https://portolapaints.com/products/white-elephant-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/5_PORTOLA-PAINTS-White_Elephant_fb1b52ff-3295-4a19-9a4b-4a65fdd83848.png?v=1646889138",
+   "sample": "#E1CCC7"
+  },
+  {
+   "name": "Penelope",
+   "reference": "https://portolapaints.com/products/penelope-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/7_PORTOLA-PAINTS-Penelope_2e56b482-8b35-4601-9442-0ffe8e7c5d96.png?v=1646889147",
+   "sample": "#D8C0BD"
+  },
+  {
+   "name": "Casa California",
+   "reference": "https://portolapaints.com/products/casa-california-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-44-Casa-California_fb58e74a-67ba-4bb0-9372-1c03fe77c3e6.png?v=1646889155",
+   "sample": "#D9B7B6"
+  },
+  {
+   "name": "Lucca",
+   "reference": "https://portolapaints.com/products/lucca-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Lucca_b1078c0f-5235-452c-a7e1-bcac92195871.png?v=1646889163",
+   "sample": "#D2B1A9"
+  },
+  {
+   "name": "Mission Rose",
+   "reference": "https://portolapaints.com/products/mission-rose-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/9_PORTOLA-PAINTS-Mission_Rose_1efa3110-738a-4bd2-a753-052dcd727a3a.png?v=1646889170",
+   "sample": "#BA8787"
+  },
+  {
+   "name": "Foxy",
+   "reference": "https://portolapaints.com/products/foxy-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-50-Foxy_8da99cce-98c0-4174-8c47-898ba88977a3.png?v=1646889177",
+   "sample": "#A5454E"
+  },
+  {
+   "name": "Canggu",
+   "reference": "https://portolapaints.com/products/canggu-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-51-Canggu_8a4749f8-e70e-447f-bc36-465beeb0ebd9.png?v=1646889185",
+   "sample": "#69333B"
+  },
+  {
+   "name": "Black Magic",
+   "reference": "https://portolapaints.com/products/black-magic-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-52-Black-Magic_e7746935-c963-492f-b3aa-f9f05bae3f4f.png?v=1646889192",
+   "sample": "#5A3940"
+  },
+  {
+   "name": "Spill The Wine",
+   "reference": "https://portolapaints.com/products/spill-the-wine-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/15_PORTOLA-PAINTS-Spill_The_Wine_c57666dd-c8e4-4465-875e-2daa87330e54.png?v=1646889199",
+   "sample": "#3A2A2A"
+  },
+  {
+   "name": "Ancient Scroll",
+   "reference": "https://portolapaints.com/products/ancient-scroll-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-48-Ancient-Scroll_18dafbf1-691d-49bf-87e1-8280a2243ee4.png?v=1646889207",
+   "sample": "#EADCD3"
+  },
+  {
+   "name": "Sawyer",
+   "reference": "https://portolapaints.com/products/sawyer-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Sawyer_ce489356-d3b9-4d35-8de4-3283f8c66c13.png?v=1646889215",
+   "sample": "#E9D8CA"
+  },
+  {
+   "name": "Angel's Landing",
+   "reference": "https://portolapaints.com/products/angels-landing-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-49-Angels-Landing_747cb19a-79f1-4f7d-8b7a-2341f02974e3.png?v=1646889224",
+   "sample": "#E1CEBE"
+  },
+  {
+   "name": "Carmel",
+   "reference": "https://portolapaints.com/products/carmel-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/17_PORTOLA-PAINTS-Carmel_3fc8a9eb-e2c4-42a9-8a71-05c0d2477159.png?v=1646889232",
+   "sample": "#EACFBA"
+  },
+  {
+   "name": "Southside",
+   "reference": "https://portolapaints.com/products/southside-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Southside_fdf30410-1df3-4ae0-8db4-328dfc9d1e45.png?v=1646889239",
+   "sample": "#E7CBBA"
+  },
+  {
+   "name": "Portofino",
+   "reference": "https://portolapaints.com/products/portofino-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Portofino.png?v=1641328349",
+   "sample": "#DBBBA4"
+  },
+  {
+   "name": "Rue",
+   "reference": "https://portolapaints.com/products/rue-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Rue_7a980057-d7d4-47d6-9504-0ebec760249d.png?v=1646889254",
+   "sample": "#B78763"
+  },
+  {
+   "name": "Rosa",
+   "reference": "https://portolapaints.com/products/rosa-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/19_PORTOLA-PAINTS-Rosa_e6c331e2-687f-432e-bc95-dee606b694c2.png?v=1646889261",
+   "sample": "#F6E1D7"
+  },
+  {
+   "name": "Jonny",
+   "reference": "https://portolapaints.com/products/jonny-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/20_PORTOLA-PAINTS-Jonny_4c40c723-4847-4cdd-9531-f32248a34518.png?v=1646889269",
+   "sample": "#EFB7A2"
+  },
+  {
+   "name": "Beauty School",
+   "reference": "https://portolapaints.com/products/beauty-school-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/22_PORTOLA-PAINTS-Beauty_School_700baf5c-ed41-4c0c-bbec-aa8120206e5f.png?v=1646889274",
+   "sample": "#F8D4BD"
+  },
+  {
+   "name": "Cape Cod Sunset",
+   "reference": "https://portolapaints.com/products/cape-cod-sunset-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/23_PORTOLA-PAINTS-Cape_Cod_Sunset_8144740c-3413-4182-823e-7811d0bb467f.png?v=1646889282",
+   "sample": "#ECA484"
+  },
+  {
+   "name": "Copper Rose",
+   "reference": "https://portolapaints.com/products/copper-rose-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/25_PORTOLA-PAINTS-Copper_Rose_47ea9390-27f8-482b-965a-0eac2383c730.png?v=1646889302",
+   "sample": "#BB7C68"
+  },
+  {
+   "name": "Moccasin",
+   "reference": "https://portolapaints.com/products/moccasin-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/26_PORTOLA-PAINTS-Moccasin_21c29fa4-794f-4455-ad8d-e8b1fb898aa8.png?v=1646889310",
+   "sample": "#A56744"
+  },
+  {
+   "name": "Lighthouse",
+   "reference": "https://portolapaints.com/products/lighthouse-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/27_PORTOLA-PAINTS-Lighthouse_6f085bcf-3dff-41f8-a0a1-b540cdb0b734.png?v=1646889320",
+   "sample": "#854D40"
+  },
+  {
+   "name": "Hopper",
+   "reference": "https://portolapaints.com/products/hopper-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Hopper_e6b41dac-d45f-4255-aaf0-cdc5ef395f32.png?v=1646889329",
+   "sample": "#B25A42"
+  },
+  {
+   "name": "Toro Rosso",
+   "reference": "https://portolapaints.com/products/toro-rosso-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/28_PORTOLA-PAINTS-Toro_Rosso_7ac9f216-6c1a-4455-b52f-c81ae8184a76.png?v=1646889337",
+   "sample": "#8D2E2E"
+  },
+  {
+   "name": "Old City",
+   "reference": "https://portolapaints.com/products/old-city-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/34_PORTOLA-PAINTS-Old_City_120daaad-4d3f-46e4-a077-ad209f7ee88b.png?v=1646889344",
+   "sample": "#F6E4CD"
+  },
+  {
+   "name": "Pink Pepper",
+   "reference": "https://portolapaints.com/products/pink-pepper-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/35_PORTOLA-PAINTS-Pink_Pepper_b7f7327f-e2d6-419b-9541-88c0391943f0.png?v=1646889352",
+   "sample": "#E4B994"
+  },
+  {
+   "name": "Penny Lane",
+   "reference": "https://portolapaints.com/products/penny-lane-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/36_PORTOLA-PAINTS-Penny_Lane_828c6195-b867-4b1b-acb2-20020f534a3e.png?v=1646889359",
+   "sample": "#B07549"
+  },
+  {
+   "name": "Academy",
+   "reference": "https://portolapaints.com/products/academy-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/37_PORTOLA-PAINTS-Academy_864d0b68-c41c-4ba4-9e8a-13a6f6e33b09.png?v=1646889367",
+   "sample": "#E1BD8F"
+  },
+  {
+   "name": "Golden Rust",
+   "reference": "https://portolapaints.com/products/golden-rust-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/38_PORTOLA-PAINTS-Golden_Rust_6e3e9c37-f27d-4979-ac18-fb292c589691.png?v=1646889375",
+   "sample": "#CB9357"
+  },
+  {
+   "name": "Joshua Tree",
+   "reference": "https://portolapaints.com/products/joshua-tree-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-54-Joshua-Tree_c85a6e88-25bd-4391-a3ba-25caed75c3c9.png?v=1646889386",
+   "sample": "#946226"
+  },
+  {
+   "name": "Thatch",
+   "reference": "https://portolapaints.com/products/thatch-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Thatch_2cdf9c00-f199-47ef-a50a-2cf179ede314.png?v=1646889394",
+   "sample": "#D9C085"
+  },
+  {
+   "name": "Calabria",
+   "reference": "https://portolapaints.com/products/calabria-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Calabria_8bbe4140-7fa4-452b-bbae-2836c45bfdd9.png?v=1646889403",
+   "sample": "#F4E2B2"
+  },
+  {
+   "name": "Marfa",
+   "reference": "https://portolapaints.com/products/marfa-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Marfa_92c7aaca-a226-4c6c-a403-bd874daeb69b.png?v=1646889411",
+   "sample": "#EAD59B"
+  },
+  {
+   "name": "Ceremony",
+   "reference": "https://portolapaints.com/products/ceremony-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Ceremony_c5775fb7-077e-4506-9760-580d733601a9.png?v=1646889423",
+   "sample": "#DBB65F"
+  },
+  {
+   "name": "Dylan",
+   "reference": "https://portolapaints.com/products/dylan-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Dylan_9e4df6b9-7255-4ffd-94e2-b3f7e0faa542.png?v=1646889432",
+   "sample": "#E3B64C"
+  },
+  {
+   "name": "Isabelline",
+   "reference": "https://portolapaints.com/products/isabelline-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/40_PORTOLA-PAINTS-Isabelline_1ef880e7-1241-4396-9040-eb02cd625c84.png?v=1646889440",
+   "sample": "#F1EACB"
+  },
+  {
+   "name": "Shasta Daisy",
+   "reference": "https://portolapaints.com/products/shasta-daisy-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/41_PORTOLA-PAINTS-Shasta_Daisy_3be15a30-991a-495f-a59e-a1af48f25545.png?v=1646889449",
+   "sample": "#F6E4A8"
+  },
+  {
+   "name": "Yellow Queen",
+   "reference": "https://portolapaints.com/products/yellow-queen-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/42_PORTOLA-PAINTS-Yellow_Queen_d77e0993-936f-455f-bf76-87c735e2865e.png?v=1646889458",
+   "sample": "#F2D38A"
+  },
+  {
+   "name": "Roma",
+   "reference": "https://portolapaints.com/products/roma-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/44_PORTOLA-PAINTS-Roma_035db0d7-1a55-4c9b-a58d-0d81040b4e05.png?v=1646889465",
+   "sample": "#EBBA44"
+  },
+  {
+   "name": "Sun Bleached",
+   "reference": "https://portolapaints.com/products/sun-bleached-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/46_PORTOLA-PAINTS-Sun_Bleached_a53ebf86-f808-4487-8382-d8c9eae23c91.png?v=1646889473",
+   "sample": "#EFEDDE"
+  },
+  {
+   "name": "Sycamore Green",
+   "reference": "https://portolapaints.com/products/sycamore-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/47_PORTOLA-PAINTS-Sycamoure_Green_75e84f2e-919b-4bc0-bd07-8f71f199c1fc.png?v=1646889479",
+   "sample": "#D5D3C2"
+  },
+  {
+   "name": "Ash Gray",
+   "reference": "https://portolapaints.com/products/ash-gray-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-28-Ash-Gray_2eba0c9b-3c42-43ad-aea4-0c78a470a8c5.png?v=1646889486",
+   "sample": "#BEBDA6"
+  },
+  {
+   "name": "Graceland",
+   "reference": "https://portolapaints.com/products/graceland-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Graceland_0b99e66c-5f7d-4503-bf19-75993b0ab3ec.png?v=1646889495",
+   "sample": "#9E9977"
+  },
+  {
+   "name": "Against The Grain",
+   "reference": "https://portolapaints.com/products/against-the-grain-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/49_PORTOLA-PAINTS-Against_The_Grain_a86b67b6-d7a2-4a05-b2b5-5ffba77f2a5a.png?v=1646889502",
+   "sample": "#E0DFD1"
+  },
+  {
+   "name": "Rocky Coast",
+   "reference": "https://portolapaints.com/products/rocky-coast-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/50_PORTOLA-PAINTS-Rocky_Coast_6c12562e-0ae6-496d-a7ec-f65a0c02fa99.png?v=1646889509",
+   "sample": "#A8AB92"
+  },
+  {
+   "name": "Grape Leaf",
+   "reference": "https://portolapaints.com/products/grape-leaf-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/51_PORTOLA-PAINTS-Grape_Leaf_7cb9d375-e718-47b0-8b73-69d0daa40dbb.png?v=1646889520",
+   "sample": "#87886D"
+  },
+  {
+   "name": "Peggy",
+   "reference": "https://portolapaints.com/products/peggy-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Peggy_b3598c3f-59a1-4d98-aa1d-492c265b53ff.png?v=1646889530",
+   "sample": "#C9CDA8"
+  },
+  {
+   "name": "Wolfe",
+   "reference": "https://portolapaints.com/products/wolfe-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Wolfe_98614171-19c6-498b-9b68-d5550de3fb25.png?v=1646889539",
+   "sample": "#A19861"
+  },
+  {
+   "name": "Homage",
+   "reference": "https://portolapaints.com/products/homage-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Homage_43f95ceb-f1ad-49b6-9b62-e8507dd3053e.png?v=1646889546",
+   "sample": "#747246"
+  },
+  {
+   "name": "Nostalgia",
+   "reference": "https://portolapaints.com/products/nostalgia-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-SWATCH_Nostalgia_2da74d2c-8ea8-4562-90e9-6f13b541725d.png?v=1646889554",
+   "sample": "#514E35"
+  },
+  {
+   "name": "Pioneer",
+   "reference": "https://portolapaints.com/products/pioneer-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/56_PORTOLA-PAINTS-Pioneer_24d234f4-de2c-4669-8df2-3df062c51e89.png?v=1646889562",
+   "sample": "#546C45"
+  },
+  {
+   "name": "Ashland",
+   "reference": "https://portolapaints.com/products/ashland-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-60-Ashland_7faac2c8-fb55-4046-8922-8d7bac1e4ceb.png?v=1646889569",
+   "sample": "#334C3B"
+  },
+  {
+   "name": "Wishing Well",
+   "reference": "https://portolapaints.com/products/wishing-well-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/58_PORTOLA-PAINTS-Wishing_Well_b442c079-7cd6-4535-8627-7212501cd12b.png?v=1646889576",
+   "sample": "#2D482A"
+  },
+  {
+   "name": "Troubadour",
+   "reference": "https://portolapaints.com/products/troubadour-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/59_PORTOLA-PAINTS-Troubadour_e4ccf9c0-d77b-41c5-b87e-989031041f5b.png?v=1646889586",
+   "sample": "#2C3629"
+  },
+  {
+   "name": "Hyde Park",
+   "reference": "https://portolapaints.com/products/hyde-park-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/60_PORTOLA-PAINTS-Hyde_Park_e54262c7-3c42-4a15-a076-773194762fcd.png?v=1646889598",
+   "sample": "#1C2621"
+  },
+  {
+   "name": "Limelight",
+   "reference": "https://portolapaints.com/products/limelight-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/61_PORTOLA-PAINTS-Limelight_2f6b388c-d640-4230-9193-465ae05b7642.png?v=1646889605",
+   "sample": "#F6F7ED"
+  },
+  {
+   "name": "Gray Green",
+   "reference": "https://portolapaints.com/products/gray-green-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-65-Gray-Green_26e1901d-8c7c-4d2f-b107-1ffc672d9aac.png?v=1646889613",
+   "sample": "#BFC2B6"
+  },
+  {
+   "name": "Fountain Stone",
+   "reference": "https://portolapaints.com/products/fountain-stone-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-66-Fountain-Stone_93af2f28-b410-486c-bb04-2648cbd9d684.png?v=1646889619",
+   "sample": "#90998F"
+  },
+  {
+   "name": "Undefeated",
+   "reference": "https://portolapaints.com/products/undefeated-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/69_PORTOLA-PAINTS-Undefeated_911f9ebb-585d-4540-88d1-093bad6c5397.png?v=1646889627",
+   "sample": "#606251"
+  },
+  {
+   "name": "Half Moon Bay",
+   "reference": "https://portolapaints.com/products/half-moon-bay-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-29-Half-Moon-Bay_6b4fca73-da2a-4221-8306-54225817fcf8.png?v=1646889634",
+   "sample": "#ACB1A5"
+  },
+  {
+   "name": "Mavericks",
+   "reference": "https://portolapaints.com/products/mavericks-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/71_PORTOLA-PAINTS-Mavericks_6053ace7-97fb-4715-b90f-e4940b6b6a40.png?v=1646889643",
+   "sample": "#81837B"
+  },
+  {
+   "name": "Sea Foam",
+   "reference": "https://portolapaints.com/products/sea-foam-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/62_PORTOLA-PAINTS-Seafoam_dece0412-4db9-413b-84c4-50d10fa29a88.png?v=1646889652",
+   "sample": "#EFF7ED"
+  },
+  {
+   "name": "Crystal Bay",
+   "reference": "https://portolapaints.com/products/crystal-bay-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-70-Crystal-Bay_90d47e95-faae-4b29-b053-d80e354a4ab9.png?v=1646889658",
+   "sample": "#E5E9E3"
+  },
+  {
+   "name": "Drizzle",
+   "reference": "https://portolapaints.com/products/drizzle-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-64-Drizzle_8d78e90b-4c17-42e6-8e98-45f4a803fa05.png?v=1646889665",
+   "sample": "#DEE1DE"
+  },
+  {
+   "name": "Dragon Fly",
+   "reference": "https://portolapaints.com/products/dragon-fly-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-67-Dragon-Fly_91d56411-d8f4-4138-9972-1b6997d81a44.png?v=1646889674",
+   "sample": "#B6C2B6"
+  },
+  {
+   "name": "Tree People",
+   "reference": "https://portolapaints.com/products/tree-people-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-59-Tree-People_dfa78f3d-35ad-4684-b65c-4231c27836ef.png?v=1646889683",
+   "sample": "#656D61"
+  },
+  {
+   "name": "Phantom",
+   "reference": "https://portolapaints.com/products/phantom-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-58-Phantom_9bd75ec7-71a1-4239-888d-aba4ffe0da9e.png?v=1646889690",
+   "sample": "#DEDFDB"
+  },
+  {
+   "name": "Salt Creek",
+   "reference": "https://portolapaints.com/products/salt-creek-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-61-Salt-Creek_2f87a020-a735-43b3-960f-cbd3ae2974f9.png?v=1646889697",
+   "sample": "#9A9C98"
+  },
+  {
+   "name": "Nitty Gritty",
+   "reference": "https://portolapaints.com/products/nitty-gritty-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-62-Nitty-Gritty_a0e409b1-6ed5-427b-89d0-45567d6e4236.png?v=1646889706",
+   "sample": "#6C7169"
+  },
+  {
+   "name": "Inspiration",
+   "reference": "https://portolapaints.com/products/inspiration-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-69-Inspiration_f2b0e4a5-8371-43e8-b378-7b9315182af0.png?v=1646889714",
+   "sample": "#4A4E4B"
+  },
+  {
+   "name": "Lone Cypress",
+   "reference": "https://portolapaints.com/products/lone-cypress-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-63-Lone-Cypress_1ac880e5-05d6-4746-9797-c94ccff76779.png?v=1646889722",
+   "sample": "#424641"
+  },
+  {
+   "name": "Silver Lining",
+   "reference": "https://portolapaints.com/products/silver-lining-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/76_PORTOLA-PAINTS-Silver_Lining_b68f5c8f-ba1e-4b3b-96e1-241a35468be2.png?v=1646889729",
+   "sample": "#ECEFEA"
+  },
+  {
+   "name": "Atwater",
+   "reference": "https://portolapaints.com/products/atwater-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-81-Atwater_4de48a25-f38d-4a55-8174-33eed31476fb.png?v=1646889734",
+   "sample": "#DFDEDC"
+  },
+  {
+   "name": "Revere",
+   "reference": "https://portolapaints.com/products/revere-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-16-Revere_69eaad8e-1a9b-4f30-b3df-518e757663f2.png?v=1646889742",
+   "sample": "#D6D5D1"
+  },
+  {
+   "name": "Glacier Point",
+   "reference": "https://portolapaints.com/products/glacier-point-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-82-Glacier-Point_c264759d-8ed3-45dd-8657-9c7468cd7be6.png?v=1646889749",
+   "sample": "#D9DED8"
+  },
+  {
+   "name": "Half Dome",
+   "reference": "https://portolapaints.com/products/half-dome-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-71-Half-Dome_c01a0e6a-4019-4a5f-93bc-12bfd9220190.png?v=1646889755",
+   "sample": "#C2C1BE"
+  },
+  {
+   "name": "Gypsy Eyes",
+   "reference": "https://portolapaints.com/products/gypsy-eyes-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/82_PORTOLA-PAINTS-Gypsy_Eyes_45fdfad4-ac77-4617-953c-08651f57687a.png?v=1646889763",
+   "sample": "#AFC5B7"
+  },
+  {
+   "name": "Sweet Water",
+   "reference": "https://portolapaints.com/products/sweet-water-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/83_PORTOLA-PAINTS-Sweet_Water_6d24f804-f634-46fa-a1c9-cf58209a0666.png?v=1646889770",
+   "sample": "#B2C4B1"
+  },
+  {
+   "name": "Mountain Laurel",
+   "reference": "https://portolapaints.com/products/mountain-laurel-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/84_PORTOLA-PAINTS-Mountain_Laurel_84b52722-9044-4726-9292-ca87729e1dad.png?v=1646889778",
+   "sample": "#889E8E"
+  },
+  {
+   "name": "Falling Tide",
+   "reference": "https://portolapaints.com/products/falling-tide-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/85_PORTOLA-PAINTS-Falling_Tide_7bc6ace7-a7fe-4793-a7b8-e285f4bdb09b.png?v=1646889786",
+   "sample": "#B7C3B7"
+  },
+  {
+   "name": "Hidden Lake",
+   "reference": "https://portolapaints.com/products/hidden-lake-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-72-Hidden-Lake_165b6aa2-dfe3-4fda-be95-7ce119ef8f11.png?v=1646889795",
+   "sample": "#909D9B"
+  },
+  {
+   "name": "Playa",
+   "reference": "https://portolapaints.com/products/playa-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/93_PORTOLA-PAINTS-Playa_d1f1e769-cd14-4bed-9859-3bc3db84042b.png?v=1646889803",
+   "sample": "#C6E7E8"
+  },
+  {
+   "name": "Pelican Bay",
+   "reference": "https://portolapaints.com/products/pelican-bay-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/88_PORTOLA-PAINTS-Pelican_Bay_49b9162e-2afb-4918-8db9-ea962eebfcd4.png?v=1646889813",
+   "sample": "#537B83"
+  },
+  {
+   "name": "Kimono",
+   "reference": "https://portolapaints.com/products/kimono-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/90_PORTOLA-PAINTS-Kimono_31243671-0e4e-4400-8849-8acd3648d508.png?v=1646889820",
+   "sample": "#14566B"
+  },
+  {
+   "name": "Ice Floe",
+   "reference": "https://portolapaints.com/products/ice-floe-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/91_PORTOLA-PAINTS-Ice_Floe_cc05d087-4b1e-44e4-92ab-2faf7a815491.png?v=1646889828",
+   "sample": "#D5E4DE"
+  },
+  {
+   "name": "Sharkskin",
+   "reference": "https://portolapaints.com/products/sharkskin-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-83-Sharkskin_d4ce7929-1177-4cc2-8325-06b592ff8b1d.png?v=1646889836",
+   "sample": "#C3C8C5"
+  },
+  {
+   "name": "Narrows",
+   "reference": "https://portolapaints.com/products/narrows-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-80-Narrows_45bec02e-f52c-4887-8787-72263407f764.png?v=1646889845",
+   "sample": "#A2A7A6"
+  },
+  {
+   "name": "Montauk",
+   "reference": "https://portolapaints.com/products/montauk-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-73-Montauk_eb6bb5de-8a2a-4925-8172-c7f495c8736d.png?v=1646889853",
+   "sample": "#838C8F"
+  },
+  {
+   "name": "Seal",
+   "reference": "https://portolapaints.com/products/seal-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-68-Seal_aaa79875-4964-421d-95c1-93a459610d42.png?v=1646889862",
+   "sample": "#8A9290"
+  },
+  {
+   "name": "Caspian",
+   "reference": "https://portolapaints.com/products/caspian-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-76-Caspian_80493c25-3d9b-4fd7-ac10-408ac8f7410f.png?v=1646889869",
+   "sample": "#495354"
+  },
+  {
+   "name": "Sleepy Valley",
+   "reference": "https://portolapaints.com/products/sleepy-valley-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/95_PORTOLA-PAINTS-Sleepy_Valley_99bee5d6-d0d1-48c4-a30c-2f1b9894121d.png?v=1646889875",
+   "sample": "#A9C1C6"
+  },
+  {
+   "name": "Charlotte",
+   "reference": "https://portolapaints.com/products/charlotte-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-77-Charlotte_6daf15ef-6890-4a05-850f-472f8beebd11.png?v=1646889882",
+   "sample": "#A5B4B8"
+  },
+  {
+   "name": "Wellfleet",
+   "reference": "https://portolapaints.com/products/wellfleet-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-75-Wellfleet_af6bf3c9-a46d-43c4-87db-12d870af8fc3.png?v=1646889889",
+   "sample": "#576973"
+  },
+  {
+   "name": "Lost Highway",
+   "reference": "https://portolapaints.com/products/lost-highway-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-85-Lost-Highway_c047643d-f684-4457-90a2-f9c5f3c1b59c.png?v=1646889899",
+   "sample": "#3F4F57"
+  },
+  {
+   "name": "Ghost Tree",
+   "reference": "https://portolapaints.com/products/ghost-tree-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/104_PORTOLA-PAINTS-Ghost_Tree_8c16bb31-21ac-4f2a-8901-c60b51c8baf0.png?v=1646889908",
+   "sample": "#263A43"
+  },
+  {
+   "name": "Black Sky",
+   "reference": "https://portolapaints.com/products/black-sky-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-108-Black-Sky_7c41981c-3aae-4084-906e-bde184fc2799.png?v=1646889915",
+   "sample": "#434545"
+  },
+  {
+   "name": "One Drop",
+   "reference": "https://portolapaints.com/products/one-drop-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/106_PORTOLA-PAINTS-One_Drop_6981d862-788a-4e1e-8a1b-65696f6d93bd.png?v=1646889922",
+   "sample": "#F4F9FD"
+  },
+  {
+   "name": "Blue Heron",
+   "reference": "https://portolapaints.com/products/blue-heron-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-74-Blue-Heron_64ddfac1-0359-4c5d-8e1c-523b1b37080d.png?v=1646889929",
+   "sample": "#758F9B"
+  },
+  {
+   "name": "Twin Peaks",
+   "reference": "https://portolapaints.com/products/twin-peaks-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-84-Twin-Peaks_a1d236fd-acff-4e19-9290-cf016d8e3ba4.png?v=1646889935",
+   "sample": "#939EA6"
+  },
+  {
+   "name": "Jules",
+   "reference": "https://portolapaints.com/products/jules-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-78-Jules_834eda6b-e3bf-4a25-bc0a-135cf40326db.png?v=1646889943",
+   "sample": "#84919A"
+  },
+  {
+   "name": "Newbury Port",
+   "reference": "https://portolapaints.com/products/newbury-port-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/110_PORTOLA-PAINTS-Newbury_Port_e06481e4-e61c-44d5-bbd3-72686a791c58.png?v=1646889951",
+   "sample": "#4C5F6A"
+  },
+  {
+   "name": "Blue Moon",
+   "reference": "https://portolapaints.com/products/blue-moon-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-79-Blue-Moon_69f1f434-ea73-4a13-88b3-e386c6dad786.png?v=1646889959",
+   "sample": "#4A5562"
+  },
+  {
+   "name": "In The Navy",
+   "reference": "https://portolapaints.com/products/in-the-navy-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-106-In-The-Navy_854dece0-5cec-422d-90e2-ef95eb5afab7.png?v=1646889967",
+   "sample": "#51555D"
+  },
+  {
+   "name": "Newton's Indigo",
+   "reference": "https://portolapaints.com/products/newtons-indigo-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-107-Newtons-Indigo_52e03c52-e535-4a36-a726-ed1dd3b9b18f.png?v=1646889977",
+   "sample": "#333840"
+  },
+  {
+   "name": "Story Teller",
+   "reference": "https://portolapaints.com/products/story-teller-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/114_PORTOLA-PAINTS-Story_Teller_13cbf571-6d08-4e7b-b44a-e8a9679d47e8.png?v=1646889984",
+   "sample": "#2E3133"
+  },
+  {
+   "name": "Pigeon Gray",
+   "reference": "https://portolapaints.com/products/pigeon-gray-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-86-Pigeon-Gray_4182dd5f-fca8-477d-b07c-9c39723cda3c.png?v=1646889990",
+   "sample": "#C2C6CA"
+  },
+  {
+   "name": "Cyclone",
+   "reference": "https://portolapaints.com/products/cyclone-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/116_PORTOLA-PAINTS-Cyclone_00abdd74-e0c5-47e6-be96-ead5cfc3f5c6.png?v=1646889997",
+   "sample": "#7F8E9D"
+  },
+  {
+   "name": "Illusion",
+   "reference": "https://portolapaints.com/products/iillusion-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/115_PORTOLA-PAINTS-Illusion_d0ea5a29-28d6-41c6-b9f5-8e623621ae45.png?v=1646890004",
+   "sample": "#ADC7DE"
+  },
+  {
+   "name": "Cobalt",
+   "reference": "https://portolapaints.com/products/cobalt-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-87-Cobalt_7d1dc504-4660-4a30-a5f9-8f1b7f211997.png?v=1646890011",
+   "sample": "#234E89"
+  },
+  {
+   "name": "Nightlife",
+   "reference": "https://portolapaints.com/products/nightlife-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/120_PORTOLA-PAINTS-Nightlife_8272f285-09be-4eb8-a839-d693c4247568.png?v=1646890020",
+   "sample": "#242A46"
+  },
+  {
+   "name": "Sable",
+   "reference": "https://portolapaints.com/products/sable-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/121_PORTOLA-PAINTS-Sable_32ab0ee0-2806-45fe-b8b1-4819556c5164.png?v=1646890026",
+   "sample": "#EDEDF1"
+  },
+  {
+   "name": "Magic Potion",
+   "reference": "https://portolapaints.com/products/magic-potion-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/126_PORTOLA-PAINTS-Magic_Potion_7a5adf16-95f6-4284-a2d3-bfe271148755.png?v=1646890033",
+   "sample": "#B9B5BD"
+  },
+  {
+   "name": "Voodoo",
+   "reference": "https://portolapaints.com/products/voodoo-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/127_PORTOLA-PAINTS-Voodoo_05bc8c3e-2e3e-4ab0-a3f0-780ae0a68c7a.png?v=1646890039",
+   "sample": "#90888C"
+  },
+  {
+   "name": "Ellie",
+   "reference": "https://portolapaints.com/products/ellie-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-89-Ellie_a1d597a7-dce9-409e-98fa-668879777b01.png?v=1646890045",
+   "sample": "#EAE7E5"
+  },
+  {
+   "name": "Gypsy",
+   "reference": "https://portolapaints.com/products/gypsy-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-90-Gypsy_2a7920c1-2bc5-4acd-92de-07c1df48ebaf.png?v=1646890053",
+   "sample": "#D9CFCD"
+  },
+  {
+   "name": "Simmer Down",
+   "reference": "https://portolapaints.com/products/simmer-down-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/130_PORTOLA-PAINTS-Simmer_Down_8bcca7a3-6b3f-4750-99ce-97b4b2249e95.png?v=1646890064",
+   "sample": "#BAB3B6"
+  },
+  {
+   "name": "Carmine",
+   "reference": "https://portolapaints.com/products/carmine-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-45-Carmine_88c3f267-c09a-4085-83f0-5b4ed2245f35.png?v=1646890072",
+   "sample": "#886B75"
+  },
+  {
+   "name": "Future Legend",
+   "reference": "https://portolapaints.com/products/future-legend-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/133_PORTOLA-PAINTS-Future_Legend_588e8baf-42ee-47bb-9fb0-b786dd3d0717.png?v=1646890079",
+   "sample": "#5D505D"
+  },
+  {
+   "name": "Dancing Shoes",
+   "reference": "https://portolapaints.com/products/dancing-shoes-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/PORTOLA-PAINTS-92-Deep-Siberian_44ea284b-bbb7-43fe-8f7f-f0923f15fff2.png?v=1646890088",
+   "sample": "#463242"
+  },
+  {
+   "name": "Nomad",
+   "reference": "https://portolapaints.com/products/nomad-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/products/135_PORTOLA-PAINTS-Nomad_d7a4ff2c-564e-4378-badd-91b3e89e24ad.png?v=1646890095",
+   "sample": "#40393F"
+  },
+  {
+   "name": "Aberdeen",
+   "reference": "https://portolapaints.com/products/aberdeen-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/files/L_G_Aberdeen_ACL.png?v=1771142527",
+   "sample": "#C1C4BA"
+  },
+  {
+   "name": "Casa Forma",
+   "reference": "https://portolapaints.com/products/casa-forma-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/files/L_G_Casa_Forma_ACL.png?v=1771143039",
+   "sample": "#FAF2E1"
+  },
+  {
+   "name": "Costa",
+   "reference": "https://portolapaints.com/products/costa-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/files/L_G_Costa_ACL.png?v=1771143488",
+   "sample": "#B9CCCD"
+  },
+  {
+   "name": "Havana",
+   "reference": "https://portolapaints.com/products/havana-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/files/L_G_Havana_ACL.png?v=1771143840",
+   "sample": "#CDB4A6"
+  },
+  {
+   "name": "Patisserie",
+   "reference": "https://portolapaints.com/products/patisserie-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/files/L_G_Patisserie_ACL.png?v=1771144277",
+   "sample": "#FAE9C1"
+  },
+  {
+   "name": "Terra",
+   "reference": "https://portolapaints.com/products/terra-acrylic",
+   "swatch": "https://cdn.shopify.com/s/files/1/0600/7511/4740/files/L_G_Terra_ACL.png?v=1771144725",
+   "sample": "#BD9A93"
+  }
+ ],
+ "chipVariationRule": "the player-chip variation (0/.018/.036 HSL lightness) steps AWAY from the surface's ink \u2014 darker under bone, lighter under charcoal \u2014 so a variant never spends the margin its ink was chosen on (lib/theme/quantlay_tactile.dart _laid)",
+ "finish": "the plaster as shipped: paintQuantlayTactile, bone .16 / carbon .21 pooling, 38 passes; NOT to change (user ruling 19 Sep)",
+ "inkLaw": "contrast \u2265 4.5 of the surface ink at \u03b1 .9 over the shipped plaster's conservative stack (bone .16 and carbon .21 at .4/.4/.16), across the three player-chip variations; test/team_plaster_test.dart"
+}

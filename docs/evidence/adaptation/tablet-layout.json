@@ -1,0 +1,289 @@
+{
+  "date": "2026-09-19T03:07:26.681Z",
+  "url": "http://127.0.0.1:5259/",
+  "browser": "153.0.8010.12",
+  "fixture": "Explicit illustrative weather fixture intercepted only in this browser; production data unchanged.",
+  "measurements": [
+    {
+      "width": 744,
+      "height": 1133,
+      "weather": {
+        "x": 34,
+        "y": 160,
+        "width": 330,
+        "height": 330
+      },
+      "map": {
+        "x": 380,
+        "y": 160,
+        "width": 330,
+        "height": 330
+      },
+      "equalVisibleFrames": true,
+      "stacked": false,
+      "mapSemanticsClipped": false,
+      "weatherRuntime": {
+        "live": 1,
+        "widgets": [
+          {
+            "active": true,
+            "visible": true,
+            "hidden": false,
+            "reducedMotion": true,
+            "canvas": false,
+            "size": [
+              330,
+              330
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 1133,
+      "height": 744,
+      "weather": {
+        "x": 42,
+        "y": 160,
+        "width": 516.5,
+        "height": 516.5
+      },
+      "map": {
+        "x": 574.5,
+        "y": 232,
+        "width": 516.5,
+        "height": 444.5
+      },
+      "equalVisibleFrames": true,
+      "stacked": false,
+      "mapSemanticsClipped": true,
+      "weatherRuntime": {
+        "live": 1,
+        "widgets": [
+          {
+            "active": true,
+            "visible": true,
+            "hidden": false,
+            "reducedMotion": true,
+            "canvas": false,
+            "size": [
+              517,
+              517
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "weather": {
+        "x": 42,
+        "y": 160,
+        "width": 334,
+        "height": 334
+      },
+      "map": {
+        "x": 392,
+        "y": 233,
+        "width": 334,
+        "height": 261
+      },
+      "equalVisibleFrames": true,
+      "stacked": false,
+      "mapSemanticsClipped": true,
+      "weatherRuntime": {
+        "live": 1,
+        "widgets": [
+          {
+            "active": true,
+            "visible": true,
+            "hidden": false,
+            "reducedMotion": true,
+            "canvas": false,
+            "size": [
+              334,
+              334
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "weather": {
+        "x": 42,
+        "y": 160,
+        "width": 462,
+        "height": 462
+      },
+      "map": {
+        "x": 520,
+        "y": 232,
+        "width": 462,
+        "height": 390
+      },
+      "equalVisibleFrames": true,
+      "stacked": false,
+      "mapSemanticsClipped": true,
+      "weatherRuntime": {
+        "live": 1,
+        "widgets": [
+          {
+            "active": true,
+            "visible": true,
+            "hidden": false,
+            "reducedMotion": true,
+            "canvas": false,
+            "size": [
+              462,
+              462
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "height": 1100,
+      "weather": {
+        "x": 890,
+        "y": 160,
+        "width": 508,
+        "height": 508
+      },
+      "map": {
+        "x": 890,
+        "y": 260,
+        "width": 508,
+        "height": 508
+      },
+      "equalVisibleFrames": true,
+      "stacked": true,
+      "mapSemanticsClipped": false,
+      "weatherRuntime": {
+        "live": 1,
+        "widgets": [
+          {
+            "active": true,
+            "visible": true,
+            "hidden": false,
+            "reducedMotion": true,
+            "canvas": false,
+            "size": [
+              508,
+              508
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "weather": {
+        "x": 1154,
+        "y": 160,
+        "width": 286,
+        "height": 286
+      },
+      "map": {
+        "x": 1456,
+        "y": 232,
+        "width": 286,
+        "height": 214
+      },
+      "equalVisibleFrames": true,
+      "stacked": false,
+      "mapSemanticsClipped": true,
+      "weatherRuntime": {
+        "live": 1,
+        "widgets": [
+          {
+            "active": true,
+            "visible": true,
+            "hidden": false,
+            "reducedMotion": true,
+            "canvas": false,
+            "size": [
+              286,
+              286
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "weather": {
+        "x": 42,
+        "y": 160,
+        "width": 462,
+        "height": 462
+      },
+      "map": {
+        "x": 520,
+        "y": 232,
+        "width": 462,
+        "height": 390
+      },
+      "equalVisibleFrames": true,
+      "stacked": false,
+      "mapSemanticsClipped": true,
+      "weatherRuntime": {
+        "live": 1,
+        "widgets": [
+          {
+            "active": true,
+            "visible": true,
+            "hidden": false,
+            "reducedMotion": true,
+            "canvas": false,
+            "size": [
+              462,
+              462
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "width": 744,
+      "height": 1133,
+      "weather": {
+        "x": 34,
+        "y": 160,
+        "width": 330,
+        "height": 330
+      },
+      "map": {
+        "x": 380,
+        "y": 160,
+        "width": 330,
+        "height": 330
+      },
+      "equalVisibleFrames": true,
+      "stacked": false,
+      "mapSemanticsClipped": false,
+      "weatherRuntime": {
+        "live": 1,
+        "widgets": [
+          {
+            "active": true,
+            "visible": true,
+            "hidden": false,
+            "reducedMotion": true,
+            "canvas": false,
+            "size": [
+              330,
+              330
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,236 @@
+{
+  "object": "QuantlayResearchReportV2",
+  "gameId": "2026_06_DAL_PHI",
+  "checkpoint": "pregame",
+  "inputSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "sourceRevision": 0,
+  "cutoff": "2026-10-11T16:00:00Z",
+  "status": "limited",
+  "headline": "Synthetic layout example: the protection battle shapes the script",
+  "dek": "A presentation fixture using fictional inputs. This is not a researched game preview or a recommendation. The complete prose example is in MATCHUP_EXAMPLE.md.",
+  "leadClaimIds": [
+    "hypothesis"
+  ],
+  "sections": [
+    {
+      "heading": "The matchup",
+      "paragraphs": [
+        {
+          "text": "Illustrative hypothesis: Philadelphia\u2019s pass rush matters most if Dallas cannot consistently reach its short answers. An actual report must establish personnel, fronts, coverage and quarterback evidence.",
+          "claimIds": [
+            "hypothesis"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The conditional script",
+      "paragraphs": [
+        {
+          "text": "The fictional baseline has PHI winning 58% of paths. Among 1,600 paths where Dallas leads at halftime, PHI wins 592, or 37%. This is a conditional sample, not the effect of an intervention.",
+          "claimIds": [
+            "model"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The countercase and market",
+      "paragraphs": [
+        {
+          "text": "A game-specific report would test whether quick throws and protection changes weaken that thesis, and compare only timestamped, matching market contracts. No actual market quote is supplied in this presentation fixture.",
+          "claimIds": [
+            "hypothesis"
+          ]
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "model",
+      "kind": "estimate",
+      "text": "Synthetic fixture: PHI wins 58%, DAL 41%, tie 1%; PHI wins 37% in the 1,600-path Dallas-leads-at-halftime subset. These are example simulation shares, not live probabilities.",
+      "sourceIds": [
+        "run"
+      ]
+    },
+    {
+      "id": "hypothesis",
+      "kind": "hypothesis",
+      "text": "A fictional teaching hypothesis about protection and game script, not an assertion about the scheduled teams.",
+      "sourceIds": [
+        "run"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "run",
+      "kind": "model",
+      "title": "Synthetic fixture data (not a live source)",
+      "url": "https://example.org/quantlay/synthetic/run.json",
+      "availableAt": "2026-10-11T16:00:00Z"
+    }
+  ],
+  "coverage": {
+    "overview": {
+      "status": "unavailable",
+      "note": "Presentation fixture only; see full synthetic narrative in MATCHUP_EXAMPLE.md."
+    },
+    "teams": {
+      "status": "unavailable",
+      "note": "Presentation fixture only; see full synthetic narrative in MATCHUP_EXAMPLE.md."
+    },
+    "players": {
+      "status": "unavailable",
+      "note": "Presentation fixture only; see full synthetic narrative in MATCHUP_EXAMPLE.md."
+    },
+    "flow": {
+      "status": "unavailable",
+      "note": "Presentation fixture only; see full synthetic narrative in MATCHUP_EXAMPLE.md."
+    },
+    "props": {
+      "status": "unavailable",
+      "note": "Presentation fixture only; see full synthetic narrative in MATCHUP_EXAMPLE.md."
+    },
+    "market": {
+      "status": "unavailable",
+      "note": "Presentation fixture only; see full synthetic narrative in MATCHUP_EXAMPLE.md."
+    },
+    "matchups": {
+      "status": "unavailable",
+      "note": "Presentation fixture only; see full synthetic narrative in MATCHUP_EXAMPLE.md."
+    },
+    "coaching": {
+      "status": "unavailable",
+      "note": "Presentation fixture only; see full synthetic narrative in MATCHUP_EXAMPLE.md."
+    },
+    "history": {
+      "status": "unavailable",
+      "note": "Presentation fixture only; see full synthetic narrative in MATCHUP_EXAMPLE.md."
+    },
+    "availability": {
+      "status": "unavailable",
+      "note": "Presentation fixture only; see full synthetic narrative in MATCHUP_EXAMPLE.md."
+    }
+  },
+  "limitations": [
+    "All numbers and matchup mechanisms here are synthetic. This fixture does not meet the research brief for a real report."
+  ],
+  "review": {
+    "verdict": "passed",
+    "taskIds": [
+      "fixture-research",
+      "fixture-review"
+    ]
+  },
+  "presentation": {
+    "layout": "matchup",
+    "focus": {
+      "title": "The question to watch",
+      "text": "Can the short passing game change how the opposing front attacks?",
+      "claimIds": [
+        "hypothesis"
+      ]
+    },
+    "insights": [
+      {
+        "title": "Protection sets the terms",
+        "text": "Illustrative hypothesis: a quicker passing answer could reduce the rush advantage. Verify the actual protection and coverage evidence before publishing.",
+        "claimIds": [
+          "hypothesis"
+        ]
+      },
+      {
+        "title": "The trailing script changes the question",
+        "text": "In this fictional bank, the PHI win share falls from 58% overall to 37% in paths where Dallas leads at halftime.",
+        "claimIds": [
+          "model"
+        ]
+      }
+    ],
+    "charts": [
+      {
+        "id": "baseline",
+        "kind": "comparison",
+        "afterSection": 0,
+        "title": "How the fictional bank divides",
+        "takeaway": "PHI has the larger share; this is an example, not a live prediction.",
+        "claimIds": [
+          "model"
+        ],
+        "measure": "model",
+        "metric": "Simulation win share",
+        "unit": "percent",
+        "scope": "Synthetic immutable run; 10,000 paths, full game including ties. No claim of calibration.",
+        "max": 100,
+        "points": [
+          {
+            "label": "PHI win",
+            "value": 58,
+            "claimIds": [
+              "model"
+            ]
+          },
+          {
+            "label": "DAL win",
+            "value": 41,
+            "claimIds": [
+              "model"
+            ]
+          },
+          {
+            "label": "Tie",
+            "value": 1,
+            "claimIds": [
+              "model"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conditional",
+        "kind": "comparison",
+        "afterSection": 1,
+        "title": "What if Dallas leads at halftime?",
+        "takeaway": "Conditioning on that score state changes the supported subset; it is not a coaching intervention.",
+        "claimIds": [
+          "model"
+        ],
+        "measure": "model",
+        "metric": "Simulation win share",
+        "unit": "percent",
+        "scope": "Synthetic run: overall 10,000 paths; condition 1,600 paths, PHI wins 592. Same full-game outcome, different conditioning populations.",
+        "max": 100,
+        "points": [
+          {
+            "label": "All paths",
+            "value": 58,
+            "claimIds": [
+              "model"
+            ]
+          },
+          {
+            "label": "Dallas leads at halftime",
+            "value": 37,
+            "claimIds": [
+              "model"
+            ]
+          }
+        ]
+      }
+    ],
+    "media": [],
+    "mediaSearch": {
+      "videos": {
+        "status": "unavailable",
+        "note": "This is a synthetic layout fixture; no real matchup video has been researched."
+      },
+      "images": {
+        "status": "unavailable",
+        "note": "No real photo or image-rights claim is attached to a fictional preview."
+      }
+    }
+  }
+}

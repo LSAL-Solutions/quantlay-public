@@ -1,0 +1,36 @@
+{
+  "date": "2026-09-21",
+  "scope": "Shared site theme; reference layouts adapted to existing light/dark palettes",
+  "browser": {
+    "passed": 20,
+    "failed": 0,
+    "widths": [
+      1440,
+      390
+    ],
+    "screenshots": 36,
+    "suiteLog": "browser.log"
+  },
+  "flutter": {
+    "finalTargetedPassed": 41,
+    "priorIntegrationPassed": 88,
+    "note": "Suites overlap; counts are not additive."
+  },
+  "analyzer": {
+    "errors": 0,
+    "existingWarnings": 3,
+    "existingInfo": 8,
+    "newFindings": 0
+  },
+  "palette": {
+    "file": "lib/theme/quantlay_colors.dart",
+    "sha256": "d114e71bce71e98583cc058686c083adf3c672f39d0c0a08d456edee4bbf301b",
+    "matchesBefore": true
+  },
+  "compiledApp": {
+    "path": "build/browser-test-5214/main.dart.js",
+    "sha256": "40e5b165d931240b4d64437cc50a2833a343b2fcfd3a772b51ad530ea3dec7eb"
+  },
+  "production": "Not deployed in this change",
+  "auth": "Default build has no email/GitHub provider configured; existing provider flows are reused where configured."
+}

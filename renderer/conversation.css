@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+@import './typography.css';
+@source './conversation-ui';
+@theme inline {
+  --color-background: var(--ql-surface); --color-foreground: var(--ql-ink);
+  --color-card: var(--ql-surface); --color-card-foreground: var(--ql-ink);
+  --color-popover: var(--ql-surface); --color-popover-foreground: var(--ql-ink);
+  --color-primary: var(--ql-primary); --color-primary-foreground: var(--ql-on-primary);
+  --color-secondary: var(--ql-muted); --color-secondary-foreground: var(--ql-ink);
+  --color-muted: var(--ql-muted); --color-muted-foreground: var(--ql-muted-ink);
+  --color-accent: var(--ql-muted); --color-accent-foreground: var(--ql-ink);
+  --color-border: var(--ql-edge); --color-input: var(--ql-edge); --color-ring: var(--ql-primary);
+  --radius-lg: 20px; --radius-md: 12px; --radius-sm: 8px;
+}
+:host { display:block; color:var(--ql-ink); }
+* { box-sizing:border-box; }
+[data-slot=option-list], [data-slot=data-table], [data-slot=approval-card] { max-width:none; min-width:0; width:100%; }
+button { cursor:pointer; min-height:44px; }
+button:disabled { cursor:default; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation:none!important; transition:none!important; } }
+
+/* Team and matchup selection commit on activation, like the Flutter fallback. */
+.ql-direct-options [class~="@container/actions"] { display:none; }

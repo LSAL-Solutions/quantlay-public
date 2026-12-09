@@ -1,0 +1,349 @@
+{
+ "aliases": {
+  "Allianz Arena": "FC Bayern Munich Stadium",
+  "GEHA Field at Arrowhead Stadium": "Kansas City",
+  "Reliant Stadium": "Houston"
+ },
+ "object": "QuantlayVenuesV1",
+ "sites": {
+  "Arena Corinthians": {
+   "city": "São Paulo, Brazil",
+   "lat": -23.5453,
+   "lng": -46.4742,
+   "roof": "open",
+   "stadium": "Arena Corinthians",
+   "timeZone": "America/Sao_Paulo"
+  },
+  "Bernabeu": {
+   "city": "Madrid, Spain",
+   "lat": 40.4531,
+   "lng": -3.6883,
+   "roof": "retractable",
+   "stadium": "Bernabeu",
+   "timeZone": "Europe/Madrid"
+  },
+  "Deutsche Bank Park": {
+   "city": "Frankfurt, Germany",
+   "lat": 50.0686,
+   "lng": 8.6455,
+   "roof": "open",
+   "stadium": "Deutsche Bank Park",
+   "timeZone": "Europe/Berlin"
+  },
+  "Estadio Banorte": {
+   "city": "Mexico City, Mexico",
+   "lat": 19.3029,
+   "lng": -99.1505,
+   "roof": "open",
+   "stadium": "Estadio Banorte",
+   "timeZone": "America/Mexico_City"
+  },
+  "FC Bayern Munich Stadium": {
+   "city": "Munich, Germany",
+   "lat": 48.2188,
+   "lng": 11.6247,
+   "roof": "open",
+   "stadium": "FC Bayern Munich Stadium",
+   "timeZone": "Europe/Berlin"
+  },
+  "Maracana Stadium": {
+   "city": "Rio de Janeiro, Brazil",
+   "lat": -22.9121,
+   "lng": -43.2302,
+   "roof": "open",
+   "stadium": "Maracana Stadium",
+   "timeZone": "America/Sao_Paulo"
+  },
+  "Melbourne Cricket Ground": {
+   "city": "Melbourne, Australia",
+   "lat": -37.82,
+   "lng": 144.9834,
+   "roof": "open",
+   "stadium": "Melbourne Cricket Ground",
+   "timeZone": "Australia/Melbourne"
+  },
+  "Stade de France": {
+   "city": "Saint-Denis, France",
+   "lat": 48.9245,
+   "lng": 2.3602,
+   "roof": "open",
+   "stadium": "Stade de France",
+   "timeZone": "Europe/Paris"
+  },
+  "Tottenham Hotspur Stadium": {
+   "city": "London, UK",
+   "lat": 51.6043,
+   "lng": -0.0664,
+   "roof": "open",
+   "stadium": "Tottenham Hotspur Stadium",
+   "timeZone": "Europe/London"
+  },
+  "Wembley Stadium": {
+   "city": "London, UK",
+   "lat": 51.556,
+   "lng": -0.2795,
+   "roof": "open",
+   "stadium": "Wembley Stadium",
+   "timeZone": "Europe/London"
+  }
+ },
+ "source": "lib/features/venue/venue.dart",
+ "venues": {
+  "Arizona": {
+   "city": "Glendale, AZ",
+   "lat": 33.5276,
+   "lng": -112.2626,
+   "roof": "retractable",
+   "stadium": "State Farm Stadium",
+   "timeZone": "America/Phoenix"
+  },
+  "Atlanta": {
+   "city": "Atlanta, GA",
+   "lat": 33.7554,
+   "lng": -84.4008,
+   "roof": "retractable",
+   "stadium": "Mercedes-Benz Stadium",
+   "timeZone": "America/New_York"
+  },
+  "Baltimore": {
+   "city": "Baltimore, MD",
+   "lat": 39.278,
+   "lng": -76.6227,
+   "roof": "open",
+   "stadium": "M&T Bank Stadium",
+   "timeZone": "America/New_York"
+  },
+  "Buffalo": {
+   "city": "Orchard Park, NY",
+   "lat": 42.7738,
+   "lng": -78.787,
+   "roof": "open",
+   "stadium": "Highmark Stadium",
+   "timeZone": "America/New_York"
+  },
+  "Carolina": {
+   "city": "Charlotte, NC",
+   "lat": 35.2258,
+   "lng": -80.8528,
+   "roof": "open",
+   "stadium": "Bank of America Stadium",
+   "timeZone": "America/New_York"
+  },
+  "Chicago": {
+   "city": "Chicago, IL",
+   "lat": 41.8623,
+   "lng": -87.6167,
+   "roof": "open",
+   "stadium": "Soldier Field",
+   "timeZone": "America/Chicago"
+  },
+  "Cincinnati": {
+   "city": "Cincinnati, OH",
+   "lat": 39.0955,
+   "lng": -84.5161,
+   "roof": "open",
+   "stadium": "Paycor Stadium",
+   "timeZone": "America/New_York"
+  },
+  "Cleveland": {
+   "city": "Cleveland, OH",
+   "lat": 41.5061,
+   "lng": -81.6995,
+   "roof": "open",
+   "stadium": "Huntington Bank Field",
+   "timeZone": "America/New_York"
+  },
+  "Dallas": {
+   "city": "Arlington, TX",
+   "lat": 32.7473,
+   "lng": -97.0945,
+   "roof": "retractable",
+   "stadium": "AT&T Stadium",
+   "timeZone": "America/Chicago"
+  },
+  "Denver": {
+   "city": "Denver, CO",
+   "lat": 39.7439,
+   "lng": -105.0201,
+   "roof": "open",
+   "stadium": "Empower Field at Mile High",
+   "timeZone": "America/Denver"
+  },
+  "Detroit": {
+   "city": "Detroit, MI",
+   "lat": 42.34,
+   "lng": -83.0456,
+   "roof": "fixed",
+   "stadium": "Ford Field",
+   "timeZone": "America/Detroit"
+  },
+  "Green Bay": {
+   "city": "Green Bay, WI",
+   "lat": 44.5013,
+   "lng": -88.0622,
+   "roof": "open",
+   "stadium": "Lambeau Field",
+   "timeZone": "America/Chicago"
+  },
+  "Houston": {
+   "city": "Houston, TX",
+   "lat": 29.6847,
+   "lng": -95.4107,
+   "roof": "retractable",
+   "stadium": "NRG Stadium",
+   "timeZone": "America/Chicago"
+  },
+  "Indianapolis": {
+   "city": "Indianapolis, IN",
+   "lat": 39.7601,
+   "lng": -86.1639,
+   "roof": "retractable",
+   "stadium": "Lucas Oil Stadium",
+   "timeZone": "America/Indiana/Indianapolis"
+  },
+  "Jacksonville": {
+   "city": "Jacksonville, FL",
+   "lat": 30.3239,
+   "lng": -81.6373,
+   "roof": "open",
+   "stadium": "EverBank Stadium",
+   "timeZone": "America/New_York"
+  },
+  "Kansas City": {
+   "city": "Kansas City, MO",
+   "lat": 39.0489,
+   "lng": -94.4839,
+   "roof": "open",
+   "stadium": "Arrowhead Stadium",
+   "timeZone": "America/Chicago"
+  },
+  "Las Vegas": {
+   "city": "Paradise, NV",
+   "lat": 36.0909,
+   "lng": -115.1833,
+   "roof": "fixed",
+   "stadium": "Allegiant Stadium",
+   "timeZone": "America/Los_Angeles"
+  },
+  "Los Angeles": {
+   "city": "Inglewood, CA",
+   "lat": 33.9535,
+   "lng": -118.3392,
+   "roof": "fixed",
+   "stadium": "SoFi Stadium",
+   "timeZone": "America/Los_Angeles"
+  },
+  "Los Angeles Chargers": {
+   "city": "Inglewood, CA",
+   "lat": 33.9535,
+   "lng": -118.3392,
+   "roof": "fixed",
+   "stadium": "SoFi Stadium",
+   "timeZone": "America/Los_Angeles"
+  },
+  "Miami": {
+   "city": "Miami Gardens, FL",
+   "lat": 25.958,
+   "lng": -80.2389,
+   "roof": "open",
+   "stadium": "Hard Rock Stadium",
+   "timeZone": "America/New_York"
+  },
+  "Minnesota": {
+   "city": "Minneapolis, MN",
+   "lat": 44.9738,
+   "lng": -93.2578,
+   "roof": "fixed",
+   "stadium": "U.S. Bank Stadium",
+   "timeZone": "America/Chicago"
+  },
+  "New England": {
+   "city": "Foxborough, MA",
+   "lat": 42.0909,
+   "lng": -71.2643,
+   "roof": "open",
+   "stadium": "Gillette Stadium",
+   "timeZone": "America/New_York"
+  },
+  "New Orleans": {
+   "city": "New Orleans, LA",
+   "lat": 29.9511,
+   "lng": -90.0812,
+   "roof": "fixed",
+   "stadium": "Caesars Superdome",
+   "timeZone": "America/Chicago"
+  },
+  "New York Giants": {
+   "city": "East Rutherford, NJ",
+   "lat": 40.8135,
+   "lng": -74.0745,
+   "roof": "open",
+   "stadium": "MetLife Stadium",
+   "timeZone": "America/New_York"
+  },
+  "New York Jets": {
+   "city": "East Rutherford, NJ",
+   "lat": 40.8135,
+   "lng": -74.0745,
+   "roof": "open",
+   "stadium": "MetLife Stadium",
+   "timeZone": "America/New_York"
+  },
+  "Philadelphia": {
+   "city": "Philadelphia, PA",
+   "lat": 39.9008,
+   "lng": -75.1675,
+   "roof": "open",
+   "stadium": "Lincoln Financial Field",
+   "timeZone": "America/New_York"
+  },
+  "Pittsburgh": {
+   "city": "Pittsburgh, PA",
+   "lat": 40.4468,
+   "lng": -80.0158,
+   "roof": "open",
+   "stadium": "Acrisure Stadium",
+   "timeZone": "America/New_York"
+  },
+  "San Francisco": {
+   "city": "Santa Clara, CA",
+   "lat": 37.4033,
+   "lng": -121.9694,
+   "roof": "open",
+   "stadium": "Levi's Stadium",
+   "timeZone": "America/Los_Angeles"
+  },
+  "Seattle": {
+   "city": "Seattle, WA",
+   "lat": 47.5952,
+   "lng": -122.3316,
+   "roof": "open",
+   "stadium": "Lumen Field",
+   "timeZone": "America/Los_Angeles"
+  },
+  "Tampa Bay": {
+   "city": "Tampa, FL",
+   "lat": 27.9759,
+   "lng": -82.5033,
+   "roof": "open",
+   "stadium": "Raymond James Stadium",
+   "timeZone": "America/New_York"
+  },
+  "Tennessee": {
+   "city": "Nashville, TN",
+   "lat": 36.1665,
+   "lng": -86.7713,
+   "roof": "open",
+   "stadium": "Nissan Stadium",
+   "timeZone": "America/Chicago"
+  },
+  "Washington": {
+   "city": "Landover, MD",
+   "lat": 38.9076,
+   "lng": -76.8645,
+   "roof": "open",
+   "stadium": "Northwest Stadium",
+   "timeZone": "America/New_York"
+  }
+ }
+}

@@ -1,0 +1,86 @@
+{
+  "date": "2026-09-19T02:29:06.845Z",
+  "browser": "153.0.8010.12",
+  "target": "Flutter web release on Linux headless Chromium; touch input enabled; no device/OS emulation claim",
+  "records": [
+    {
+      "width": 320,
+      "height": 568,
+      "errors": [],
+      "screenshot": "after-game-320x568.png"
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "errors": [],
+      "screenshot": "after-game-568x320.png"
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "errors": [],
+      "screenshot": "after-game-360x800.png"
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "errors": [],
+      "screenshot": "after-game-800x360.png"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "errors": [],
+      "screenshot": "after-game-390x844.png"
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "errors": [],
+      "screenshot": "after-game-844x390.png"
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "errors": [],
+      "screenshot": "after-game-430x932.png"
+    },
+    {
+      "width": 932,
+      "height": 430,
+      "errors": [],
+      "screenshot": "after-game-932x430.png"
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "errors": [],
+      "screenshot": "after-game-768x1024.png"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "errors": [],
+      "screenshot": "after-game-1024x768.png"
+    },
+    {
+      "width": 600,
+      "height": 800,
+      "errors": [],
+      "screenshot": "after-game-600x800.png"
+    },
+    {
+      "width": 540,
+      "height": 900,
+      "errors": [],
+      "screenshot": "after-game-540x900.png"
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "errors": [],
+      "screenshot": "after-game-1280x800.png"
+    }
+  ],
+  "errors": []
+}

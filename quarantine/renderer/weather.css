@@ -1,0 +1,6 @@
+@import 'tailwindcss';
+@import './typography.css';
+@source './tool-ui/weather-widget';
+:host { display:block; width:100%; height:100%; color:var(--ql-ink); }
+[data-slot=weather-widget] { max-width:none; width:100%; }
+[data-slot=card] { border-radius:var(--ql-radius,8px); }

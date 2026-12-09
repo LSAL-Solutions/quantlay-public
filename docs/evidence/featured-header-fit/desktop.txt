@@ -1,0 +1,90 @@
+- button "Quantlay, back to the week"
+- group "Primary navigation":
+  - button "The week"
+  - button "Games"
+  - button "What if"
+  - button "What happened"
+  - button "The guild"
+- button "Support the work"
+- button "Appearance"
+- button "Sign in"
+- group "Switch saved game":
+  - group "Week schedule. Times Eastern. Left and right move by game; Shift moves by kickoff slot.":
+    - group:
+      - button "Jump to THU 8:15"
+      - button "Jump to SUN 1:00"
+      - button "Jump to SUN 4:05"
+      - button "Jump to SUN 4:25"
+      - button "Jump to SUN 8:20"
+      - button "Jump to MON 8:15"
+    - text: 16 GAMES
+    - textbox "Find a team or a player"
+    - text: Ctrl K
+    - button "Previous games"
+    - group "SUN 4:05 PM":
+      - group:
+        - text: THU 8:15 PM
+        - button "Atlanta at Green Bay · THU 8:15 PM ET Atlanta at Green Bay. THU 8:15 PM Eastern. 9/24 - 8:15 PM EDT"
+        - text: SUN 1:00 PM
+        - button "Carolina at Cleveland · SUN 1:00 PM ET Carolina at Cleveland. SUN 1:00 PM Eastern. 9/27 - 1:00 PM EDT"
+        - button "Cincinnati at Pittsburgh · SUN 1:00 PM ET Cincinnati at Pittsburgh. SUN 1:00 PM Eastern. 9/27 - 1:00 PM EDT"
+        - button "Houston at Indianapolis · SUN 1:00 PM ET Houston at Indianapolis. SUN 1:00 PM Eastern. 9/27 - 1:00 PM EDT"
+        - button "Kansas City at Miami · SUN 1:00 PM ET Kansas City at Miami. SUN 1:00 PM Eastern. 9/27 - 1:00 PM EDT"
+        - button "Los Angeles Chargers at Buffalo · SUN 1:00 PM ET Los Angeles Chargers at Buffalo. SUN 1:00 PM Eastern. 9/27 - 1:00 PM EDT"
+        - button "New England at Jacksonville · SUN 1:00 PM ET New England at Jacksonville. SUN 1:00 PM Eastern. 9/27 - 1:00 PM EDT"
+        - button "New York Jets at Detroit · SUN 1:00 PM ET New York Jets at Detroit. SUN 1:00 PM Eastern. 9/27 - 1:00 PM EDT"
+        - button "Seattle at Washington · SUN 1:00 PM ET Seattle at Washington. SUN 1:00 PM Eastern. 9/27 - 1:00 PM EDT"
+        - button "Tennessee at New York Giants · SUN 1:00 PM ET Tennessee at New York Giants. SUN 1:00 PM Eastern. 9/27 - 1:00 PM EDT"
+        - text: SUN 4:05 PM
+        - button "Arizona at San Francisco · SUN 4:05 PM ET Arizona at San Francisco. SUN 4:05 PM Eastern. 9/27 - 4:05 PM EDT"
+        - button "Minnesota at Tampa Bay. 9/27 - 4:05 PM EDT"
+        - text: SUN 4:25 PM
+        - button "Baltimore at Dallas · SUN 4:25 PM ET Baltimore at Dallas. SUN 4:25 PM Eastern. 9/27 - 4:25 PM EDT"
+        - button "Las Vegas at New Orleans · SUN 4:25 PM ET Las Vegas at New Orleans. SUN 4:25 PM Eastern. 9/27 - 4:25 PM EDT"
+        - text: SUN 8:20 PM
+        - button "Los Angeles at Denver · SUN 8:20 PM ET Los Angeles at Denver, current game. SUN 8:20 PM Eastern. 9/27 - 8:20 PM EDT"
+        - text: MON 8:15 PM
+        - button "Philadelphia at Chicago · MON 8:15 PM ET Philadelphia at Chicago. MON 8:15 PM Eastern. 9/28 - 8:15 PM EDT"
+    - button "Next games" [disabled]
+- group:
+  - text: SAVED MATCHUP TO EXPLORE
+  - heading "Game of the week" [level=1]
+  - text: W3 · 2026
+  - button "How it works · 6 steps"
+  - text: Pick the game · Say what you are assuming · Make a claim · Read the count · Keep it · Watch it settle
+  - heading "What to watch" [level=2]
+  - text: AWAY LA Los Angeles Rams Empower Field at Mile High · Sun Sep 27 · 6:20 PM MDT EMPOWER FIELD AT MILE HIGH Sun Sep 27 · 6:20 PM MDT Open air · 81°F · Overcast · First 4h
+  - switch "Overcast"
+  - switch "Night"
+  - 'button "How to read: The sky is a weather timeline."'
+  - text: Night DEN Denver Broncos HOME Winning the game and winning by seven are different questions. Ask this game. Watch the matching paths light up.
+  - 'checkbox "All games: 100.00%" [checked]'
+  - 'checkbox "LA wins: 0.74–99.27%"'
+  - 'checkbox "DEN by 7+: 0.56–99.09%"'
+  - 'checkbox "Total over 47.5: 0.71–99.24%"'
+  - 'checkbox "DEN wins: 0.73–99.26%"'
+  - text: "In this saved forecast, Denver wins in about 0.73–99.26 of 100 games. It finishes seven or more points ahead in about 0.56–99.09. Follow the games behind either answer. Saved win chances. LA wins 0.74–99.27%, DEN wins 0.73–99.26%, ties 0.00–98.53%. All 25,600 saved games. Score margin · DEN − LA 25,600 saved games · Run 4afe1030 · Hatched: fewer than 10"
+  - 'img "Middle 80% of total scores: — to — combined points. Total threshold 47.5. Middle 80% · total threshold 47.5 0 60"'
+  - text: Every saved way this game could go 25,600 simulated games LA wins ← Final → DEN wins · ties at center
+  - button "Score margin · DEN − LA. LA winners on the left; DEN winners on the right. Final scores at the center. 64 sampled paths. Hover for exact saved counts; open a recorded checkpoint."
+  - heading "Quantlay’s view" [level=2]
+  - text: "Final margin distribution No matching scores to summarize P10: —. P25: —. P50: —. P75: —. P90: — — 25,600 saved games · including overtime Middle 80% of total scores — combined points"
+  - button "About the expected score range"
+  - button "Explore this game"
+  - button "How to read this"
+  - button "See the core & tails"
+  - button "Show me around · 4 steps" [disabled]
+  - button "Source details"
+  - heading "Explore Quantlay" [level=2]
+  - button "Show more"
+  - text: Latest news
+  - 'button "How to read: A report is not automatically in the forecast."'
+  - text: From around the league · Ask a question, compare players, or build around your team.
+  - checkbox "This game" [checked]
+  - checkbox "NFL"
+  - button "Could a team win by 7 or more?. 2521 of 8192 simulated games match LAC by 7+. Example · ARI at LAC · W1 2026. Try this question."
+  - 'button "Who drew the targets?. recorded targets · 2025. Michael Pittman Jr.: 113 targets. Dk Metcalf: 103 targets. Pat Freiermuth: 57 targets Recorded targets · 2025 season · PIT. Compare recorded roles."'
+  - button "View all"
+  - text: No recent updates for this game
+- group "Game tools":
+  - button "LA @ DEN Ask"

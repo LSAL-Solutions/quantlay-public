@@ -1,0 +1,93 @@
+{
+ "object": "QuantlayWeekAnalysisV1",
+ "season": 2026,
+ "week": 3,
+ "generatedAt": "2026-09-29T07:31:38.110816+00:00",
+ "writer": {
+  "name": "the Desk",
+  "model": "nemotron-3.5-lightning",
+  "promptSha256": "88ae0a1171fb5d75f5e6d243d1520beeada0127a6d02f350100a424072d4b19e"
+ },
+ "sources": [
+  {
+   "kind": "reading",
+   "gameId": "2026_03_PHI_CHI",
+   "sha256": "a16e545b3d86888a3163304c0974440f3293380d68cdbe48941d6418e4f06ca6"
+  },
+  {
+   "kind": "settlement",
+   "gameId": "2026_03_PHI_CHI",
+   "sha256": "a16e545b3d86888a3163304c0974440f3293380d68cdbe48941d6418e4f06ca6"
+  }
+ ],
+ "headline": "Bears 27, Eagles 7",
+ "dek": "Bears win 45 in 100 sims; the Eagles sit at 55 and were the 3.5-point favourite, but Chicago won a 34-point total against a board middle of 47.",
+ "sections": [
+  {
+   "gameId": "2026_03_PHI_CHI",
+   "kicker": "Monday · PHI at CHI · Final",
+   "facts": [
+    {
+     "label": "Eagles win",
+     "value": 55,
+     "unit": "in 100 sims"
+    },
+    {
+     "label": "Bears win",
+     "value": 45,
+     "unit": "in 100 sims"
+    },
+    {
+     "label": "Total, middle of the worlds",
+     "value": 47.0,
+     "unit": "points"
+    },
+    {
+     "label": "Overtime",
+     "value": 4,
+     "unit": "in 100 sims"
+    },
+    {
+     "label": "Board spread, PHI",
+     "value": -3.5,
+     "unit": "line"
+    },
+    {
+     "label": "Board total",
+     "value": 42.5,
+     "unit": "line"
+    },
+    {
+     "label": "Final, CHI",
+     "value": 27,
+     "unit": "points"
+    },
+    {
+     "label": "Final, PHI",
+     "value": 7,
+     "unit": "points"
+    },
+    {
+     "label": "Jalen Hurts carries",
+     "value": 6.5,
+     "unit": "under 91 in 100 · hit, 4"
+    },
+    {
+     "label": "Jalen Hurts rush yards",
+     "value": 25.5,
+     "unit": "under 89 in 100 · hit, 25"
+    },
+    {
+     "label": "Case Keenum touchdown passes",
+     "value": 0.5,
+     "unit": "over 78 in 100 · hit, 2"
+    }
+   ],
+   "state": "final",
+   "title": "Eagles offense stalls as Bears defense answers at home",
+   "body": [
+    "The Bears controlled the game from the opening quarter, taking a 7-0 lead before the Eagles answered with a touchdown in the second frame. Chicago extended its edge with a field goal before halftime, making it 10-7 at the break, a script the pre-game data labeled 'CHI lead at half' in 34 of 100 sims. The second half belonged to the Bears defense, which held the Eagles scoreless in the third and fourth quarters while adding two more scores, finishing with a 27-7 victory. On the prop side, Jalen Hurts finished with 4 carries and 25 rush yards, both under their 6.5 and 25.5 lines with heavy sim backing; Case Keenum threw two touchdown passes, hitting the over on his 0.5 line after the Bears led at half. Saquon Barkley also went under on his 17.5 carry prop. Makai Lemon and Zach Ertz missed their receiving yard props, while Colston Loveland hit the over on his 3.5 catch line."
+   ]
+  }
+ ]
+}

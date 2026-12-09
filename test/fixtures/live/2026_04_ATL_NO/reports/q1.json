@@ -1,0 +1,31 @@
+{
+ "object": "QuantlayLiveReportV1",
+ "gameId": "2026_04_ATL_NO",
+ "asOf": "q1",
+ "stateRevision": 31,
+ "writtenAt": "2026-10-05T17:52:00Z",
+ "headline": "A field goal each way, and the Saints a touch ahead",
+ "dek": "After one quarter, 7–3 Saints; the reruns keep them where they started.",
+ "body": [
+  "The Saints scored first and the Falcons answered with a field goal."
+ ],
+ "facts": [
+  {
+   "kind": "win",
+   "team": "NO",
+   "per100": 60
+  },
+  {
+   "kind": "win",
+   "team": "ATL",
+   "per100": 40
+  }
+ ],
+ "moved": [
+  {
+   "label": "Saints win",
+   "from": 57,
+   "to": 60
+  }
+ ]
+}

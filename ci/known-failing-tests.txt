@@ -1,0 +1,96 @@
+test/calibrated_gap_test.dart: band precedes per-game selection; one representative per game; full counts
+test/calibrated_gap_test.dart: best available exact-outcome price deduplicates books, newest quote wins
+test/calibrated_gap_test.dart: expired, future, stale and pushing quotes cannot supply a winner
+test/calibrated_gap_test.dart: missing or differently scoped calibration cannot become a gap
+test/calibrated_gap_test.dart: one game compared from the population the page holds gets the week's rows for it, and reads no other game
+test/calibrated_gap_test.dart: one state history cannot cover another market or a global wildcard
+test/calibrated_gap_test.dart: player thresholds use their own full distribution and exact source
+test/calibrated_gap_test.dart: ties and band bounds use full-precision F-le, not displayed percentile rounding
+test/chat_treatment_test.dart: chat appearance and controls stay shared 390.0 dark=false
+test/chat_treatment_test.dart: chat appearance and controls stay shared 390.0 dark=true
+test/compact_layout_test.dart: compact boundary and fan size at 768.0
+test/explorer_data_test.dart: all 16 retained worlds pass digests, quarter and full mass checks
+test/featured_questions_test.dart: the week block is the feed's entry, and a final in it opens its settlement
+test/forecast_worker_test.dart: (setUpAll)
+test/game_clock_test.dart: GMT or missing weather metadata cannot replace the venue clock
+test/game_horizon_test.dart: all scene treatments use readable ink in carbon
+test/game_horizon_test.dart: all scene treatments use readable ink in warm
+test/game_reference_test.dart: appearance supports light, dark, and system without losing the page
+test/game_spine_test.dart: mechanical renderings persist across games without changing the forecast question
+test/game_spine_test.dart: rail retains tails, orders all gaps and keeps unpriced questions
+test/game_spine_test.dart: weekly winner becomes the exact default; later choices survive defaults
+test/game_switcher_test.dart: live-first pins once; finals return to their scheduled slot
+test/game_switcher_test.dart: missing, conflicting, postponed and wrong-week schedules never borrow issue dates
+test/game_switcher_test.dart: one Eastern calendar: chronological slots, category counts, separate late kickoffs
+test/game_view_test.dart: (setUpAll)
+test/game_weather_source_test.dart: the header loads when the schedule arrives and rejects an old rescheduled response
+test/header_navigation_test.dart: loading test/header_navigation_test.dart
+test/inherited_families_test.dart: product text cannot bypass the inherited type roles
+test/live_feed_test.dart: compact header has real targets, menu dismisses with Escape, selected route stays
+test/market_query_test.dart: (setUpAll)
+test/market_question_families_test.dart: existing uniform population still provides exact counts and usable gaps
+test/matchup_signature_test.dart: all admitted games use nine saved inputs, fixed projection and no invented defense attribution
+test/mechanical_space_test.dart: full native rows and selected games agree with the independent model export
+test/motion_test.dart: rapid destination requests fade to the latest page and retain drafts
+test/navigation_test.dart: a screen reader hears the destination and its state once
+test/navigation_test.dart: exactly one destination is selected, and selection follows it
+test/navigation_test.dart: hover and keyboard focus are visible without moving selection
+test/navigation_test.dart: large text opens the current mark and name as a dropdown
+test/navigation_test.dart: new navigation inherits responsive geometry from either site theme
+test/navigation_test.dart: reduced motion removes the press and selection animation
+test/navigation_test.dart: resizing keeps keyboard focus on the same destination
+test/navigation_test.dart: the hover highlight is the destination own silhouette
+test/per_game_reads_test.dart: a payload with no comparison is learned once per publication, not once per game
+test/persistent_shell_test.dart: navigation stays mounted and research survives section changes, reduced=false
+test/persistent_shell_test.dart: navigation stays mounted and research survives section changes, reduced=true
+test/pigment_game_card_test.dart: row fits 1280.0 at text scale 1.0; browsing does not select
+test/pigment_game_card_test.dart: row fits 1800.0 at text scale 1.0; browsing does not select
+test/pigment_game_card_test.dart: row fits 320.0 at text scale 2.0; browsing does not select
+test/pigment_game_card_test.dart: row fits 390.0 at text scale 1.0; browsing does not select
+test/pigment_game_card_test.dart: row fits 834.0 at text scale 1.0; browsing does not select
+test/player_evidence_test.dart: the evidence reads on a phone for every named player
+test/players_in_view_test.dart: (setUpAll)
+test/population_cache_test.dart: panels share dense populations, deduplicate work and evict only old cache references
+test/recorded_path_treatment_test.dart: (setUpAll)
+test/scroll_policy_test.dart: new pages and nested rails inherit measured fields independently
+test/scroll_policy_test.dart: no false end on a short list; paged cards keep their full size
+test/shared_surface_test.dart: counted scroll expressions use actual mounted section starts
+test/shared_surface_test.dart: dark sheets nest as wells, with no clipping or elevation
+test/shared_surface_test.dart: light sheets nest as wells, with no clipping or elevation
+test/shared_surface_test.dart: scroll boundary uses actual distance; nested scroll cannot overwrite it
+test/site_mechanics_test.dart: shape budget falls back without clipping data or identity
+test/state_mechanics_test.dart: conversation pins applied research conditions and counts before later navigation
+test/state_mechanics_test.dart: draft edits stay local; applying publishes label, rows and denominator together
+test/tactile_visual_test.dart: all team identities remain readable over the brightest finish
+test/team_plaster_ink_scan_test.dart: every team surface keeps its ink readable over the painted plaster
+test/team_plaster_test.dart: ink stays readable over the finished surface, not just the flat fill
+test/theme_test.dart: feature code has no local palette or typography settings
+test/threshold_ladder_test.dart: (setUpAll)
+test/typography_contract_test.dart: components cannot choose a family, size, weight, tracking or font axes
+test/visual_goldens_test.dart: game_default dark
+test/visual_goldens_test.dart: game_default light
+test/visual_goldens_test.dart: game_joint_read dark
+test/visual_goldens_test.dart: game_joint_read light
+test/visual_goldens_test.dart: game_mobile
+test/visual_goldens_test.dart: game_pinned_path dark
+test/visual_goldens_test.dart: game_pinned_path light
+test/visual_goldens_test.dart: game_selected_read dark
+test/visual_goldens_test.dart: game_selected_read light
+test/visual_goldens_test.dart: market dark
+test/visual_goldens_test.dart: market light
+test/visual_goldens_test.dart: player dark
+test/visual_goldens_test.dart: player light
+test/visual_goldens_test.dart: scenario dark
+test/visual_goldens_test.dart: scenario light
+test/visual_goldens_test.dart: universe dark
+test/visual_goldens_test.dart: universe light
+test/visual_goldens_test.dart: week dark
+test/visual_goldens_test.dart: week light
+test/visual_goldens_test.dart: week_mobile
+test/visual_goldens_test.dart: wordmarks dark
+test/visual_goldens_test.dart: wordmarks light
+test/week_cutover_strip_test.dart: a bar is a game: read it, open it or its settlement (1280.0)
+test/week_cutover_strip_test.dart: a bar is a game: read it, open it or its settlement (360.0)
+test/widget_test.dart: Material boundaries render without overflow and keep navigation accessible
+test/widget_test.dart: mobile navigation lives in the conversation sheet
+test/widget_test.dart: the compact header stays fixed before and after scrolling

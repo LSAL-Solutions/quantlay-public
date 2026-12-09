@@ -1,0 +1,24 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Universe projection" clip-path="url(#clip0_0_31)">
+<path id="Vector" d="M17 32.9375C25.802 32.9375 32.9375 25.802 32.9375 17C32.9375 8.19796 25.802 1.0625 17 1.0625C8.19796 1.0625 1.0625 8.19796 1.0625 17C1.0625 25.802 8.19796 32.9375 17 32.9375Z" stroke="#E8EEF6" stroke-width="0.460417"/>
+<path id="Vector_2" d="M17 32.9375C19.934 32.9375 22.3125 25.802 22.3125 17C22.3125 8.19796 19.934 1.0625 17 1.0625C14.066 1.0625 11.6875 8.19796 11.6875 17C11.6875 25.802 14.066 32.9375 17 32.9375Z" stroke="#3E556F" stroke-width="0.283333"/>
+<path id="Vector_3" d="M17 32.9375C23.0636 32.9375 27.9792 25.802 27.9792 17C27.9792 8.19796 23.0636 1.0625 17 1.0625C10.9364 1.0625 6.02083 8.19796 6.02083 17C6.02083 25.802 10.9364 32.9375 17 32.9375Z" stroke="#3E556F" stroke-width="0.283333"/>
+<path id="Vector_4" d="M1.0625 17H32.9375" stroke="#3E556F" stroke-width="0.283333"/>
+<path id="Vector_5" d="M4.25 9.20833C9.91667 7.4375 24.0833 7.4375 29.75 9.20833" stroke="#3E556F" stroke-width="0.283333"/>
+<path id="Vector_6" d="M4.25 24.7917C9.91667 26.5625 24.0833 26.5625 29.75 24.7917" stroke="#3E556F" stroke-width="0.283333"/>
+<path id="Vector_7" d="M7.08333 19.125C12.75 17.7083 20.5417 13.4583 27.625 9.91667" stroke="#9FB0C4" stroke-opacity="0.55" stroke-width="0.354167"/>
+<path id="Vector_8" d="M7.08333 19.125C12.75 18.0625 20.5417 15.5833 28.3333 13.4583" stroke="#9FB0C4" stroke-opacity="0.55" stroke-width="0.354167"/>
+<path id="Vector_9" d="M7.08333 19.125C12.75 18.4167 20.5417 17.7083 29.0417 17" stroke="#9FB0C4" stroke-opacity="0.55" stroke-width="0.354167"/>
+<path id="Vector_10" d="M7.08333 19.125C12.75 19.125 20.5417 20.1875 28.3333 21.25" stroke="#9FB0C4" stroke-opacity="0.55" stroke-width="0.354167"/>
+<path id="Vector_11" d="M7.08333 19.125C12.75 19.4792 20.5417 22.3125 26.9167 25.5" stroke="#9FB0C4" stroke-opacity="0.55" stroke-width="0.354167"/>
+<path id="Vector_12" d="M7.08333 19.125C12.75 19.8333 19.8333 24.4375 24.0833 28.3333" stroke="#9FB0C4" stroke-opacity="0.55" stroke-width="0.354167"/>
+<path id="Vector_13" d="M7.08333 19.125C12.75 17.3542 20.5417 12.0417 26.2083 7.79167" stroke="#E3A84C" stroke-opacity="0.95" stroke-width="0.495833"/>
+<path id="Vector_14" d="M7.08333 19.125C12.75 17.7083 20.5417 14.1667 27.625 11.3333" stroke="#E3A84C" stroke-opacity="0.8" stroke-width="0.425"/>
+<path id="Vector_15" d="M7.08333 20.0458C7.5919 20.0458 8.00417 19.6336 8.00417 19.125C8.00417 18.6164 7.5919 18.2042 7.08333 18.2042C6.57477 18.2042 6.1625 18.6164 6.1625 19.125C6.1625 19.6336 6.57477 20.0458 7.08333 20.0458Z" fill="#E8EEF6"/>
+</g>
+<defs>
+<clipPath id="clip0_0_31">
+<rect width="34" height="34" fill="white"/>
+</clipPath>
+</defs>
+</svg>

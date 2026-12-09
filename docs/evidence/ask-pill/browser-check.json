@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-09-24T09:27:00.522Z",
+  "url": "http://localhost:5180",
+  "receipts": [
+    {
+      "theme": "dark",
+      "pillStationary": true,
+      "openControls": true,
+      "pageErrors": []
+    },
+    {
+      "theme": "light",
+      "pillStationary": true,
+      "openControls": true,
+      "pageErrors": []
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Home — mobile 390</title>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body { margin: 0; background: #0b0c0d; font-family: "IBM Plex Mono", monospace; color: #ece7dd; }
+.kick { font-size: 9.5px; letter-spacing: 0.16em; color: #8a857b; }
+.serif { font-family: Newsreader, Georgia, serif; font-weight: 400; }
+.meta { font-size: 12px; color: #8a857b; line-height: 1.5; }
+button { font: inherit; cursor: pointer; }
+.ts-anim { transform-box: fill-box; transform-origin: 50% 50%; }
+@keyframes mFadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes mPlaneIn { from { opacity: 0; transform: translate(18px,-24px) scale(0.92); } to { opacity: 1; transform: translate(0,0) scale(1); } }
+@keyframes mPop { from { opacity: 0; transform: scale(0.25); } to { opacity: 1; transform: scale(1); } }
+@keyframes mDraw { from { stroke-dashoffset: var(--mLen); } to { stroke-dashoffset: 0; } }
+@keyframes mFlare { 0% { opacity: 0; } 20% { opacity: 0.85; } 100% { opacity: 0; } }
+@keyframes mTwinkle { 0% { opacity: 0; transform: scale(0.2) rotate(-20deg); } 55% { opacity: 1; transform: scale(1.3) rotate(6deg); } 100% { opacity: 1; transform: scale(1) rotate(0deg); } }
+@keyframes mUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .ts-anim { animation: none !important; } }
+</style>
+</helmet>
+
+<div style="width: 390px; height: 1850px; box-sizing: border-box; background: #0b0c0d; display: flex; flex-direction: column;">
+
+  <div style="display: flex; align-items: center; justify-content: space-between; padding: 18px 20px;">
+    <span class="serif" style="font-size: 16px; color: #f8f5ee;">QUANTLAY</span>
+    <span style="width: 22px; height: 14px; position: relative;">
+      <span style="position: absolute; top: 0; left: 0; right: 0; height: 1.5px; background: #ece7dd;"></span>
+      <span style="position: absolute; top: 6px; left: 0; right: 0; height: 1.5px; background: #ece7dd;"></span>
+      <span style="position: absolute; top: 12px; left: 0; right: 0; height: 1.5px; background: #ece7dd;"></span>
+    </span>
+  </div>
+
+  <svg viewBox="0 0 390 580" width="390" height="580" role="img" aria-label="Five simulated fields stacked in depth, threaded by one path from kickoff to final, cascading into place." style="display: block;">
+    <g fill="none">
+      <sc-for list="{{fields}}" as="f" hint-placeholder-count="5">
+        <path class="ts-anim" d="{{f.d}}" fill="{{f.fill}}" stroke="{{f.stroke}}" stroke-width="1" style="{{f.style}}"></path>
+      </sc-for>
+    </g>
+    <g fill="none">
+      <sc-for list="{{stripes}}" as="s" hint-placeholder-count="35">
+        <path class="ts-anim" d="{{s.d}}" stroke="{{s.stroke}}" stroke-width="{{s.sw}}" style="{{s.style}}"></path>
+      </sc-for>
+    </g>
+    <g fill="none">
+      <sc-for list="{{posts}}" as="p" hint-placeholder-count="20">
+        <path class="ts-anim" d="{{p.d}}" stroke="{{p.stroke}}" stroke-width="1.4" style="{{p.style}}"></path>
+      </sc-for>
+    </g>
+    <g fill="none">
+      <sc-for list="{{segs}}" as="sg" hint-placeholder-count="4">
+        <path class="ts-anim" d="{{sg.d}}" stroke="#e8b489" stroke-width="2.2" stroke-dasharray="{{sg.len}}" style="{{sg.style}}"></path>
+      </sc-for>
+    </g>
+    <sc-for list="{{nodes}}" as="n" hint-placeholder-count="5">
+      <circle class="ts-anim" cx="{{n.cx}}" cy="{{n.cy}}" r="{{n.r}}" fill="{{n.fill}}" stroke="{{n.stroke}}" stroke-width="1.4" style="{{n.style}}"></circle>
+    </sc-for>
+    <path class="ts-anim" d="{{flareD}}" fill="#fff6e6" style="{{flareStyle}}"></path>
+    <path class="ts-anim" d="{{starD}}" fill="#f8ecd4" style="{{starStyle}}"></path>
+  </svg>
+
+  <div style="padding: 4px 24px 8px 24px; display: flex; flex-direction: column; gap: 14px;">
+    <div class="ts-anim" style="display: flex; flex-direction: column; gap: 10px; animation: mUp 0.6s ease-out 4.9s both;">
+      <h1 class="serif" style="margin: 0; font-size: 26px; line-height: 1.15; color: #f8f5ee; font-family: Newsreader, Georgia, serif;">Explore The Possibilites.</h1>
+      <span style="font-family: 'IBM Plex Mono', monospace; font-size: 12.5px; line-height: 1.5; color: #9a938a;">Every play changes the story. Find similar games, build your script, see what follows.</span>
+    </div>
+    <button type="button" class="ts-anim" style="height: 50px; border-radius: 25px; background: #e8b489; color: #1a1712; border: none; font-size: 14px; font-weight: 600; font-family: 'IBM Plex Mono', monospace; animation: mUp 0.6s ease-out 5.1s both;">See What’s Possible</button>
+    <div class="ts-anim" style="display: flex; gap: 7px; flex-wrap: wrap; animation: mUp 0.6s ease-out 5.3s both;">
+      <sc-for list="{{starters}}" as="st" hint-placeholder-count="3">
+        <span style="display: inline-flex; align-items: center; height: 30px; padding: 0 12px; border-radius: 15px; border: 1px solid #2c2d31; font-size: 11.5px; color: #c7c2b8;">{{st}}</span>
+      </sc-for>
+    </div>
+  </div>
+
+  <div style="padding: 0 24px 34px 24px; display: flex; flex-direction: column; gap: 30px;">
+
+    <section id="unfold-section" style="position: relative; display: flex; flex-direction: column; gap: 12px;">
+      <div style="display: flex; flex-direction: column; gap: 4px; opacity: {{uTitleOp}}; transform: translateY({{uTitleY}}px);">
+        <span class="kick" style="color: #e8b489;">DEN AT KC · ONE MATCHUP, THREE SCRIPTS</span>
+        <h2 class="serif" style="margin: 0; font-size: 21px; color: #f8f5ee;">One game. Many ways it unfolds.</h2>
+      </div>
+      <svg viewBox="0 0 390 260" width="390" height="196" style="display: block;">
+        <path d="M195,248 C195,190 195,190 195,140" fill="none" stroke="#4a463f" stroke-width="2" stroke-dasharray="{{uTrunkLen}}" style="stroke-dashoffset: {{uTrunkOff}};"></path>
+        <path d="M195,140 C150,110 90,90 68,34" fill="none" stroke="#e8b489" stroke-width="2.2" opacity="0.9" stroke-dasharray="{{uBLLen}}" style="stroke-dashoffset: {{uBLOff}};"></path>
+        <path d="M195,140 C195,110 195,90 195,30" fill="none" stroke="#e8b489" stroke-width="2.2" opacity="0.72" stroke-dasharray="{{uBMLen}}" style="stroke-dashoffset: {{uBMOff}};"></path>
+        <path d="M195,140 C240,110 300,90 322,34" fill="none" stroke="#e8b489" stroke-width="2.2" opacity="0.55" stroke-dasharray="{{uBRLen}}" style="stroke-dashoffset: {{uBROff}};"></path>
+        <circle cx="195" cy="248" r="4.4" fill="#1a1712" stroke="#e8b489" stroke-width="1.4" style="opacity: {{uStartOp}};"></circle>
+        <circle cx="195" cy="140" r="3.6" fill="#1a1712" stroke="#8a857b" stroke-width="1.4" style="opacity: {{uForkOp}};"></circle>
+        <circle cx="68" cy="34" r="4" fill="#f6e6bf" stroke="#f8ecd4" stroke-width="1.2" style="opacity: {{uEndLOp}};"></circle>
+        <circle cx="195" cy="30" r="4" fill="#f6e6bf" stroke="#f8ecd4" stroke-width="1.2" style="opacity: {{uEndMOp}};"></circle>
+        <circle cx="322" cy="34" r="4" fill="#f6e6bf" stroke="#f8ecd4" stroke-width="1.2" style="opacity: {{uEndROp}};"></circle>
+      </svg>
+      <div style="display: flex; gap: 8px;">
+        <sc-for list="{{scripts}}" as="sc" hint-placeholder-count="3">
+          <div style="flex: 1; background: #141412; border-radius: 12px; padding: 10px; display: flex; flex-direction: column; gap: 4px; opacity: {{sc.op}}; transform: translateY({{sc.ty}}px);">
+            <span style="display: flex; align-items: center; gap: 5px;"><span style="width: 6px; height: 6px; border-radius: 50%; background: {{sc.dot}}; display: block;"></span><span style="font-size: 11.5px; font-weight: 600; color: #ece7dd;">{{sc.title}}</span></span>
+            <span class="meta" style="font-size: 10.5px;">{{sc.body}}</span>
+            <span class="meta" style="font-size: 9.5px; color: #7a7570;">{{sc.stat}}</span>
+          </div>
+        </sc-for>
+      </div>
+
+      <div style="position: absolute; top: 50%; left: 50%; width: 0; height: 0; pointer-events: none;">
+        <span style="position: absolute; width: 26px; height: 26px; margin: -13px 0 0 -13px; border: 2px solid #e8b489; border-radius: 5px; transform: scale({{uSeedScale}}); opacity: {{uSeedOp}};"></span>
+        <sc-for list="{{flaps}}" as="fl" hint-placeholder-count="4">
+          <span style="position: absolute; width: 20px; height: 20px; margin: -10px 0 0 -10px; border: 2px solid #e8b489; border-radius: 4px; background: rgba(232,180,137,0.1); transform: translate({{fl.tx}}px,{{fl.ty}}px) rotate({{fl.rot}}deg) scale({{fl.sc}}); opacity: {{fl.op}};"></span>
+        </sc-for>
+      </div>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 12px;">
+      <div style="display: flex; flex-direction: column; gap: 4px;">
+        <span class="kick" style="color: #e8b489;">MATCHING HISTORY</span>
+        <h2 class="serif" style="margin: 0; font-size: 21px; color: #f8f5ee;">We’ve seen this story before.</h2>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 8px;">
+        <sc-for list="{{history}}" as="hg" hint-placeholder-count="3">
+          <div style="background: #141412; border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 5px;">
+            <div style="display: flex; align-items: center; justify-content: space-between;">
+              <span style="font-size: 13px; font-weight: 600; color: #ece7dd;">{{hg.game}}</span>
+              <span style="display: inline-flex; align-items: center; height: 20px; padding: 0 8px; border-radius: 10px; background: rgba(232,180,137,0.14); color: #e8b489; font-size: 10px;">{{hg.sim}} alike</span>
+            </div>
+            <span class="meta" style="font-size: 11px;">{{hg.note}}</span>
+          </div>
+        </sc-for>
+      </div>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 12px;">
+      <div style="display: flex; flex-direction: column; gap: 4px;">
+        <span class="kick" style="color: #e8b489;">THE SCENARIO BUILDER</span>
+        <h2 class="serif" style="margin: 0; font-size: 21px; color: #f8f5ee;">Make it your game.</h2>
+      </div>
+      <div style="background: #141412; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 10px;">
+        <sc-for list="{{builder}}" as="bd" hint-placeholder-count="3">
+          <div style="display: flex; align-items: center; justify-content: space-between;">
+            <span style="font-size: 12px; color: #9a938a;">{{bd.k}}</span>
+            <span style="display: inline-flex; align-items: center; height: 26px; padding: 0 11px; border-radius: 13px; background: #202020; color: #ece7dd; font-size: 11.5px;">{{bd.v}}</span>
+          </div>
+        </sc-for>
+        <span class="meta" style="padding-top: 2px;">Re-run the same games under your own conditions.</span>
+        <button type="button" style="height: 46px; border-radius: 23px; background: none; border: 1px solid #e8b489; color: #e8b489; font-size: 13px; font-weight: 600; font-family: 'IBM Plex Mono', monospace; margin-top: 4px;">Try the builder</button>
+      </div>
+    </section>
+
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1850}}'>
+var OX = 40, OY = 520, ROWH = 92;
+var FW = 280, FD = 90, DEPTH = 0.55;
+var THETA = 55 * Math.PI / 180;
+var STAGGER = 0.85;
+var N = 5;
+
+function f1(n) { return Math.round(n * 10) / 10; }
+function lerp(a, b, t) { return a + (b - a) * t; }
+function color(t) {
+  var teal = [30, 74, 78], gold = [201, 161, 90];
+  return 'rgb(' + Math.round(lerp(teal[0], gold[0], t)) + ',' + Math.round(lerp(teal[1], gold[1], t)) + ',' + Math.round(lerp(teal[2], gold[2], t)) + ')';
+}
+function proj(u, v, rowY) {
+  return [OX + u + v * Math.cos(THETA) * DEPTH, OY - rowY - v * Math.sin(THETA) * DEPTH];
+}
+function anim(name, dur, delay, ease) {
+  return 'animation: ' + name + ' ' + dur + 's ' + (ease || 'ease-out') + ' ' + f1(delay) + 's both;';
+}
+function star(cx, cy, rOut, rIn, points) {
+  var d = '', n = points * 2;
+  for (var k = 0; k < n; k++) {
+    var ang = (Math.PI / points) * k - Math.PI / 2;
+    var rr = (k % 2 === 0) ? rOut : rIn;
+    d += (k === 0 ? 'M' : 'L') + f1(cx + rr * Math.cos(ang)) + ',' + f1(cy + rr * Math.sin(ang)) + ' ';
+  }
+  return d + 'Z';
+}
+function ease(t) { t = Math.max(0, Math.min(1, t)); return t * t * (3 - 2 * t); }
+function stage(p, a, b) { return ease((p - a) / (b - a)); }
+var FLAP_DIRS = [
+  { tx: -46, ty: -34, rot: -50 },
+  { tx: 46, ty: -34, rot: 50 },
+  { tx: -46, ty: 34, rot: 50 },
+  { tx: 46, ty: 34, rot: -50 }
+];
+
+class Component extends DCLogic {
+  componentDidMount() {
+    var self = this;
+    this._onScroll = function () {
+      var el = document.getElementById('unfold-section');
+      if (!el) return;
+      var rect = el.getBoundingClientRect();
+      var vh = window.innerHeight || document.documentElement.clientHeight || 800;
+      var start = vh * 0.85, end = vh * 0.35;
+      var p = (start - rect.top) / (start - end);
+      if (p < 0) p = 0; if (p > 1) p = 1;
+      var cur = self.state ? self.state.unfoldProgress : undefined;
+      if (cur === undefined || cur === null || Math.abs(cur - p) > 0.002) self.setState({ unfoldProgress: p });
+    };
+    window.addEventListener('scroll', this._onScroll, { passive: true });
+    window.addEventListener('resize', this._onScroll);
+    this._onScroll();
+  }
+  componentWillUnmount() {
+    if (this._onScroll) {
+      window.removeEventListener('scroll', this._onScroll);
+      window.removeEventListener('resize', this._onScroll);
+    }
+  }
+  renderVals() {
+    var progress = (this.state && this.state.unfoldProgress) || 0;
+    var pSeedFade = stage(progress, 0, 0.16);
+    var pFlap = stage(progress, 0.04, 0.30);
+    var pTitle = stage(progress, 0.14, 0.32);
+    var pTrunk = stage(progress, 0.26, 0.46);
+    var pBL = stage(progress, 0.44, 0.64);
+    var pBM = stage(progress, 0.48, 0.68);
+    var pBR = stage(progress, 0.52, 0.72);
+    var pC0 = stage(progress, 0.70, 0.84);
+    var pC1 = stage(progress, 0.76, 0.90);
+    var pC2 = stage(progress, 0.82, 1.0);
+    var TRUNK_LEN = 120, BL_LEN = 195, BM_LEN = 130, BR_LEN = 195;
+    var flaps = FLAP_DIRS.map(function (d) {
+      var op = 1 - Math.min(1, pFlap * 1.25);
+      return { tx: f1(d.tx * pFlap), ty: f1(d.ty * pFlap), rot: f1(d.rot * pFlap), sc: f1(1 - 0.55 * pFlap), op: f1(op) };
+    });
+    var fields = [], stripes = [], posts = [], mainNodes = [];
+
+    for (var i = 0; i < N; i++) {
+      var rowY = i * ROWH;
+      var t = i / (N - 1);
+      var delay = i * STAGGER;
+
+      var c00 = proj(0, 0, rowY), c10 = proj(FW, 0, rowY), c11 = proj(FW, FD, rowY), c01 = proj(0, FD, rowY);
+      fields.push({
+        d: 'M' + f1(c00[0]) + ',' + f1(c00[1]) + ' L' + f1(c10[0]) + ',' + f1(c10[1]) + ' L' + f1(c11[0]) + ',' + f1(c11[1]) + ' L' + f1(c01[0]) + ',' + f1(c01[1]) + ' Z',
+        fill: color(t), stroke: 'rgba(230,220,205,0.18)',
+        style: anim('mPlaneIn', 0.55, delay, 'cubic-bezier(.2,.8,.2,1)')
+      });
+
+      for (var k = 0; k <= 4; k++) {
+        var v = (k / 4) * FD;
+        var p0 = proj(0, v, rowY), p1 = proj(FW, v, rowY);
+        var end = (k === 0 || k === 4);
+        stripes.push({
+          d: 'M' + f1(p0[0]) + ',' + f1(p0[1]) + ' L' + f1(p1[0]) + ',' + f1(p1[1]),
+          stroke: end ? 'rgba(255,255,255,0.22)' : 'rgba(255,255,255,0.12)',
+          sw: end ? '1.2' : '0.8',
+          style: anim('mFadeIn', 0.4, delay + 0.15)
+        });
+      }
+
+      var pl = proj(0, 0, rowY), pr = proj(FW, 0, rowY);
+      posts.push({ d: 'M' + f1(pl[0]) + ',' + f1(pl[1]) + ' L' + f1(pl[0]) + ',' + f1(pl[1] - 15) + ' M' + f1(pl[0] - 5) + ',' + f1(pl[1] - 15) + ' L' + f1(pl[0] + 5) + ',' + f1(pl[1] - 15), stroke: 'rgba(232,180,137,0.55)', style: anim('mFadeIn', 0.4, delay + 0.1) });
+      posts.push({ d: 'M' + f1(pr[0]) + ',' + f1(pr[1]) + ' L' + f1(pr[0]) + ',' + f1(pr[1] - 15) + ' M' + f1(pr[0] - 5) + ',' + f1(pr[1] - 15) + ' L' + f1(pr[0] + 5) + ',' + f1(pr[1] - 15), stroke: 'rgba(232,180,137,0.55)', style: anim('mFadeIn', 0.4, delay + 0.1) });
+
+      var nu = FW * 0.5 + (i % 2 === 0 ? -1 : 1) * (14 + i * 6);
+      var nv = FD * 0.4 + (i % 3) * 8;
+      mainNodes.push(proj(nu, nv, rowY));
+    }
+
+    var segs = [];
+    for (var s = 1; s < N; s++) {
+      var p0n = mainNodes[s - 1], p1n = mainNodes[s];
+      var midY = (p0n[1] + p1n[1]) / 2;
+      var d = 'M' + f1(p0n[0]) + ',' + f1(p0n[1]) + ' C' + f1(p0n[0]) + ',' + f1(midY) + ' ' + f1(p1n[0]) + ',' + f1(midY) + ' ' + f1(p1n[0]) + ',' + f1(p1n[1]);
+      var len = f1(Math.hypot(p1n[0] - p0n[0], p1n[1] - p0n[1]) * 1.3 + 16);
+      segs.push({ d: d, len: len, style: '--mLen:' + len + 'px; stroke-dashoffset: 0; ' + anim('mDraw', 0.45, s * STAGGER) });
+    }
+
+    var nodesOut = mainNodes.map(function (p, idx) {
+      var isFinal = idx === N - 1;
+      var isOrigin = idx === 0;
+      var delay = isOrigin ? 0.1 : (idx * STAGGER + 0.45);
+      return {
+        cx: f1(p[0]), cy: f1(p[1]),
+        r: isFinal ? '5' : (isOrigin ? '4.4' : '3'),
+        fill: isFinal ? '#f6e6bf' : '#1a1712',
+        stroke: isFinal ? '#f8ecd4' : '#e8b489',
+        style: anim('mPop', isOrigin ? 0.5 : 0.35, delay)
+      };
+    });
+
+    var finalNode = mainNodes[N - 1];
+    var finalDelay = (N - 1) * STAGGER + 0.45;
+    var flareD = fields[N - 1].d;
+
+    return {
+      fields: fields, stripes: stripes, posts: posts, segs: segs, nodes: nodesOut,
+      flareD: flareD, flareStyle: 'opacity:0; ' + anim('mFlare', 0.8, finalDelay + 0.15),
+      starD: star(finalNode[0], finalNode[1] - 2, 10, 4, 4),
+      starStyle: anim('mTwinkle', 0.55, finalDelay + 0.2),
+      starters: ['Who wins by a TD?', 'Where\u2019s the total?', 'Show me an upset'],
+      uSeedOp: f1(1 - pSeedFade), uSeedScale: f1(1 - 0.3 * pSeedFade),
+      flaps: flaps,
+      uTitleOp: f1(pTitle), uTitleY: f1((1 - pTitle) * 14),
+      uTrunkLen: TRUNK_LEN, uTrunkOff: f1(TRUNK_LEN * (1 - pTrunk)),
+      uBLLen: BL_LEN, uBLOff: f1(BL_LEN * (1 - pBL)),
+      uBMLen: BM_LEN, uBMOff: f1(BM_LEN * (1 - pBM)),
+      uBRLen: BR_LEN, uBROff: f1(BR_LEN * (1 - pBR)),
+      uStartOp: f1(stage(progress, 0.1, 0.2)), uForkOp: f1(pTrunk),
+      uEndLOp: f1(pBL), uEndMOp: f1(pBM), uEndROp: f1(pBR),
+      scripts: [
+        { dot: '#e8b489', title: 'Early lead', body: 'KC up 10 after Q1.', stat: '1,860 of 8,192 \u00b7 finishes KC +11', op: f1(pC0), ty: f1((1 - pC0) * 10) },
+        { dot: 'rgba(232,180,137,0.72)', title: 'Tied at half', body: '21\u201321 at the break.', stat: '2,240 of 8,192 \u00b7 margin inside 3', op: f1(pC1), ty: f1((1 - pC1) * 10) },
+        { dot: 'rgba(232,180,137,0.55)', title: 'Late comeback', body: 'DEN erases 14 in Q4.', stat: '980 of 8,192 \u00b7 within one score', op: f1(pC2), ty: f1((1 - pC2) * 10) }
+      ],
+      history: [
+        { game: 'DEN at KC \u00b7 2019', sim: '89%', note: 'Same 14-point spread, same wind call at kickoff.' },
+        { game: 'CIN at KC \u00b7 2021', sim: '82%', note: 'Early KC lead, tied again by half \u2014 same shape through two quarters.' },
+        { game: 'LAC at KC \u00b7 2022', sim: '77%', note: 'A fourth-quarter script that finished within one score.' }
+      ],
+      builder: [
+        { k: 'Wind', v: '20 mph gusts' },
+        { k: 'Injury', v: 'WR1 out' },
+        { k: 'Script', v: 'Late comeback' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

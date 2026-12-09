@@ -1,0 +1,55 @@
+/* Role values are supplied by QuantlayTypeTokens.cssVariables on every
+   theme, viewport and accessibility text-scale change. */
+@font-face { font-family: Archivo; src: url('/assets/assets/fonts/Archivo.ttf'); font-weight: 100 900; font-stretch: 62% 125%; }
+@font-face { font-family: Newsreader; src: url('/assets/assets/fonts/Newsreader.ttf'); font-weight: 200 800; }
+@theme inline {
+  --font-sans: var(--ql-type-body-family);
+  --font-mono: var(--ql-type-data-family);
+  --font-serif: var(--ql-type-headline-family);
+  --text-xs: var(--ql-type-caption-size);
+  --text-xs--line-height: var(--ql-type-caption-height);
+  --text-sm: var(--ql-type-body-size);
+  --text-sm--line-height: var(--ql-type-body-height);
+  --text-base: var(--ql-type-bodyLarge-size);
+  --text-base--line-height: var(--ql-type-bodyLarge-height);
+  --text-lg: var(--ql-type-finding-size);
+  --text-lg--line-height: var(--ql-type-finding-height);
+  --text-xl: var(--ql-type-headline-size);
+  --text-xl--line-height: var(--ql-type-headline-height);
+  --text-2xl: var(--ql-type-displayMedium-size);
+  --text-2xl--line-height: var(--ql-type-displayMedium-height);
+  --font-weight-normal: var(--ql-type-body-weight);
+  --font-weight-medium: var(--ql-type-bodyEmphasis-weight);
+  --font-weight-semibold: var(--ql-type-label-weight);
+  --font-weight-bold: var(--ql-type-label-weight);
+}
+:host {
+  font-family: var(--ql-type-body-family);
+  font-size: var(--ql-type-body-size);
+  font-weight: var(--ql-type-body-weight);
+  line-height: var(--ql-type-body-height);
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: 'tnum' 1, 'lnum' 1;
+}
+button, [role=button] {
+  font-family: var(--ql-type-label-family);
+  font-size: var(--ql-type-label-size);
+  font-weight: var(--ql-type-label-weight);
+  line-height: var(--ql-type-label-height);
+}
+th {
+  font-family: var(--ql-type-kicker-family);
+  font-size: var(--ql-type-kicker-size);
+  font-weight: var(--ql-type-kicker-weight);
+  letter-spacing: var(--ql-type-kicker-tracking);
+  line-height: var(--ql-type-kicker-height);
+}
+.tabular-nums, code, kbd, time {
+  font-family: var(--ql-type-data-family);
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.ql-weather-location { font-weight:var(--ql-type-bodyEmphasis-weight); line-height:var(--ql-type-bodyLarge-height); }
+.ql-weather-temperature { font-weight:var(--ql-type-dataLarge-weight); line-height:var(--ql-type-dataLarge-height); }
+.ql-weather-day { font-family:var(--ql-type-kicker-family); font-size:var(--ql-type-kicker-size); line-height:var(--ql-type-kicker-height); letter-spacing:var(--ql-type-kicker-tracking); }
+.ql-weather-data { font-family:var(--ql-type-data-family); font-size:var(--ql-type-data-size); line-height:var(--ql-type-data-height); letter-spacing:var(--ql-type-data-tracking); }

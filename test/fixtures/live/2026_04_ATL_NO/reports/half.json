@@ -1,0 +1,42 @@
+{
+ "object": "QuantlayLiveReportV1",
+ "gameId": "2026_04_ATL_NO",
+ "asOf": "half",
+ "stateRevision": 90,
+ "writtenAt": "2026-10-05T18:21:00Z",
+ "headline": "The light boxes held, and the Saints lead by 7",
+ "dek": "Halftime, 17–10: every number from the reruns.",
+ "body": [
+  "Michael Penix Jr. has one touchdown pass. From the half, the sims keep him under 1.5 in 74 of 100 games; before kickoff it was 66.",
+  "The points are the story the over did not want: 27 at the half."
+ ],
+ "facts": [
+  {
+   "kind": "win",
+   "team": "NO",
+   "per100": 80
+  },
+  {
+   "kind": "win",
+   "team": "ATL",
+   "per100": 20
+  }
+ ],
+ "moved": [
+  {
+   "label": "Saints win",
+   "from": 57,
+   "to": 80
+  },
+  {
+   "label": "Penix under 1.5 touchdown passes",
+   "from": 66,
+   "to": 74
+  },
+  {
+   "label": "Over 47.5 points",
+   "from": 44,
+   "to": 31
+  }
+ ]
+}

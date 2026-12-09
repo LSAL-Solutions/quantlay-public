@@ -1,0 +1,1926 @@
+{
+  "spans": [
+    {
+      "name": "quantlay:explorer.read",
+      "duration": 303.5,
+      "detail": {
+        "identity": "2026_01_DEN_KC",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:context.read",
+      "duration": 271,
+      "detail": {
+        "identity": "",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.decode",
+      "duration": 4.5,
+      "detail": {
+        "identity": "2026_01_DEN_KC",
+        "bytes": 45920,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:context.read",
+      "duration": 1457.399,
+      "detail": {
+        "identity": "",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:context.decode",
+      "duration": 1,
+      "detail": {
+        "identity": "",
+        "bytes": 407134,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:context.decode",
+      "duration": 0.8009999999999309,
+      "detail": {
+        "identity": "",
+        "bytes": 407134,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.read",
+      "duration": 1699.601,
+      "detail": {
+        "identity": "2026_01_ARI_LAC",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:worker.population",
+      "duration": 1737.3999999999996,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:context.read",
+      "duration": 1794.6990000000005,
+      "detail": {
+        "identity": "",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:chart.encode",
+      "duration": 1.3999999999996362,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+        "bytes": 0,
+        "rows": 512,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:chart.mount",
+      "duration": 11.09900000000016,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:chart.update",
+      "duration": 3.699999999999818,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:chart.update",
+      "duration": 0.19899999999961437,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.decode",
+      "duration": 3.1989999999996144,
+      "detail": {
+        "identity": "2026_01_ARI_LAC",
+        "bytes": 45259,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.read",
+      "duration": 1023.5,
+      "detail": {
+        "identity": "2026_01_ATL_PIT",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:chart.update",
+      "duration": 0.09900000000016007,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:worker.populationWork",
+      "duration": 143,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:population.hydrate",
+      "duration": 2164.3999999999996,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:chart.update",
+      "duration": 0.1999999999998181,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:context.decode",
+      "duration": 0.8999999999996362,
+      "detail": {
+        "identity": "",
+        "bytes": 407134,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:chart.update",
+      "duration": 0.20100000000002183,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:chart.update",
+      "duration": 0.1999999999998181,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.decode",
+      "duration": 1.3010000000003856,
+      "detail": {
+        "identity": "2026_01_ATL_PIT",
+        "bytes": 45738,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.read",
+      "duration": 1346,
+      "detail": {
+        "identity": "2026_01_BAL_IND",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:chart.update",
+      "duration": 0.10099999999965803,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.decode",
+      "duration": 1.3999999999996362,
+      "detail": {
+        "identity": "2026_01_BAL_IND",
+        "bytes": 45829,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:population.hydrateCPU",
+      "duration": 72.60000000000036,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.read",
+      "duration": 224.79899999999998,
+      "detail": {
+        "identity": "2026_01_BUF_HOU",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:population.longestHydrationSlice",
+      "duration": 8.201000000000022,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:worker.roundTrip",
+      "duration": 180.20100000000002,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:worker.compute",
+      "duration": 27,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 1.2999999999992724,
+      "detail": {
+        "identity": "",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.decode",
+      "duration": 2.600000000000364,
+      "detail": {
+        "identity": "2026_01_BUF_HOU",
+        "bytes": 45707,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.read",
+      "duration": 1195.4009999999998,
+      "detail": {
+        "identity": "2026_01_CHI_CAR",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0.40099999999983993,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"TOTAL\",\"over\",47.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 4.100000000000364,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0034348\",\"RECEIVING_YARDS\",\"over\",43.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 2.399999999999636,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0036613\",\"RECEIVING_YARDS\",\"over\",54.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 3.2000000000007276,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0036158\",\"RUSH_YARDS\",\"over\",50,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 2.5,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0030506\",\"RECEIVING_YARDS\",\"over\",40.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 1.8989999999994325,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0039067\",\"RECEIVING_YARDS\",\"over\",60.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 1.8989999999994325,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0039894\",\"RECEIVING_YARDS\",\"over\",35.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 2.399999999999636,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0038134\",\"RECEIVING_YARDS\",\"over\",16.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0.3999999999996362,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"spread\",\"fullGame\",\"H\",\"SPREAD\",\"over\",6.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"TOTAL\",\"over\",47.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0.5,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"winner\",\"fullGame\",\"A\",\"MONEYLINE\",\"wins\",null,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 3.600000000000364,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"OVERTIME\",\"atLeast\",1,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "quick:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"TOTAL\",\"over\",47.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 3.2999999999992724,
+      "detail": {
+        "identity": "quick:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"TOTAL\",\"over\",45,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 1.7999999999992724,
+      "detail": {
+        "identity": "quick:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"TOTAL\",\"over\",46,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 1.6000000000003638,
+      "detail": {
+        "identity": "quick:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"TOTAL\",\"over\",48,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 1.5,
+      "detail": {
+        "identity": "quick:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"TOTAL\",\"over\",49,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:chart.update",
+      "duration": 1.7009999999991123,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"TOTAL\",\"over\",47.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0034348\",\"RECEIVING_YARDS\",\"over\",43.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0036613\",\"RECEIVING_YARDS\",\"over\",54.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0.10100000000056752,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0039067\",\"RECEIVING_YARDS\",\"over\",60.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0036158\",\"RUSH_YARDS\",\"over\",50,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0030506\",\"RECEIVING_YARDS\",\"over\",40.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0039894\",\"RECEIVING_YARDS\",\"over\",35.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0038134\",\"RECEIVING_YARDS\",\"over\",16.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"spread\",\"fullGame\",\"H\",\"SPREAD\",\"over\",6.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"TOTAL\",\"over\",47.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"winner\",\"fullGame\",\"A\",\"MONEYLINE\",\"wins\",null,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"OVERTIME\",\"atLeast\",1,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:chart.update",
+      "duration": 0.19900000000052387,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"TOTAL\",\"over\",47.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.decode",
+      "duration": 1.1000000000003638,
+      "detail": {
+        "identity": "2026_01_CHI_CAR",
+        "bytes": 45031,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.read",
+      "duration": 627.2010000000009,
+      "detail": {
+        "identity": "2026_01_CLE_JAX",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"TOTAL\",\"over\",47.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0.09900000000016007,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0034348\",\"RECEIVING_YARDS\",\"over\",43.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0036613\",\"RECEIVING_YARDS\",\"over\",54.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0036158\",\"RUSH_YARDS\",\"over\",50,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0030506\",\"RECEIVING_YARDS\",\"over\",40.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0039067\",\"RECEIVING_YARDS\",\"over\",60.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0039894\",\"RECEIVING_YARDS\",\"over\",35.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0038134\",\"RECEIVING_YARDS\",\"over\",16.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"spread\",\"fullGame\",\"H\",\"SPREAD\",\"over\",6.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"TOTAL\",\"over\",47.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"winner\",\"fullGame\",\"A\",\"MONEYLINE\",\"wins\",null,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"OVERTIME\",\"atLeast\",1,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:chart.update",
+      "duration": 0.19900000000052387,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.decode",
+      "duration": 1.09900000000016,
+      "detail": {
+        "identity": "2026_01_CLE_JAX",
+        "bytes": 45740,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.read",
+      "duration": 613.1000000000004,
+      "detail": {
+        "identity": "2026_01_DAL_NYG",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"TOTAL\",\"over\",47.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0034348\",\"RECEIVING_YARDS\",\"over\",43.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0036613\",\"RECEIVING_YARDS\",\"over\",54.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0036158\",\"RUSH_YARDS\",\"over\",50,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0030506\",\"RECEIVING_YARDS\",\"over\",40.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0.1000000000003638,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0039067\",\"RECEIVING_YARDS\",\"over\",60.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0039894\",\"RECEIVING_YARDS\",\"over\",35.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0.09900000000016007,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0038134\",\"RECEIVING_YARDS\",\"over\",16.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"spread\",\"fullGame\",\"H\",\"SPREAD\",\"over\",6.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"TOTAL\",\"over\",47.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"winner\",\"fullGame\",\"A\",\"MONEYLINE\",\"wins\",null,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"OVERTIME\",\"atLeast\",1,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:chart.update",
+      "duration": 0.1000000000003638,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.decode",
+      "duration": 1.09900000000016,
+      "detail": {
+        "identity": "2026_01_DAL_NYG",
+        "bytes": 45428,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.read",
+      "duration": 98.5,
+      "detail": {
+        "identity": "2026_01_GB_MIN",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.decode",
+      "duration": 1,
+      "detail": {
+        "identity": "2026_01_GB_MIN",
+        "bytes": 45267,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.read",
+      "duration": 165.2009999999991,
+      "detail": {
+        "identity": "2026_01_MIA_LV",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.decode",
+      "duration": 1.1000000000003638,
+      "detail": {
+        "identity": "2026_01_MIA_LV",
+        "bytes": 45311,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.read",
+      "duration": 6.799000000000888,
+      "detail": {
+        "identity": "2026_01_NE_SEA",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.decode",
+      "duration": 0.8989999999994325,
+      "detail": {
+        "identity": "2026_01_NE_SEA",
+        "bytes": 45900,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.read",
+      "duration": 142.60000000000036,
+      "detail": {
+        "identity": "2026_01_NO_DET",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.decode",
+      "duration": 1.2000000000007276,
+      "detail": {
+        "identity": "2026_01_NO_DET",
+        "bytes": 46705,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.read",
+      "duration": 7.600000000000364,
+      "detail": {
+        "identity": "2026_01_NYJ_TEN",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.decode",
+      "duration": 1,
+      "detail": {
+        "identity": "2026_01_NYJ_TEN",
+        "bytes": 45857,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.read",
+      "duration": 143.7990000000009,
+      "detail": {
+        "identity": "2026_01_SF_LA",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.decode",
+      "duration": 1.1010000000005675,
+      "detail": {
+        "identity": "2026_01_SF_LA",
+        "bytes": 45656,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.read",
+      "duration": 6.5,
+      "detail": {
+        "identity": "2026_01_TB_CIN",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.decode",
+      "duration": 1.1000000000003638,
+      "detail": {
+        "identity": "2026_01_TB_CIN",
+        "bytes": 45947,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.read",
+      "duration": 135.2009999999991,
+      "detail": {
+        "identity": "2026_01_WAS_PHI",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:explorer.decode",
+      "duration": 1.09900000000016,
+      "detail": {
+        "identity": "2026_01_WAS_PHI",
+        "bytes": 45869,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0.1000000000003638,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"TOTAL\",\"over\",47.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0034348\",\"RECEIVING_YARDS\",\"over\",43.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 1.8999999999996362,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"touchdown\",\"fullGame\",\"00-0039868\",\"ANYTIME_TD\",\"over\",0.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 1.8999999999996362,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"touchdown\",\"fullGame\",\"00-0036613\",\"ANYTIME_TD\",\"over\",0.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 1.7990000000008877,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"touchdown\",\"fullGame\",\"00-0033881\",\"ANYTIME_TD\",\"over\",0.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 2.199000000000524,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"touchdown\",\"fullGame\",\"00-0036158\",\"ANYTIME_TD\",\"over\",0.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 2.2009999999991123,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0030506\",\"RECEPTIONS\",\"over\",3.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 1.7000000000007276,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"touchdown\",\"fullGame\",\"00-0039067\",\"ANYTIME_TD\",\"over\",0.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 1.7990000000008877,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"touchdown\",\"fullGame\",\"00-0039894\",\"ANYTIME_TD\",\"over\",0.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 2.2999999999992724,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0038134\",\"RECEPTIONS\",\"over\",2.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 1.6000000000003638,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"touchdown\",\"fullGame\",\"00-0038104\",\"ANYTIME_TD\",\"over\",0.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0.10100000000056752,
+      "detail": {
+        "identity": "",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"spread\",\"fullGame\",\"H\",\"SPREAD\",\"over\",6.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"TOTAL\",\"over\",47.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"winner\",\"fullGame\",\"A\",\"MONEYLINE\",\"wins\",null,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"OVERTIME\",\"atLeast\",1,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:material.rasterize",
+      "duration": 505.79899999999907,
+      "detail": {
+        "identity": "",
+        "bytes": 46656,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:player.history",
+      "duration": 768.5,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308|00-0034348",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0034348\",\"RECEIVING_YARDS\",\"over\",43.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"touchdown\",\"fullGame\",\"00-0039868\",\"ANYTIME_TD\",\"over\",0.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"touchdown\",\"fullGame\",\"00-0036613\",\"ANYTIME_TD\",\"over\",0.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"touchdown\",\"fullGame\",\"00-0033881\",\"ANYTIME_TD\",\"over\",0.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"touchdown\",\"fullGame\",\"00-0036158\",\"ANYTIME_TD\",\"over\",0.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0030506\",\"RECEPTIONS\",\"over\",3.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"touchdown\",\"fullGame\",\"00-0039067\",\"ANYTIME_TD\",\"over\",0.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"touchdown\",\"fullGame\",\"00-0039894\",\"ANYTIME_TD\",\"over\",0.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0038134\",\"RECEPTIONS\",\"over\",2.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"touchdown\",\"fullGame\",\"00-0038104\",\"ANYTIME_TD\",\"over\",0.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 1.90099999999984,
+      "detail": {
+        "identity": "",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "player-directory:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0034348\",\"RECEIVING_YARDS\",\"over\",43.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-question:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"TOTAL\",\"over\",47.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.distribution",
+      "duration": 1.5,
+      "detail": {
+        "identity": "player-directory:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0034348\",\"RECEIVING_YARDS\",\"over\",43.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:worker.roundTrip",
+      "duration": 108.19900000000052,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0.1000000000003638,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"TOTAL\",\"over\",47.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0034348\",\"RECEIVING_YARDS\",\"over\",43.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"touchdown\",\"fullGame\",\"00-0039868\",\"ANYTIME_TD\",\"over\",0.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"touchdown\",\"fullGame\",\"00-0036613\",\"ANYTIME_TD\",\"over\",0.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"touchdown\",\"fullGame\",\"00-0033881\",\"ANYTIME_TD\",\"over\",0.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"touchdown\",\"fullGame\",\"00-0036158\",\"ANYTIME_TD\",\"over\",0.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0030506\",\"RECEPTIONS\",\"over\",3.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"touchdown\",\"fullGame\",\"00-0039067\",\"ANYTIME_TD\",\"over\",0.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0.09900000000016007,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"touchdown\",\"fullGame\",\"00-0039894\",\"ANYTIME_TD\",\"over\",0.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0038134\",\"RECEPTIONS\",\"over\",2.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "portrait:[\"2026_01_DEN_KC\",\"touchdown\",\"fullGame\",\"00-0038104\",\"ANYTIME_TD\",\"over\",0.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"spread\",\"fullGame\",\"H\",\"SPREAD\",\"over\",6.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"TOTAL\",\"over\",47.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"winner\",\"fullGame\",\"A\",\"MONEYLINE\",\"wins\",null,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-field:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"OVERTIME\",\"atLeast\",1,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:worker.compute",
+      "duration": 4,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0.5,
+      "detail": {
+        "identity": "player-question:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0034348\",\"RECEIVING_YARDS\",\"over\",43.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-question:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"TOTAL\",\"over\",47.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:worker.roundTrip",
+      "duration": 430.7999999999993,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:worker.compute",
+      "duration": 2,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0.5,
+      "detail": {
+        "identity": "",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "player-directory:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0034348\",\"RECEIVING_YARDS\",\"over\",43.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0,
+      "detail": {
+        "identity": "game-question:[\"2026_01_DEN_KC\",\"total\",\"fullGame\",\"G\",\"TOTAL\",\"over\",47.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.evaluate",
+      "duration": 0.20099999999911233,
+      "detail": {
+        "identity": "",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:market.distribution",
+      "duration": 0,
+      "detail": {
+        "identity": "player-directory:[\"2026_01_DEN_KC\",\"player\",\"fullGame\",\"00-0034348\",\"RECEIVING_YARDS\",\"over\",43.5,\"booleanQuestion\",\"fixed_personnel\",\"custom_question_v1\"]|null|null",
+        "bytes": 0,
+        "rows": 8192,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:player.history.read",
+      "duration": 135.29999999999927,
+      "detail": {
+        "identity": "mechanical-world:e6d303d7377fcb2e760bd4c6b95081f08cfe9d1eaa41b8e8e4a1c0131a85743d|population:2026_01_DEN_KC:sha256:193bb3e4ef4b7ccf326a95111a65b78390339d99858a6a299f06b760e73b4fee:N8192|6084541580b1089147097201cdb959a45c26963215d74628cdf9e46cb6424308",
+        "bytes": 0,
+        "rows": 0,
+        "cache": ""
+      }
+    },
+    {
+      "name": "quantlay:player.history.decode",
+      "duration": 6.100000000000364,
+      "detail": {
+        "identity": "",
+        "bytes": 1372856,
+        "rows": 0,
+        "cache": ""
+      }
+    }
+  ],
+  "summary": {
+    "quantlay:explorer.read": {
+      "n": 16,
+      "total": 7739.3020000000015,
+      "p50": 224.79899999999998,
+      "p95": 1699.601
+    },
+    "quantlay:context.read": {
+      "n": 3,
+      "total": 3523.0980000000004,
+      "p50": 1457.399,
+      "p95": 1794.6990000000005
+    },
+    "quantlay:explorer.decode": {
+      "n": 16,
+      "total": 24.7970000000023,
+      "p50": 1.1000000000003638,
+      "p95": 4.5
+    },
+    "quantlay:context.decode": {
+      "n": 3,
+      "total": 2.700999999999567,
+      "p50": 0.8999999999996362,
+      "p95": 1
+    },
+    "quantlay:worker.population": {
+      "n": 1,
+      "total": 1737.3999999999996,
+      "p50": 1737.3999999999996,
+      "p95": 1737.3999999999996
+    },
+    "quantlay:chart.encode": {
+      "n": 1,
+      "total": 1.3999999999996362,
+      "p50": 1.3999999999996362,
+      "p95": 1.3999999999996362
+    },
+    "quantlay:chart.mount": {
+      "n": 1,
+      "total": 11.09900000000016,
+      "p50": 11.09900000000016,
+      "p95": 11.09900000000016
+    },
+    "quantlay:chart.update": {
+      "n": 11,
+      "total": 6.8989999999994325,
+      "p50": 0.19900000000052387,
+      "p95": 3.699999999999818
+    },
+    "quantlay:worker.populationWork": {
+      "n": 1,
+      "total": 143,
+      "p50": 143,
+      "p95": 143
+    },
+    "quantlay:population.hydrate": {
+      "n": 1,
+      "total": 2164.3999999999996,
+      "p50": 2164.3999999999996,
+      "p95": 2164.3999999999996
+    },
+    "quantlay:population.hydrateCPU": {
+      "n": 1,
+      "total": 72.60000000000036,
+      "p50": 72.60000000000036,
+      "p95": 72.60000000000036
+    },
+    "quantlay:population.longestHydrationSlice": {
+      "n": 1,
+      "total": 8.201000000000022,
+      "p50": 8.201000000000022,
+      "p95": 8.201000000000022
+    },
+    "quantlay:worker.roundTrip": {
+      "n": 3,
+      "total": 719.1999999999998,
+      "p50": 180.20100000000002,
+      "p95": 430.7999999999993
+    },
+    "quantlay:worker.compute": {
+      "n": 3,
+      "total": 33,
+      "p50": 4,
+      "p95": 27
+    },
+    "quantlay:market.evaluate": {
+      "n": 112,
+      "total": 54.097999999999956,
+      "p50": 0,
+      "p95": 2.399999999999636
+    },
+    "quantlay:material.rasterize": {
+      "n": 1,
+      "total": 505.79899999999907,
+      "p50": 505.79899999999907,
+      "p95": 505.79899999999907
+    },
+    "quantlay:player.history": {
+      "n": 1,
+      "total": 768.5,
+      "p50": 768.5,
+      "p95": 768.5
+    },
+    "quantlay:market.distribution": {
+      "n": 2,
+      "total": 1.5,
+      "p50": 1.5,
+      "p95": 1.5
+    },
+    "quantlay:player.history.read": {
+      "n": 1,
+      "total": 135.29999999999927,
+      "p50": 135.29999999999927,
+      "p95": 135.29999999999927
+    },
+    "quantlay:player.history.decode": {
+      "n": 1,
+      "total": 6.100000000000364,
+      "p50": 6.100000000000364,
+      "p95": 6.100000000000364
+    }
+  }
+}

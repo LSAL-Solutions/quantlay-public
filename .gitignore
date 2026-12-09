@@ -1,0 +1,50 @@
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+test-results/
+playwright-report/
+.dev-server.log
+.dev-server.pid
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Flutter
+.dart_tool/
+build/
+.flutter-plugins-dependencies
+.idea/
+*.iml
+*.log
+.migration-backup/
+
+# Python export/audit helpers
+__pycache__/
+
+# Flutter golden comparison artifacts
+test/failures/
+data/odds/
+
+# Shadow queue state, written by the queue and served by the feed
+data/shadow/
+
+# Boot diagnostics posted by the app the boot after a kill, recorded by the feed
+data/diagnostics/
+
+
+# Published data trees: produced by the pipeline, served by the publisher/cells, never part of the app's source
+web/current_week/
+web/current_forecasts/
+web/run_completion_v1/
+# Live games (quantmodel scripts/live_game_v1): rewritten every few seconds during a game; a replay for testing
+web/live/
+web/live_replay/
+.current-forecast-publication.lock
+
+# Population columns (139 MB, weekly): the build fetches them from the publisher; the JSON catalogs stay tracked
+assets/markets/*.bin
+
+# The lab build's config holds a Cloudflare Access service token (config/ios-lab.example.json is its shape).
+config/ios-lab.json

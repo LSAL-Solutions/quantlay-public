@@ -1,0 +1,15 @@
+{
+  "date": "2026-09-19T18:15:01.956Z",
+  "fixture": "Explicit illustrative reports; production feed not changed",
+  "viewports": [
+    "1440x1100",
+    "1182x1026",
+    "1920x1080",
+    "2560x1440",
+    "390x844"
+  ],
+  "leadReport": true,
+  "manualNextKeepsFollowUps": true,
+  "growingList": true,
+  "errors": []
+}

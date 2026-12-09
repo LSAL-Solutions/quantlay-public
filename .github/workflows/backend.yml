@@ -1,0 +1,85 @@
+# The backend (backend/: the database's migrations, the workers, the services) from git to the cluster:
+#   pull request  → lint and tests (a throwaway Postgres 17, psql and PostgREST: backend/ci/test-services.sh)
+#   main          → the image to registry.local:5000, its digest proposed in quantlay-infra PRs for lab and prod
+#                   (apps/quantlay-backend/overlays/{lab,prod}); the owner's merge is the deploy
+# Flux applies quantlay-infra; CI never touches the cluster. Runners: ARC scale set "quantlay".
+name: backend
+
+on:
+  pull_request:
+    branches: [main]
+    paths: [backend/**, .github/workflows/backend.yml]
+  push:
+    branches: [main]
+    paths: [backend/**, .github/workflows/backend.yml]
+  workflow_dispatch: {}
+
+concurrency:
+  group: backend-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
+
+env:
+  IMAGE: registry.local:5000/quantlay/backend
+  PIPELINE_IMAGE: registry.local:5000/quantlay/pipeline
+  BUILDKIT_HOST: tcp://tensorlens-buildkit.arc-runners.svc.cluster.local:1234
+
+jobs:
+  test:
+    runs-on: quantlay
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Postgres, psql and PostgREST for the tests
+        run: backend/ci/test-services.sh
+      - name: Lint and tests
+        run: |
+          python3 -m venv "$RUNNER_TEMP/venv"
+          # the pipeline's lock holds the backend's dependencies and the pipeline's (dagster, boto3, pyarrow): every test runs
+          "$RUNNER_TEMP/venv/bin/pip" install -q -r backend/requirements-pipeline.txt
+          "$RUNNER_TEMP/venv/bin/pip" install -q --no-deps -e backend   # its dependencies are the locked ones above
+          "$RUNNER_TEMP/venv/bin/pip" install -q "pytest>=8" "pytest-asyncio>=0.24" "ruff==0.17.0"
+          cd backend
+          "$RUNNER_TEMP/venv/bin/ruff" check src tests
+          "$RUNNER_TEMP/venv/bin/ruff" format --check src
+          "$RUNNER_TEMP/venv/bin/python" -m pytest -q
+
+  image:
+    needs: test
+    runs-on: quantlay
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Image
+        id: image
+        run: |
+          push=${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && 'true' || 'false' }}
+          buildctl build --frontend dockerfile.v0 --local context=. --local dockerfile=backend \
+            --opt build-arg:REVISION=${{ github.sha }} \
+            --output type=image,name=${IMAGE}:${{ github.sha }},push=${push},registry.insecure=true \
+            --metadata-file image.json
+          digest=$(python3 -c "import json;print(json.load(open('image.json'))['containerimage.digest'])")
+          echo "digest=${digest}" >> "$GITHUB_OUTPUT"
+          echo "${IMAGE}@${digest} (from ${{ github.sha }}, pushed: ${push})" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Pipeline image (the Dagster code location, backend/Dockerfile target pipeline)
+        id: pipeline
+        run: |
+          push=${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && 'true' || 'false' }}
+          buildctl build --frontend dockerfile.v0 --local context=. --local dockerfile=backend --opt target=pipeline \
+            --opt build-arg:REVISION=${{ github.sha }} \
+            --output type=image,name=${PIPELINE_IMAGE}:${{ github.sha }},push=${push},registry.insecure=true \
+            --metadata-file pipeline.json
+          digest=$(python3 -c "import json;print(json.load(open('pipeline.json'))['containerimage.digest'])")
+          echo "digest=${digest}" >> "$GITHUB_OUTPUT"
+          echo "${PIPELINE_IMAGE}@${digest} (from ${{ github.sha }}, pushed: ${push}; not proposed until quantlay-infra has its app)" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Propose the image for lab and prod (main)
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          for env in lab prod; do
+            python3 ci/promote.py --app quantlay-backend --image "$IMAGE" --env "$env" \
+              --digest ${{ steps.image.outputs.digest }} --tree $(git rev-parse HEAD^{tree})
+          done
+          # The shared odds poller (apps/sources) is no longer proposed a new digest: the pipeline's odds_reads step
+          # replaces it, and quantlay-infra drops the app. It keeps running at the digest it has until then.
